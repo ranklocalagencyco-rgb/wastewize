@@ -87,24 +87,25 @@ const reasons = [
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
+      "@id": "https://wastewize.co.uk/#business",
       "name": "WasteWize UK",
+      "legalName": "WasteWize UK Ltd",
       "image": "https://wastewize.co.uk/Wastewize-logo.webp",
-      "@id": "https://wastewize.co.uk",
       "url": "https://wastewize.co.uk",
-      "telephone": ["+447929771954", "+447498363345"],
+      "telephone": "+447929771954",
       "email": "info@wastewize.co.uk",
       "priceRange": "££",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "37B Euro Storage Compound, 2B Canal Way",
+        "streetAddress": "37B Euro Storage Compound, 2B Canal Way, Ladbroke Grove",
         "addressLocality": "London",
         "postalCode": "W10 5AY",
         "addressCountry": "GB"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 51.6152,
-        "longitude": -0.2229
+        "latitude": 51.527,
+        "longitude": -0.219
       },
       "openingHoursSpecification": [
         {
@@ -115,28 +116,37 @@ const reasons = [
         }
       ],
       "sameAs": [
+        "https://www.google.com/maps?cid=6002738574227558644",
         "https://www.facebook.com/people/WastewizeLtd/61586085284705/",
         "https://www.instagram.com/wastewizeltd",
         "https://find-and-update.company-information.service.gov.uk/company/11181115",
         "https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711"
       ],
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "London" },
+        { "@type": "AdministrativeArea", "name": "Greater London" },
         { "@type": "AdministrativeArea", "name": "Surrey" },
         { "@type": "AdministrativeArea", "name": "Essex" },
         { "@type": "AdministrativeArea", "name": "Hertfordshire" },
         { "@type": "AdministrativeArea", "name": "Berkshire" },
         { "@type": "AdministrativeArea", "name": "Kent" },
-        { "@type": "AdministrativeArea", "name": "Middlesex" }
+        { "@type": "AdministrativeArea", "name": "Middlesex" },
+        { "@type": "AdministrativeArea", "name": "Buckinghamshire" }
       ],
       "hasCredential": {
         "@type": "EducationalOccupationalCredential",
-        "name": "EA Upper-Tier Waste Carrier Licence",
+        "name": "EA Upper-Tier Waste Carrier, Broker and Dealer Licence",
         "credentialCategory": "licence",
         "recognizedBy": { "@type": "Organization", "name": "Environment Agency" },
         "identifier": "CBDU335711"
       },
-      "description": "WasteWize UK provides EA-licensed waste removal and clearance for homeowners and businesses across London and the Home Counties, with a 99% landfill diversion rate. Services include house clearances, commercial clearance, strip-out, asbestos removal, confidential waste, and more."
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "23",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "description": "WasteWize UK Ltd provides EA-licensed waste removal and clearance for homeowners and businesses across London and the Home Counties, with a 99% landfill diversion rate. Services include house clearances, commercial clearance, strip-out, asbestos removal, and confidential waste disposal."
     })} />
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify({

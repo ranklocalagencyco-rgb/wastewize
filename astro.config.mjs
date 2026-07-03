@@ -3,6 +3,23 @@ import sitemap from '@astrojs/sitemap';
 import vercel from '@astrojs/vercel';
 import tailwindcss from '@tailwindcss/vite';
 import mdx from '@astrojs/mdx';
+import { readFileSync, readdirSync } from 'fs';
+import { join } from 'path';
+
+function getBlogDates() {
+  const blogDir = join(process.cwd(), 'src/content/blog');
+  const dates = {};
+  try {
+    for (const file of readdirSync(blogDir)) {
+      if (!file.endsWith('.mdx')) continue;
+      const content = readFileSync(join(blogDir, file), 'utf8');
+      const m = content.match(/^date:\s*(.+)$/m);
+      if (m) dates[`https://wastewize.co.uk/blog/${file.replace('.mdx', '')}`] = new Date(m[1].trim());
+    }
+  } catch {}
+  return dates;
+}
+const blogDates = getBlogDates();
 
 export default defineConfig({
   site: 'https://wastewize.co.uk',
@@ -274,6 +291,18 @@ export default defineConfig({
         // Strip trailing slash from all URLs except the homepage to match canonical format
         if (item.url !== 'https://wastewize.co.uk/') {
           item.url = item.url.replace(/\/$/, '');
+        }
+        // Per-URL lastmod: blog posts use frontmatter date; dynamic routes use route-group date
+        if (blogDates[item.url]) {
+          item.lastmod = blogDates[item.url];
+        } else if (item.url.includes('/areas/') || item.url === 'https://wastewize.co.uk/areas') {
+          item.lastmod = new Date('2026-07-04');
+        } else if (item.url.includes('/services/') || item.url === 'https://wastewize.co.uk/services') {
+          item.lastmod = new Date('2026-07-04');
+        } else if (item.url === 'https://wastewize.co.uk/') {
+          item.lastmod = new Date('2026-07-04');
+        } else {
+          item.lastmod = new Date('2026-01-01');
         }
         return item;
       },

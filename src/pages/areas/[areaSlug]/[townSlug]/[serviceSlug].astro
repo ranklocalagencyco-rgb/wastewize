@@ -123,40 +123,8 @@ const nearbyTowns = area.towns
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": ["LocalBusiness", "WasteManagementService"],
-      "name": "WasteWize",
-      "url": pageUrl,
-      "telephone": "07929 771954",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "GB"
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": town
-      },
-      "accreditation": "SafeContractor",
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "licence",
-        "name": "Environment Agency Registered Waste Carrier",
-        "identifier": "CBDU335711"
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": `${svc.title} in ${town}`,
-        "itemListElement": [{
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": svc.title,
-            "provider": {
-              "@type": ["LocalBusiness", "WasteManagementService"],
-              "name": "WasteWize"
-            }
-          }
-        }]
-      }
+      "@type": "LocalBusiness",
+      "@id": "https://wastewize.co.uk/#business"
     })} />
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
