@@ -20,6 +20,12 @@ Allow: /
 User-agent: Googlebot
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
 # Block API routes from indexing — these are SSR endpoints, not content pages
 Disallow: /api/
 

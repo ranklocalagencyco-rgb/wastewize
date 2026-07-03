@@ -74,30 +74,7 @@ const postcode    = detail?.postcode ?? null;
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": "WasteWize UK",
-      "url": "https://wastewize.co.uk",
-      "telephone": "+447929771954",
-      "description": pageDescription,
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "37B Euro Storage Compound, 2B Canal Way",
-        "addressLocality": "London",
-        "postalCode": "W10 5AY",
-        "addressCountry": "GB"
-      },
-      "areaServed": {
-        "@type": "City",
-        "name": town,
-        "containedInPlace": { "@type": "AdministrativeArea", "name": area.name }
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": `Waste Management Services in ${town}`,
-        "itemListElement": services.map((s) => ({
-          "@type": "Offer",
-          "itemOffered": { "@type": "Service", "name": s.title }
-        }))
-      }
+      "@id": "https://wastewize.co.uk/#business"
     })} />
 
     <!-- Service schema -->
@@ -107,20 +84,7 @@ const postcode    = detail?.postcode ?? null;
       "name": `Waste Removal Services in ${town}`,
       "serviceType": "Waste Management",
       "description": `Comprehensive waste removal for homeowners and commercial businesses in ${town}. We provide professional house clearances and trade waste collections with a 99% landfill diversion rate.`,
-      "provider": {
-        "@type": "LocalBusiness",
-        "name": "WasteWize UK",
-        "url": "https://wastewize.co.uk",
-        "telephone": "+447929771954",
-        "image": "https://wastewize.co.uk/wastewizeuk-favicon.png",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "37B Euro Storage Compound, 2B Canal Way",
-          "addressLocality": "London",
-          "postalCode": "W10 5AY",
-          "addressCountry": "GB"
-        }
-      },
+      "provider": {"@type":"LocalBusiness","@id":"https://wastewize.co.uk/#business"},
       "areaServed": {
         "@type": "City",
         "name": town

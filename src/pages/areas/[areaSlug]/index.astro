@@ -52,36 +52,10 @@ const pageDesc  = `EA-licensed waste collection, clearance, and specialist dispo
       ]
     })} />
 
-    <!-- LocalBusiness schema: areaServed = county -->
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": ["LocalBusiness", "WasteManagementService"],
-      "name": "WasteWize",
-      "url": pageUrl,
-      "telephone": "07929 771954",
-      "address": {
-        "@type": "PostalAddress",
-        "addressCountry": "GB"
-      },
-      "areaServed": {
-        "@type": area.region === 'London' ? "City" : "AdministrativeArea",
-        "name": area.name
-      },
-      "accreditation": "SafeContractor",
-      "hasCredential": {
-        "@type": "EducationalOccupationalCredential",
-        "credentialCategory": "licence",
-        "name": "Environment Agency Registered Waste Carrier",
-        "identifier": "CBDU335711"
-      },
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": `Waste Services in ${area.name}`,
-        "itemListElement": linkedSvcs.map((s) => ({
-          "@type": "Offer",
-          "itemOffered": { "@type": "Service", "name": s.title }
-        }))
-      }
+      "@type": "LocalBusiness",
+      "@id": "https://wastewize.co.uk/#business"
     })} />
   </Fragment>
 
