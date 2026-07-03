@@ -4,9 +4,18 @@
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Permissions-Policy", "value": "geolocation=(), camera=(), microphone=()" },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), camera=(), microphone=()"
+        },
         {
           "key": "Content-Security-Policy-Report-Only",
           "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://www.googletagmanager.com https://www.google-analytics.com; font-src 'self'; connect-src 'self' https://www.google-analytics.com https://analytics.google.com; frame-ancestors 'none'; object-src 'none'; base-uri 'self'"
@@ -23,7 +32,12 @@
   "redirects": [
     {
       "source": "/(.*)",
-      "has": [{ "type": "host", "value": "www.wastewize.co.uk" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.wastewize.co.uk"
+        }
+      ],
       "destination": "https://wastewize.co.uk/$1",
       "permanent": true
     },
@@ -177,67 +191,1139 @@
       "destination": "/areas/north-london/winchmore-hill/:service",
       "permanent": true
     },
-    { "source": "/areas/buckinghamshire/bedgrove",           "destination": "/areas/buckinghamshire/aylesbury",    "permanent": true },
-    { "source": "/areas/buckinghamshire/bedgrove/:service",   "destination": "/areas/buckinghamshire/aylesbury",    "permanent": true },
-    { "source": "/areas/buckinghamshire/micklefield",         "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/micklefield/:service","destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-
-    { "source": "/areas/buckinghamshire/downley",             "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/downley/:service",    "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/prebendal-farm",      "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/prebendal-farm/:service", "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/sands",               "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/sands/:service",      "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/southcourt",          "destination": "/areas/buckinghamshire/aylesbury",    "permanent": true },
-    { "source": "/areas/buckinghamshire/southcourt/:service", "destination": "/areas/buckinghamshire/aylesbury",    "permanent": true },
-    { "source": "/areas/buckinghamshire/holtspur",            "destination": "/areas/buckinghamshire/beaconsfield", "permanent": true },
-    { "source": "/areas/buckinghamshire/holtspur/:service",   "destination": "/areas/buckinghamshire/beaconsfield", "permanent": true },
-    { "source": "/areas/buckinghamshire/watermead",           "destination": "/areas/buckinghamshire/aylesbury",    "permanent": true },
-    { "source": "/areas/buckinghamshire/watermead/:service",  "destination": "/areas/buckinghamshire/aylesbury",    "permanent": true },
-    { "source": "/areas/buckinghamshire/bowerdean",           "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/bowerdean/:service",  "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/castlefield",         "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/castlefield/:service","destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/amersham-on-the-hill",         "destination": "/areas/buckinghamshire/amersham",     "permanent": true },
-    { "source": "/areas/buckinghamshire/amersham-on-the-hill/:service","destination": "/areas/buckinghamshire/amersham",     "permanent": true },
-    { "source": "/areas/buckinghamshire/booker",              "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/booker/:service",     "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/terriers",            "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/terriers/:service",   "destination": "/areas/buckinghamshire/high-wycombe", "permanent": true },
-    { "source": "/areas/buckinghamshire/fairford-leys",       "destination": "/areas/buckinghamshire/aylesbury",    "permanent": true },
-    { "source": "/areas/buckinghamshire/fairford-leys/:service", "destination": "/areas/buckinghamshire/aylesbury", "permanent": true },
-    { "source": "/areas/buckinghamshire/elmhurst",            "destination": "/areas/buckinghamshire/amersham",     "permanent": true },
-    { "source": "/areas/buckinghamshire/elmhurst/:service",   "destination": "/areas/buckinghamshire/amersham",     "permanent": true },
-
-    { "source": "/areas/middlesex/ealing",                    "destination": "/areas/west-london/ealing",          "permanent": true },
-    { "source": "/areas/middlesex/ealing/:service",           "destination": "/areas/west-london/ealing",          "permanent": true },
-    { "source": "/areas/middlesex/acton",                     "destination": "/areas/west-london/acton",           "permanent": true },
-    { "source": "/areas/middlesex/acton/:service",            "destination": "/areas/west-london/acton/:service",  "permanent": true },
-    { "source": "/areas/middlesex/chiswick",                  "destination": "/areas/west-london/chiswick",        "permanent": true },
-    { "source": "/areas/middlesex/chiswick/:service",         "destination": "/areas/west-london/chiswick/:service","permanent": true },
-    { "source": "/areas/middlesex/hanwell",                   "destination": "/areas/west-london/hanwell",         "permanent": true },
-    { "source": "/areas/middlesex/hanwell/:service",          "destination": "/areas/west-london/hanwell/:service","permanent": true },
-
-    { "source": "/areas/west-london/great-portland-street",           "destination": "/areas/central-london/great-portland-street",        "permanent": true },
-    { "source": "/areas/west-london/great-portland-street/:service",   "destination": "/areas/central-london/great-portland-street/:service", "permanent": true },
-    { "source": "/areas/west-london/harley-street",                    "destination": "/areas/central-london/harley-street",                 "permanent": true },
-    { "source": "/areas/west-london/harley-street/:service",           "destination": "/areas/central-london/harley-street/:service",        "permanent": true },
-    { "source": "/areas/west-london/marylebone",                       "destination": "/areas/central-london/marylebone",                    "permanent": true },
-    { "source": "/areas/west-london/marylebone/:service",              "destination": "/areas/central-london/marylebone/:service",           "permanent": true },
-    { "source": "/areas/west-london/oxford-street",                    "destination": "/areas/central-london/oxford-street",                 "permanent": true },
-    { "source": "/areas/west-london/oxford-street/:service",           "destination": "/areas/central-london/oxford-street/:service",        "permanent": true },
-    { "source": "/areas/west-london/portland-place",                   "destination": "/areas/central-london/portland-place",                "permanent": true },
-    { "source": "/areas/west-london/portland-place/:service",          "destination": "/areas/central-london/portland-place/:service",       "permanent": true },
-    { "source": "/areas/north-london/hackney",                         "destination": "/areas/east-london/hackney",                         "permanent": true },
-    { "source": "/areas/north-london/hackney/:service",                "destination": "/areas/east-london/hackney/:service",                "permanent": true },
     {
-      "source": "/areas/:area/:town/:service",
-      "destination": "/areas/:area/:town",
+      "source": "/areas/buckinghamshire/bedgrove",
+      "destination": "/areas/buckinghamshire/aylesbury",
       "permanent": true
     },
     {
-      "source": "/areas/:areaSlug",
-      "destination": "/areas",
+      "source": "/areas/buckinghamshire/bedgrove/:service",
+      "destination": "/areas/buckinghamshire/aylesbury",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/micklefield",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/micklefield/:service",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/downley",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/downley/:service",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/prebendal-farm",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/prebendal-farm/:service",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/sands",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/sands/:service",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/southcourt",
+      "destination": "/areas/buckinghamshire/aylesbury",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/southcourt/:service",
+      "destination": "/areas/buckinghamshire/aylesbury",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/holtspur",
+      "destination": "/areas/buckinghamshire/beaconsfield",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/holtspur/:service",
+      "destination": "/areas/buckinghamshire/beaconsfield",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/watermead",
+      "destination": "/areas/buckinghamshire/aylesbury",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/watermead/:service",
+      "destination": "/areas/buckinghamshire/aylesbury",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/bowerdean",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/bowerdean/:service",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/castlefield",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/castlefield/:service",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/amersham-on-the-hill",
+      "destination": "/areas/buckinghamshire/amersham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/amersham-on-the-hill/:service",
+      "destination": "/areas/buckinghamshire/amersham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/booker",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/booker/:service",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/terriers",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/terriers/:service",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/fairford-leys",
+      "destination": "/areas/buckinghamshire/aylesbury",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/fairford-leys/:service",
+      "destination": "/areas/buckinghamshire/aylesbury",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/elmhurst",
+      "destination": "/areas/buckinghamshire/amersham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/elmhurst/:service",
+      "destination": "/areas/buckinghamshire/amersham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/ealing",
+      "destination": "/areas/west-london/ealing",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/ealing/:service",
+      "destination": "/areas/west-london/ealing",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/acton",
+      "destination": "/areas/west-london/acton",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/acton/:service",
+      "destination": "/areas/west-london/acton/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/chiswick",
+      "destination": "/areas/west-london/chiswick",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/chiswick/:service",
+      "destination": "/areas/west-london/chiswick/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/hanwell",
+      "destination": "/areas/west-london/hanwell",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/hanwell/:service",
+      "destination": "/areas/west-london/hanwell/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/great-portland-street",
+      "destination": "/areas/central-london/great-portland-street",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/great-portland-street/:service",
+      "destination": "/areas/central-london/great-portland-street/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/harley-street",
+      "destination": "/areas/central-london/harley-street",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/harley-street/:service",
+      "destination": "/areas/central-london/harley-street/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/marylebone",
+      "destination": "/areas/central-london/marylebone",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/marylebone/:service",
+      "destination": "/areas/central-london/marylebone/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/oxford-street",
+      "destination": "/areas/central-london/oxford-street",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/oxford-street/:service",
+      "destination": "/areas/central-london/oxford-street/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/portland-place",
+      "destination": "/areas/central-london/portland-place",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/portland-place/:service",
+      "destination": "/areas/central-london/portland-place/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/hackney",
+      "destination": "/areas/east-london/hackney",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/hackney/:service",
+      "destination": "/areas/east-london/hackney/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/ascot/:service(fly-tipping-removal|skip-hire-alternative|strip-out-demolition|builders-waste-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/ascot",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/binfield/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/binfield",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/bracknell/:service(skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|confidential-waste)",
+      "destination": "/areas/berkshire/bracknell",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/burnham/:service(house-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/burnham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/caversham/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|rubble-wood-removal)",
+      "destination": "/areas/berkshire/caversham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/cippenham/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/berkshire/cippenham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/colnbrook/:service",
+      "destination": "/areas/berkshire/colnbrook",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/cookham/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/berkshire/cookham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/crowthorne/:service(end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|scrap-metal-collection)",
+      "destination": "/areas/berkshire/crowthorne",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/datchet/:service(end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/berkshire/datchet",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/earley/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/earley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/eton/:service",
+      "destination": "/areas/berkshire/eton",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/hungerford/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/berkshire/hungerford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/lambourn/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/lambourn",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/langley/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|residential-waste|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/langley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/maidenhead/:service(fly-tipping-removal|residential-waste)",
+      "destination": "/areas/berkshire/maidenhead",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/newbury/:service(house-clearance|office-clearance|fly-tipping-removal|commercial-clearance|residential-waste|electrical-equipment)",
+      "destination": "/areas/berkshire/newbury",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/pangbourne/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/berkshire/pangbourne",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/reading/:service(skip-hire-alternative|residential-waste|rubble-wood-removal)",
+      "destination": "/areas/berkshire/reading",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/sandhurst/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/sandhurst",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/shinfield/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/shinfield",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/slough/:service(office-clearance|fly-tipping-removal|strip-out-demolition|residential-waste|electrical-equipment|confidential-waste|asbestos-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/slough",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/southcote/:service",
+      "destination": "/areas/berkshire/southcote",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/sunningdale/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/sunningdale",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/thatcham/:service(end-of-tenancy-clearance|residential-waste|garden-refuse|electrical-equipment|confidential-waste|asbestos-removal)",
+      "destination": "/areas/berkshire/thatcham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/theale/:service",
+      "destination": "/areas/berkshire/theale",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/tilehurst-east/:service(house-clearance|office-clearance|end-of-tenancy-clearance|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/berkshire/tilehurst-east",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/tilehurst-west/:service(fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|electrical-equipment|confidential-waste|asbestos-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/tilehurst-west",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/twyford/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/berkshire/twyford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/warfield/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/warfield",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/whitley/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/whitley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/windsor/:service(skip-hire-alternative|strip-out-demolition|electrical-equipment|confidential-waste|asbestos-removal)",
+      "destination": "/areas/berkshire/windsor",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/winnersh/:service",
+      "destination": "/areas/berkshire/winnersh",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/wokingham/:service(fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|builders-waste-removal)",
+      "destination": "/areas/berkshire/wokingham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/woodley/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/berkshire/woodley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/amersham/:service(house-clearance|office-clearance|fly-tipping-removal|strip-out-demolition|residential-waste|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/buckinghamshire/amersham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/aylesbury/:service(house-clearance|office-clearance|end-of-tenancy-clearance|strip-out-demolition|commercial-clearance|residential-waste|electrical-equipment)",
+      "destination": "/areas/buckinghamshire/aylesbury",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/beaconsfield/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|builders-waste-removal|electrical-equipment)",
+      "destination": "/areas/buckinghamshire/beaconsfield",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/buckingham/:service(end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|electrical-equipment|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/buckinghamshire/buckingham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/burnham/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/buckinghamshire/burnham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/chalfont-st-giles/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/buckinghamshire/chalfont-st-giles",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/chalfont-st-peter/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/buckinghamshire/chalfont-st-peter",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/chesham/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|residential-waste|electrical-equipment|confidential-waste)",
+      "destination": "/areas/buckinghamshire/chesham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/denham/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/buckinghamshire/denham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/gerrards-cross/:service(office-clearance|strip-out-demolition|residential-waste|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/buckinghamshire/gerrards-cross",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/great-missenden/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/buckinghamshire/great-missenden",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/haddenham/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|scrap-metal-collection)",
+      "destination": "/areas/buckinghamshire/haddenham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/hazlemere/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/buckinghamshire/hazlemere",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/high-wycombe/:service(end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|commercial-clearance|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/buckinghamshire/high-wycombe",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/iver/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/buckinghamshire/iver",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/iver-heath/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/buckinghamshire/iver-heath",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/marlow/:service",
+      "destination": "/areas/buckinghamshire/marlow",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/marlow-bottom/:service",
+      "destination": "/areas/buckinghamshire/marlow-bottom",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/penn/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/buckinghamshire/penn",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/princes-risborough/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/buckinghamshire/princes-risborough",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/richings-park/:service",
+      "destination": "/areas/buckinghamshire/richings-park",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/stokenchurch/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/buckinghamshire/stokenchurch",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/totteridge/:service",
+      "destination": "/areas/buckinghamshire/totteridge",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/tylers-green/:service",
+      "destination": "/areas/buckinghamshire/tylers-green",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/wendover/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/buckinghamshire/wendover",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/winslow/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/buckinghamshire/winslow",
+      "permanent": true
+    },
+    {
+      "source": "/areas/buckinghamshire/wooburn-green/:service",
+      "destination": "/areas/buckinghamshire/wooburn-green",
+      "permanent": true
+    },
+    {
+      "source": "/areas/central-london/city-of-london/:service(house-clearance|end-of-tenancy-clearance|skip-hire-alternative|residential-waste)",
+      "destination": "/areas/central-london/city-of-london",
+      "permanent": true
+    },
+    {
+      "source": "/areas/central-london/fitzrovia/:service",
+      "destination": "/areas/central-london/fitzrovia",
+      "permanent": true
+    },
+    {
+      "source": "/areas/central-london/great-portland-street/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/central-london/great-portland-street",
+      "permanent": true
+    },
+    {
+      "source": "/areas/central-london/harley-street/:service",
+      "destination": "/areas/central-london/harley-street",
+      "permanent": true
+    },
+    {
+      "source": "/areas/central-london/holborn/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/central-london/holborn",
+      "permanent": true
+    },
+    {
+      "source": "/areas/central-london/marylebone/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/central-london/marylebone",
+      "permanent": true
+    },
+    {
+      "source": "/areas/central-london/mayfair/:service(fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/central-london/mayfair",
+      "permanent": true
+    },
+    {
+      "source": "/areas/central-london/oxford-street/:service",
+      "destination": "/areas/central-london/oxford-street",
+      "permanent": true
+    },
+    {
+      "source": "/areas/central-london/portland-place/:service",
+      "destination": "/areas/central-london/portland-place",
+      "permanent": true
+    },
+    {
+      "source": "/areas/central-london/soho/:service(house-clearance|office-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/central-london/soho",
+      "permanent": true
+    },
+    {
+      "source": "/areas/east-london/barking/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/east-london/barking",
+      "permanent": true
+    },
+    {
+      "source": "/areas/east-london/hackney/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/east-london/hackney",
+      "permanent": true
+    },
+    {
+      "source": "/areas/east-london/havering/:service",
+      "destination": "/areas/east-london/havering",
+      "permanent": true
+    },
+    {
+      "source": "/areas/east-london/newham/:service",
+      "destination": "/areas/east-london/newham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/east-london/redbridge/:service(house-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/east-london/redbridge",
+      "permanent": true
+    },
+    {
+      "source": "/areas/east-london/stratford/:service(house-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|residential-waste|garden-refuse|builders-waste-removal|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/east-london/stratford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/east-london/tower-hamlets/:service(house-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste)",
+      "destination": "/areas/east-london/tower-hamlets",
+      "permanent": true
+    },
+    {
+      "source": "/areas/east-london/waltham-forest/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste)",
+      "destination": "/areas/east-london/waltham-forest",
+      "permanent": true
+    },
+    {
+      "source": "/areas/essex/basildon/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment)",
+      "destination": "/areas/essex/basildon",
+      "permanent": true
+    },
+    {
+      "source": "/areas/essex/brentwood/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|electrical-equipment|rubble-wood-removal)",
+      "destination": "/areas/essex/brentwood",
+      "permanent": true
+    },
+    {
+      "source": "/areas/essex/chelmsford/:service(skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|electrical-equipment)",
+      "destination": "/areas/essex/chelmsford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/essex/grays/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/essex/grays",
+      "permanent": true
+    },
+    {
+      "source": "/areas/essex/harlow/:service(office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste)",
+      "destination": "/areas/essex/harlow",
+      "permanent": true
+    },
+    {
+      "source": "/areas/essex/romford/:service(house-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|commercial-clearance|residential-waste|garden-refuse|electrical-equipment|scrap-metal-collection)",
+      "destination": "/areas/essex/romford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/essex/southend/:service(end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/essex/southend",
+      "permanent": true
+    },
+    {
+      "source": "/areas/hertfordshire/cheshunt/:service(office-clearance|residential-waste|electrical-equipment|confidential-waste)",
+      "destination": "/areas/hertfordshire/cheshunt",
+      "permanent": true
+    },
+    {
+      "source": "/areas/hertfordshire/hatfield/:service(fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/hertfordshire/hatfield",
+      "permanent": true
+    },
+    {
+      "source": "/areas/hertfordshire/hemel-hempstead/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment)",
+      "destination": "/areas/hertfordshire/hemel-hempstead",
+      "permanent": true
+    },
+    {
+      "source": "/areas/hertfordshire/st-albans/:service(house-clearance|end-of-tenancy-clearance|fly-tipping-removal|residential-waste|builders-waste-removal|electrical-equipment|rubble-wood-removal)",
+      "destination": "/areas/hertfordshire/st-albans",
+      "permanent": true
+    },
+    {
+      "source": "/areas/hertfordshire/stevenage/:service(fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|electrical-equipment|rubble-wood-removal)",
+      "destination": "/areas/hertfordshire/stevenage",
+      "permanent": true
+    },
+    {
+      "source": "/areas/hertfordshire/watford/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment)",
+      "destination": "/areas/hertfordshire/watford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/hertfordshire/welwyn/:service(office-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/hertfordshire/welwyn",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kent/bromley/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/kent/bromley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kent/dartford/:service(office-clearance|end-of-tenancy-clearance|commercial-clearance|residential-waste|builders-waste-removal|scrap-metal-collection)",
+      "destination": "/areas/kent/dartford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kent/gravesend/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|asbestos-removal)",
+      "destination": "/areas/kent/gravesend",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kent/maidstone/:service(end-of-tenancy-clearance|fly-tipping-removal|residential-waste|electrical-equipment|confidential-waste)",
+      "destination": "/areas/kent/maidstone",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kent/sevenoaks/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste)",
+      "destination": "/areas/kent/sevenoaks",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kent/swanley/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/kent/swanley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kent/tonbridge/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|commercial-clearance|garden-refuse|rubble-wood-removal)",
+      "destination": "/areas/kent/tonbridge",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/ashford/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/middlesex/ashford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/bedfont/:service",
+      "destination": "/areas/middlesex/bedfont",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/cowley/:service",
+      "destination": "/areas/middlesex/cowley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/cranford/:service",
+      "destination": "/areas/middlesex/cranford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/eastcote/:service",
+      "destination": "/areas/middlesex/eastcote",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/feltham/:service(house-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/middlesex/feltham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/hampton/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/middlesex/hampton",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/hampton-hill/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/middlesex/hampton-hill",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/hanworth/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/hanworth",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/harefield/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal)",
+      "destination": "/areas/middlesex/harefield",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/harlington/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/harlington",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/harrow/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/harrow",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/harrow-on-the-hill/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/middlesex/harrow-on-the-hill",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/hatch-end/:service",
+      "destination": "/areas/middlesex/hatch-end",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/hayes/:service(house-clearance|office-clearance|end-of-tenancy-clearance|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/middlesex/hayes",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/heston/:service(house-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/heston",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/hillingdon/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/middlesex/hillingdon",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/hillingdon-heath/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/hillingdon-heath",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/hounslow/:service(house-clearance|end-of-tenancy-clearance|skip-hire-alternative|residential-waste|garden-refuse|electrical-equipment)",
+      "destination": "/areas/middlesex/hounslow",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/ickenham/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/ickenham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/isleworth/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/middlesex/isleworth",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/kenton/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/kenton",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/north-harrow/:service",
+      "destination": "/areas/middlesex/north-harrow",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/northolt/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/middlesex/northolt",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/northwood/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/northwood",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/osterley/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/middlesex/osterley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/pinner/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal)",
+      "destination": "/areas/middlesex/pinner",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/rayners-lane/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/rayners-lane",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/ruislip/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/middlesex/ruislip",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/south-harrow/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/middlesex/south-harrow",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/southall/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/middlesex/southall",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/st-margarets/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/st-margarets",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/stanmore/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/middlesex/stanmore",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/teddington/:service(end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/teddington",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/twickenham/:service(end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/twickenham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/uxbridge/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/middlesex/uxbridge",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/wealdstone/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/middlesex/wealdstone",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/west-drayton/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal)",
+      "destination": "/areas/middlesex/west-drayton",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/whitton/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/middlesex/whitton",
+      "permanent": true
+    },
+    {
+      "source": "/areas/middlesex/yiewsley/:service",
+      "destination": "/areas/middlesex/yiewsley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/barnet/:service(house-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste)",
+      "destination": "/areas/north-london/barnet",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/camden/:service(house-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste)",
+      "destination": "/areas/north-london/camden",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/edgware/:service",
+      "destination": "/areas/north-london/edgware",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/edmonton/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/north-london/edmonton",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/enfield/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/north-london/enfield",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/finchley/:service(end-of-tenancy-clearance|fly-tipping-removal|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/north-london/finchley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/golders-green/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/north-london/golders-green",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/haringey/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|garden-refuse|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/north-london/haringey",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/hendon/:service",
+      "destination": "/areas/north-london/hendon",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/islington/:service(end-of-tenancy-clearance|skip-hire-alternative|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/north-london/islington",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/mill-hill/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|residential-waste|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/north-london/mill-hill",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/palmers-green/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/north-london/palmers-green",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/southgate/:service",
+      "destination": "/areas/north-london/southgate",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/tottenham/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/north-london/tottenham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/north-london/winchmore-hill/:service(house-clearance|office-clearance|end-of-tenancy-clearance|skip-hire-alternative|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal)",
+      "destination": "/areas/north-london/winchmore-hill",
+      "permanent": true
+    },
+    {
+      "source": "/areas/south-london/bromley/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/south-london/bromley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/south-london/croydon/:service(end-of-tenancy-clearance|skip-hire-alternative|strip-out-demolition|residential-waste|electrical-equipment)",
+      "destination": "/areas/south-london/croydon",
+      "permanent": true
+    },
+    {
+      "source": "/areas/south-london/greenwich/:service(office-clearance|end-of-tenancy-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/south-london/greenwich",
+      "permanent": true
+    },
+    {
+      "source": "/areas/south-london/lambeth/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/south-london/lambeth",
+      "permanent": true
+    },
+    {
+      "source": "/areas/south-london/lewisham/:service(office-clearance|end-of-tenancy-clearance|commercial-clearance|residential-waste|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/south-london/lewisham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/south-london/southwark/:service(house-clearance|office-clearance|end-of-tenancy-clearance|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/south-london/southwark",
+      "permanent": true
+    },
+    {
+      "source": "/areas/south-london/wandsworth/:service(office-clearance|end-of-tenancy-clearance|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/south-london/wandsworth",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/camberley/:service(end-of-tenancy-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|rubble-wood-removal)",
+      "destination": "/areas/surrey/camberley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/epsom/:service(office-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/surrey/epsom",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/farnham/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/surrey/farnham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/guildford/:service(office-clearance|end-of-tenancy-clearance|skip-hire-alternative|residential-waste|garden-refuse|builders-waste-removal|rubble-wood-removal)",
+      "destination": "/areas/surrey/guildford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/reigate/:service(end-of-tenancy-clearance|skip-hire-alternative|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|rubble-wood-removal|scrap-metal-collection)",
+      "destination": "/areas/surrey/reigate",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/shepperton/:service",
+      "destination": "/areas/surrey/shepperton",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/staines-upon-thames/:service",
+      "destination": "/areas/surrey/staines-upon-thames",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/stanwell/:service",
+      "destination": "/areas/surrey/stanwell",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/sunbury-on-thames/:service",
+      "destination": "/areas/surrey/sunbury-on-thames",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/sutton/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/surrey/sutton",
+      "permanent": true
+    },
+    {
+      "source": "/areas/surrey/woking/:service(house-clearance|end-of-tenancy-clearance|skip-hire-alternative|builders-waste-removal|electrical-equipment|confidential-waste|scrap-metal-collection)",
+      "destination": "/areas/surrey/woking",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/brentford/:service",
+      "destination": "/areas/west-london/brentford",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/kingsbury/:service",
+      "destination": "/areas/west-london/kingsbury",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/shepherd-s-bush/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
+      "destination": "/areas/west-london/shepherd-s-bush",
       "permanent": true
     },
     {
