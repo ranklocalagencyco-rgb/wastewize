@@ -4,6 +4,8 @@ import { areas } from '../../../../data/areas';
 import { services } from '../../../../data/services';
 import { serviceDetails } from '../../../../data/service-detail';
 import { townDetails } from '../../../../data/town-detail';
+import { pageOverrides } from '../../../../data/page-overrides';
+import { LEAF_KEEP_SET } from '../../../../lib/leaf-keep-set';
 
 export function getStaticPaths() {
   function slugify(str: string): string {
@@ -43,6 +45,16 @@ const nearbyTowns = area.towns.filter((t) => t !== town);
 
 const townKey     = `${areaSlug}/${slugify(town)}`;
 const townSlugStr = slugify(town);
+
+// Content rescue: render override content for leaf pages that are no longer being generated.
+const rescuedOverrides = Object.entries(pageOverrides)
+  .filter(([key]) => key.startsWith(`${areaSlug}/${townSlugStr}/`) && !LEAF_KEEP_SET.has(key))
+  .map(([key, data]) => {
+    const serviceSlug = key.split('/')[2];
+    const svc = services.find((s) => (s.href.startsWith('/services/') ? s.href.slice(10) : s.href.slice(1)) === serviceSlug);
+    return { serviceTitle: svc?.title ?? serviceSlug, ...data };
+  });
+
 const svcForJs    = services.map((s) => {
   const slug = svcSlug(s.href);
   return {
@@ -542,6 +554,36 @@ const postcode    = detail?.postcode ?? null;
       </div>
     </section>
   )}
+
+  <!-- ── Rescued service content (pages removed from leaf-level but content preserved here) ── -->
+  {rescuedOverrides.length > 0 && rescuedOverrides.map((ov) => (
+    <section class="py-12 sm:py-16 bg-brand-dark border-t border-white/8" aria-labelledby={`rescued-${ov.serviceTitle.toLowerCase().replace(/\s+/g,'-')}-heading`}>
+      <div class="container mx-auto px-4 sm:px-6">
+        <div class="max-w-3xl">
+          <span class="text-xs font-semibold tracking-widest uppercase text-brand-lime mb-3 block">
+            {ov.serviceTitle} in {town}
+          </span>
+          <h2 id={`rescued-${ov.serviceTitle.toLowerCase().replace(/\s+/g,'-')}-heading`}
+              class="text-2xl sm:text-3xl font-bold text-white mb-6">
+            {ov.serviceTitle} — Local Notes for {town}
+          </h2>
+          <div class="prose prose-sm prose-invert max-w-none text-white/60 leading-relaxed space-y-4 mb-8">
+            {ov.localContext.split('\n\n').map((para: string) => <p>{para.trim()}</p>)}
+          </div>
+          {ov.faqs && ov.faqs.length > 0 && (
+            <dl class="flex flex-col gap-4">
+              {ov.faqs.map((faq: { q: string; a: string }) => (
+                <div class="bg-brand-dark-card border border-white/10 rounded-[12px] p-5">
+                  <dt class="text-[15px] font-semibold text-white mb-2">{faq.q}</dt>
+                  <dd class="text-[13px] text-white/60 leading-relaxed">{faq.a}</dd>
+                </div>
+              ))}
+            </dl>
+          )}
+        </div>
+      </div>
+    </section>
+  ))}
 
   <!-- ── FAQ ── -->
   <section class="py-12 sm:py-16 lg:py-20 bg-brand-dark border-t border-white/8" aria-labelledby="faq-heading">

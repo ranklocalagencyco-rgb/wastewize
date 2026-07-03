@@ -6,6 +6,7 @@ import { areas } from '../../../../data/areas';
 import { townDetails } from '../../../../data/town-detail';
 import { pageOverrides } from '../../../../data/page-overrides';
 import { buildAreaMeta, buildAreaTitle } from '../../../../utils/meta';
+import { LEAF_KEEP_SET } from '../../../../lib/leaf-keep-set';
 
 function slugify(str: string): string {
   return str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -36,6 +37,8 @@ export function getStaticPaths() {
           props: { town, areaSlug: area.slug, svc },
         }))
     )
+  ).filter(({ params }) =>
+    LEAF_KEEP_SET.has(`${params.areaSlug}/${params.townSlug}/${params.serviceSlug}`)
   );
 }
 

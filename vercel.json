@@ -231,6 +231,11 @@
     { "source": "/areas/north-london/hackney",                         "destination": "/areas/east-london/hackney",                         "permanent": true },
     { "source": "/areas/north-london/hackney/:service",                "destination": "/areas/east-london/hackney/:service",                "permanent": true },
     {
+      "source": "/areas/:area/:town/:service",
+      "destination": "/areas/:area/:town",
+      "permanent": true
+    },
+    {
       "source": "/areas/:areaSlug",
       "destination": "/areas",
       "permanent": true
