@@ -442,6 +442,46 @@
       "permanent": true
     },
     {
+      "source": "/areas/west-london/kensington/:service",
+      "destination": "/areas/central-london/kensington/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/west-london/kensington",
+      "destination": "/areas/central-london/kensington",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kent/bromley/:service(strip-out-demolition|commercial-clearance|asbestos-removal)",
+      "destination": "/areas/south-london/bromley/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kent/bromley/:service",
+      "destination": "/areas/south-london/bromley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/kent/bromley",
+      "destination": "/areas/south-london/bromley",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/burnham/:service(commercial-clearance|asbestos-removal)",
+      "destination": "/areas/buckinghamshire/burnham/:service",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/burnham/:service",
+      "destination": "/areas/buckinghamshire/burnham",
+      "permanent": true
+    },
+    {
+      "source": "/areas/berkshire/burnham",
+      "destination": "/areas/buckinghamshire/burnham",
+      "permanent": true
+    },
+    {
       "source": "/areas/berkshire/ascot/:service(fly-tipping-removal|skip-hire-alternative|strip-out-demolition|builders-waste-removal|rubble-wood-removal|scrap-metal-collection)",
       "destination": "/areas/berkshire/ascot",
       "permanent": true
@@ -454,11 +494,6 @@
     {
       "source": "/areas/berkshire/bracknell/:service(skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|confidential-waste)",
       "destination": "/areas/berkshire/bracknell",
-      "permanent": true
-    },
-    {
-      "source": "/areas/berkshire/burnham/:service(house-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
-      "destination": "/areas/berkshire/burnham",
       "permanent": true
     },
     {
@@ -909,11 +944,6 @@
     {
       "source": "/areas/hertfordshire/welwyn/:service(office-clearance|fly-tipping-removal|strip-out-demolition|commercial-clearance|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|confidential-waste|rubble-wood-removal)",
       "destination": "/areas/hertfordshire/welwyn",
-      "permanent": true
-    },
-    {
-      "source": "/areas/kent/bromley/:service(house-clearance|office-clearance|end-of-tenancy-clearance|fly-tipping-removal|skip-hire-alternative|strip-out-demolition|residential-waste|garden-refuse|builders-waste-removal|electrical-equipment|asbestos-removal|rubble-wood-removal|scrap-metal-collection)",
-      "destination": "/areas/kent/bromley",
       "permanent": true
     },
     {

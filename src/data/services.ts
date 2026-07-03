@@ -23,6 +23,17 @@ export const services: Service[] = [
     href:      '/services/house-clearance',
   },
   {
+    id:        'flat-clearance',
+    title:     'Flat Clearance',
+    cat:       'clearance',
+    catLabel:  'Clearance',
+    icon:      'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4',
+    shortDesc: 'Flat & apartment clearances for tenants, landlords & letting agents. From £150.',
+    desc:      'Full flat and apartment clearances across London — end-of-tenancy, landlord, and letting-agent clearances from studios to mansion block apartments. Stairs, no lift, and permit parking all handled. EA-licensed, 99% landfill diversion.',
+    pills:     ['From £150', 'EA Licensed', 'Same-week availability'],
+    href:      '/services/flat-clearance',
+  },
+  {
     id:        'office-clearance',
     title:     'Office Clearance',
     cat:       'clearance',

@@ -60,7 +60,7 @@ export const areas: Area[] = [
       'Ealing',
       'Hammersmith',
       'Hanwell',
-      'Kensal Green', 'Kensington', 'Kilburn', 'Kingsbury',
+      'Kensal Green', 'Kilburn', 'Kingsbury',
       'Maida Hill', 'Maida Vale',
       'North Kensington',
       'Notting Hill',
@@ -82,7 +82,7 @@ export const areas: Area[] = [
     region: 'Home Counties',
     slug:   'kent',
     desc:   'Strip-outs, scrap metal, and specialist waste services across North and West Kent from our London depot.',
-    towns:  ['Bromley', 'Dartford', 'Gravesend', 'Maidstone', 'Sevenoaks', 'Swanley', 'Tonbridge'],
+    towns:  ['Dartford', 'Gravesend', 'Maidstone', 'Sevenoaks', 'Swanley', 'Tonbridge'],
   },
   {
     name:   'Essex',
@@ -104,7 +104,7 @@ export const areas: Area[] = [
     slug:   'berkshire',
     desc:   'End-to-end waste solutions for Berkshire offices, retail parks, and development sites with full duty-of-care documentation.',
     towns:  [
-      'Ascot', 'Binfield', 'Bracknell', 'Burnham',
+      'Ascot', 'Binfield', 'Bracknell',
       'Caversham', 'Cippenham', 'Colnbrook', 'Cookham', 'Crowthorne',
       'Datchet',
       'Earley', 'Eton',

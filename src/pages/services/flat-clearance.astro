@@ -1,0 +1,346 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+const BASE = 'https://wastewize.co.uk';
+
+const faqs = [
+  {
+    q: 'How much does flat clearance cost in London?',
+    a: 'Flat clearance in London typically costs between £150 for a studio and £550 for a large three-bedroom apartment. The final price depends on volume, floor level, and access — a fourth-floor flat with no lift takes longer than a ground-floor flat with parking outside. WasteWize provides a free, fixed quote within 2 hours; send photos for the fastest estimate.',
+  },
+  {
+    q: 'Can you clear a flat with no lift?',
+    a: 'Yes — most of London\'s converted Victorian and Edwardian flats have no lift, and we clear them every week. Our teams carry everything down internal staircases by hand, including sofas, wardrobes, and white goods. Tell us the floor level when booking so we allocate the right manpower; there is no automatic surcharge for stairs on standard clearances.',
+  },
+  {
+    q: 'Do you handle parking permits and restricted access?',
+    a: 'Yes. In permit-controlled zones and red routes we arrange the appropriate parking or work within loading windows agreed with the building manager. For mansion blocks with restricted access hours or resident-notification rules, we confirm the requirements with the managing agent before the clearance day so the job runs without interruption.',
+  },
+  {
+    q: 'Can you clear a flat between tenancies without me being there?',
+    a: 'Yes — key or lockbox access is sufficient. Most of our flat clearances are booked by landlords and letting agents who are not on-site. We clear the property, photograph it on completion, and send confirmation with the Waste Transfer Note. Agents managing multiple properties can set up a direct account with a single point of contact.',
+  },
+  {
+    q: 'Are you licensed to carry out flat clearances in London?',
+    a: 'Yes. WasteWize UK holds an Upper-Tier Environment Agency Waste Carrier Licence (CBDU335711) and £5m public liability insurance. You receive a Duty of Care Waste Transfer Note on every clearance — your legal protection under the Environmental Protection Act 1990.',
+  },
+  {
+    q: 'What happens to the furniture and items you remove from flats?',
+    a: 'We achieve a 99% landfill diversion rate. Reusable furniture goes to local charities, metals to certified recyclers, and electronics are processed under WEEE regulations. Only what cannot be recovered goes to energy-from-waste — nothing to landfill if we can help it.',
+  },
+  {
+    q: 'How quickly can you clear a flat in London?',
+    a: 'Same-week availability across all London zones, with next-day and often same-day service for smaller flats. End-of-tenancy deadlines are our speciality — a one-bedroom flat is typically cleared in 2–3 hours, so a morning booking can have the property ready for an afternoon check-in inspection.',
+  },
+];
+
+const pricingRows = [
+  { size: 'Studio Flat',                 low: '£150', high: '£250', note: 'One load'       },
+  { size: '1-Bedroom Flat',              low: '£200', high: '£350', note: 'One load'       },
+  { size: '2-Bedroom Flat',              low: '£300', high: '£450', note: 'One–two loads'  },
+  { size: '3-Bedroom / Mansion Block',   low: '£400', high: '£550', note: 'Two loads'      },
+  { size: 'Part Clearance / Single Items', low: '£50', high: '£150', note: 'Per collection' },
+  { size: 'Block / Portfolio Clearances', low: 'POA',  high: 'POA',  note: 'Account terms'  },
+];
+---
+
+<Layout
+  title="Flat Clearance London | End of Tenancy & Landlord | WasteWize UK"
+  description="Flat clearance across London. Studios to mansion blocks — stairs, no lift, permit parking all handled. EA-licensed, from £150. Free quote, same-week availability."
+>
+
+  <Fragment slot="head">
+    <script type="application/ld+json" is:inline set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home",           "item": `${BASE}/` },
+        { "@type": "ListItem", "position": 2, "name": "Services",       "item": `${BASE}/services` },
+        { "@type": "ListItem", "position": 3, "name": "Flat Clearance", "item": `${BASE}/services/flat-clearance` },
+      ]
+    })} />
+
+    <script type="application/ld+json" is:inline set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Flat Clearance London",
+      "url": `${BASE}/services/flat-clearance`,
+      "description": "Professional flat and apartment clearance for tenants, landlords, and letting agents across London. Studios to mansion block apartments — stairs, no lift, and permit parking all handled. EA-licensed, 99% landfill diversion, same-week availability.",
+      "serviceType": "Flat Clearance",
+      "areaServed": [
+        { "@type": "AdministrativeArea", "name": "London" },
+        { "@type": "AdministrativeArea", "name": "Surrey" },
+        { "@type": "AdministrativeArea", "name": "Middlesex" },
+        { "@type": "AdministrativeArea", "name": "Hertfordshire" },
+        { "@type": "AdministrativeArea", "name": "Essex" },
+        { "@type": "AdministrativeArea", "name": "Berkshire" },
+        { "@type": "AdministrativeArea", "name": "Kent" },
+      ],
+      "provider": {"@type":"LocalBusiness","@id":"https://wastewize.co.uk/#business"},
+      "offers": {
+        "@type": "AggregateOffer",
+        "priceCurrency": "GBP",
+        "lowPrice": "150",
+        "highPrice": "550",
+        "offerCount": "6"
+      }
+    })} />
+
+    <script type="application/ld+json" is:inline set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": faqs.map(({ q, a }) => ({
+        "@type": "Question",
+        "name": q,
+        "acceptedAnswer": { "@type": "Answer", "text": a }
+      }))
+    })} />
+  </Fragment>
+
+  <!-- Breadcrumb -->
+  <nav aria-label="Breadcrumb" class="bg-brand-dark border-b border-white/8">
+    <div class="container mx-auto px-4 sm:px-6 py-3">
+      <ol class="flex flex-wrap items-center gap-1.5 text-xs text-white/40">
+        <li><a href="/" class="hover:text-white/70 transition-colors">Home</a></li>
+        <li aria-hidden="true" class="text-white/20">/</li>
+        <li><a href="/services" class="hover:text-white/70 transition-colors">Services</a></li>
+        <li aria-hidden="true" class="text-white/20">/</li>
+        <li class="text-white/70" aria-current="page">Flat Clearance</li>
+      </ol>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="bg-brand-dark py-14 sm:py-20 lg:py-24 border-b border-white/8">
+    <div class="container mx-auto px-4 sm:px-6">
+      <div class="max-w-3xl">
+        <span class="text-xs font-semibold tracking-widest uppercase text-brand-lime mb-4 block">
+          Flat Clearance · London-Wide
+        </span>
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold text-white mb-5 leading-[1.06]">
+          Flat Clearance<br />
+          <span class="text-brand-lime">Across London</span>
+        </h1>
+        <p class="text-lg sm:text-xl text-white/60 leading-relaxed max-w-2xl mb-8">
+          Complete flat and apartment clearances for tenants, landlords, and letting agents — from studios to mansion block apartments. Stairs, no lift, permit parking: all handled. From £150, EA-licensed, same-week availability.
+        </p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <a href="tel:+447929771954"
+             class="inline-flex items-center gap-2 bg-brand-forest text-white px-7 py-4 rounded-[8px] text-base font-semibold hover:bg-brand-forest-dark hover:-translate-y-0.5 hover:shadow-cta transition-all duration-200">
+            <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+              <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+            </svg>
+            Call 07929 771954
+          </a>
+          <a href="/contact"
+             class="inline-flex items-center gap-2 border border-white/20 text-white/80 px-7 py-4 rounded-[8px] text-base font-semibold hover:border-brand-lime/50 hover:text-white transition-all duration-200">
+            Get a Free Quote
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Trust strip -->
+        <div class="mt-10 flex flex-wrap gap-5">
+          {[
+            { v: 'EA Licensed',      l: 'CBDU335711'         },
+            { v: '£5m',              l: 'Public Liability'   },
+            { v: '99%',              l: 'Landfill Diversion' },
+            { v: 'Same Week',        l: 'Availability'       },
+            { v: 'WTN Issued',       l: 'On Every Job'       },
+          ].map(({ v, l }) => (
+            <div class="flex flex-col">
+              <span class="text-brand-lime font-bold text-lg">{v}</span>
+              <span class="text-white/40 text-xs">{l}</span>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Why flats are different -->
+  <section class="py-14 sm:py-18 bg-brand-dark border-b border-white/8">
+    <div class="container mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">Flat Clearance Is Not House Clearance</h2>
+      <p class="text-white/60 mb-6 max-w-2xl">
+        Clearing a London flat brings challenges a house never does — and pricing a flat like a house means either overpaying or a crew that arrives unprepared. We plan every flat clearance around three things:
+      </p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-8">
+        {[
+          { icon: 'M3 4h13M3 8h9m-9 4h6m4 0l4-4m0 0l4 4m-4-4v12', title: 'Access & Stairs', desc: 'Converted Victorian flats, narrow communal staircases, no lift above the ground floor — we bring the manpower to carry everything down by hand, from any floor.' },
+          { icon: 'M9 17a2 2 0 11-4 0 2 2 0 014 0zM19 17a2 2 0 11-4 0 2 2 0 014 0zM13 16V6a1 1 0 00-1-1H4a1 1 0 00-1 1v10a1 1 0 001 1h1m8-1a1 1 0 01-1 1H9m4-1V8a1 1 0 011-1h2.586a1 1 0 01.707.293l3.414 3.414a1 1 0 01.293.707V16a1 1 0 01-1 1h-1m-6-1a1 1 0 001 1h1M5 17a2 2 0 104 0m-4 0a2 2 0 114 0m6 0a2 2 0 104 0m-4 0a2 2 0 114 0', title: 'Parking & Permits', desc: 'Permit zones, red routes, and loading restrictions across inner London. We arrange parking or work within agreed loading windows — the clearance never stalls at the kerb.' },
+          { icon: 'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4', title: 'Building Rules', desc: 'Mansion blocks and managed buildings restrict access hours and require resident notification. We confirm the rules with your managing agent before the day.' },
+        ].map(({ icon, title, desc }) => (
+          <div class="bg-brand-dark-card border border-white/10 rounded-[12px] p-6 flex gap-4">
+            <div class="w-10 h-10 rounded-[8px] bg-brand-lime/10 flex items-center justify-center shrink-0">
+              <svg class="w-5 h-5 text-brand-lime" fill="none" stroke="currentColor" stroke-width="1.7" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" d={icon}/>
+              </svg>
+            </div>
+            <div>
+              <h3 class="text-[15px] font-semibold text-white mb-1">{title}</h3>
+              <p class="text-sm text-white/50 leading-relaxed">{desc}</p>
+            </div>
+          </div>
+        ))}
+      </div>
+      <p class="text-white/60 max-w-3xl leading-relaxed">
+        We clear every kind of London flat: purpose-built apartments, converted Victorian and Edwardian flats, Edwardian mansion blocks, ex-local-authority flats, and new-build developments with concierge sign-in. Everything goes — furniture, white goods, mattresses, carpets, electronics, and bagged waste — cleared in a single visit under EA Waste Carrier Licence
+        <a href="https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711" rel="noopener" target="_blank" class="text-brand-lime hover:underline">CBDU335711</a>,
+        with a Duty of Care Waste Transfer Note issued on completion.
+      </p>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="py-16 sm:py-20 bg-brand-dark-card border-b border-white/8" aria-labelledby="process-heading">
+    <div class="container mx-auto px-4 sm:px-6 max-w-5xl">
+      <div class="text-center mb-12">
+        <span class="text-xs font-semibold tracking-widest uppercase text-brand-lime mb-3 block">Step by Step</span>
+        <h2 id="process-heading" class="font-display text-2xl sm:text-3xl font-bold text-white">
+          How Our Flat Clearance Service Works
+        </h2>
+        <p class="mt-3 text-sm text-white/50 max-w-xl mx-auto">
+          Every job follows the same documented process — from first contact to final Waste Transfer Note.
+        </p>
+      </div>
+      <div class="relative">
+        <div class="hidden lg:block absolute top-10 left-[8%] right-[8%] h-[2px]
+                    bg-gradient-to-r from-brand-lime/20 via-brand-lime/50 to-brand-lime/20"
+             aria-hidden="true"></div>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-4 relative z-10">
+          {[
+            { title: 'Free Quote',        desc: 'Call 07929 771954 or send photos. We provide a fixed price within 2 hours — floor level and access included.' },
+            { title: 'Book a Date',       desc: 'Same-week availability London-wide. Key or lockbox access is fine — you don’t need to be there.' },
+            { title: 'We Arrive & Clear', desc: 'Our team carries everything out — stairs, lift, or loading bay — and leaves the flat empty and swept.' },
+            { title: 'WTN Issued',        desc: 'You receive an EA Waste Transfer Note confirming legal, compliant disposal.' },
+          ].map(({ title, desc }, i) => (
+            <div class="flex flex-col items-center text-center gap-3">
+              <div class="w-20 h-20 rounded-full bg-brand-dark border-2 border-brand-lime/30
+                          flex items-center justify-center relative shrink-0
+                          hover:border-brand-lime hover:bg-brand-lime/10
+                          transition-all duration-300 group/step">
+                <span class="text-brand-lime font-bold text-lg group-hover/step:scale-110 transition-transform duration-300">
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <span class="absolute -top-2 -right-2 w-6 h-6 rounded-full bg-brand-lime
+                             text-[10px] font-bold text-brand-dark flex items-center
+                             justify-center leading-none" aria-hidden="true">
+                  {i + 1}
+                </span>
+              </div>
+              <div>
+                <p class="text-sm font-semibold text-white mb-1">{title}</p>
+                <p class="text-[11px] text-white/40 leading-snug">{desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing table -->
+  <section class="py-14 sm:py-18 bg-brand-dark border-b border-white/8" id="prices">
+    <div class="container mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">Flat Clearance Prices London</h2>
+      <p class="text-white/60 mb-10 max-w-2xl">Guide prices — final quote depends on volume, floor level, and access. All prices include labour, transport, and EA-licensed disposal. No hidden fees, no stair surcharge on standard clearances.</p>
+      <div class="overflow-x-auto rounded-[12px] border border-white/10">
+        <table class="w-full text-sm">
+          <thead>
+            <tr class="bg-brand-dark-card border-b border-white/10">
+              <th class="text-left px-5 py-4 text-white/50 font-semibold uppercase tracking-wider text-xs">Flat Size</th>
+              <th class="text-left px-5 py-4 text-white/50 font-semibold uppercase tracking-wider text-xs">From</th>
+              <th class="text-left px-5 py-4 text-white/50 font-semibold uppercase tracking-wider text-xs">Up to</th>
+              <th class="text-left px-5 py-4 text-white/50 font-semibold uppercase tracking-wider text-xs">Typical Loads</th>
+            </tr>
+          </thead>
+          <tbody>
+            {pricingRows.map(({ size, low, high, note }, i) => (
+              <tr class={`border-b border-white/6 last:border-0 ${i % 2 === 0 ? 'bg-brand-dark' : 'bg-brand-dark-card/40'}`}>
+                <td class="px-5 py-4 text-white font-medium">{size}</td>
+                <td class="px-5 py-4 text-brand-lime font-bold">{low}</td>
+                <td class="px-5 py-4 text-white/70">{high}</td>
+                <td class="px-5 py-4 text-white/40 text-xs">{note}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-4 text-xs text-white/30">Prices exclude VAT. Fridges and freezers attract a small regulated-disposal charge under WEEE rules. <a href="/contact" class="text-brand-lime hover:underline">Get your exact quote →</a></p>
+    </div>
+  </section>
+
+  <!-- Who we serve -->
+  <section class="py-14 sm:py-18 bg-brand-dark border-b border-white/8">
+    <div class="container mx-auto px-4 sm:px-6">
+      <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">Who Uses Our Flat Clearance Service</h2>
+      <p class="text-white/60 mb-10 max-w-2xl">Most of our flat clearances are booked around a tenancy — starting one, ending one, or getting a property back on the market between the two.</p>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+        {[
+          { title: 'Landlords',        desc: 'End-of-tenancy clearances turned around fast — key access is enough, and the WTN goes straight into your property records.' },
+          { title: 'Letting Agents',   desc: 'Direct account arrangements for agents managing multiple flats: one contact, direct invoicing, unaccompanied attendance with a lockbox code.' },
+          { title: 'Tenants',          desc: 'Moving out and can’t take everything? We clear unwanted furniture and bulky items before your check-out inspection.' },
+          { title: 'Block Managers',   desc: 'Communal area clearances, abandoned-flat clearances, and portfolio arrangements for managed and mansion blocks.' },
+        ].map(({ title, desc }) => (
+          <div class="bg-brand-dark-card border border-white/10 rounded-[12px] p-6">
+            <h3 class="text-[15px] font-semibold text-brand-lime mb-2">{title}</h3>
+            <p class="text-sm text-white/50 leading-relaxed">{desc}</p>
+          </div>
+        ))}
+      </div>
+      <p class="mt-8 text-white/60 max-w-3xl leading-relaxed">
+        We cover every London zone — from central mansion blocks and converted period flats in the west, through new-build developments in the east, to ex-local-authority and purpose-built stock across north and south London — plus flats in the surrounding Home Counties commuter towns. Wherever the flat is, the process is the same: fixed quote up front, licensed disposal, and a Waste Transfer Note in your inbox when the job is done.
+      </p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="py-14 sm:py-18 bg-brand-dark border-b border-white/8" aria-labelledby="fc-faq-heading">
+    <div class="container mx-auto px-4 sm:px-6 max-w-2xl mx-auto">
+      <h2 id="fc-faq-heading" class="font-display text-2xl sm:text-3xl font-bold text-white mb-8">
+        Flat Clearance FAQ
+      </h2>
+      <dl class="flex flex-col gap-4">
+        {faqs.map(({ q, a }) => (
+          <div class="bg-brand-dark-card border border-white/10 rounded-[12px] p-6">
+            <dt class="text-[15px] font-semibold text-white mb-2 flex items-start gap-3">
+              <span class="text-brand-lime shrink-0 mt-0.5" aria-hidden="true">Q</span>
+              {q}
+            </dt>
+            <dd class="text-sm leading-relaxed text-white/60 pl-6">{a}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="py-14 sm:py-20 bg-brand-dark-card border-t border-white/8">
+    <div class="container mx-auto px-4 sm:px-6 max-w-2xl mx-auto text-center">
+      <h2 class="font-display text-2xl sm:text-3xl font-bold text-white mb-3">
+        Ready to Book Your Flat Clearance?
+      </h2>
+      <p class="text-white/60 mb-8 leading-relaxed">
+        Call us for an instant quote — or send photos via the form and we'll respond within 2 hours. Same-week availability across every London zone.
+      </p>
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+        <a href="tel:+447929771954"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-brand-forest text-white px-8 py-4 rounded-[8px] text-base font-semibold hover:bg-brand-forest-dark hover:shadow-cta hover:-translate-y-0.5 transition-all duration-200">
+          <svg class="w-5 h-5 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">
+            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+          </svg>
+          07929 771954
+        </a>
+        <a href="/contact"
+           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 border border-white/20 text-white/80 px-8 py-4 rounded-[8px] text-base font-semibold hover:border-brand-lime/50 hover:text-white transition-all duration-200">
+          Send an Enquiry →
+        </a>
+      </div>
+    </div>
+  </section>
+
+</Layout>
