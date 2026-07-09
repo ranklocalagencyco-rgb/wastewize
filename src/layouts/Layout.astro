@@ -94,6 +94,9 @@ const canonicalHref = Astro.url.pathname === '/'
     })();
   </script>
 
+  <!-- WebMCP: registers agent tools (quote, coverage, services) — origin-trial token served via vercel.json header -->
+  <script src="/webmcp.js" defer is:inline></script>
+
   <!-- Page-specific head content (JSON-LD, extra meta, etc.) -->
   <slot name="head" />
 </head>
