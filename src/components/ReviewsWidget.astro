@@ -1,4 +1,6 @@
 ---
+import { BUSINESS_RATING } from '../data/business';
+
 const reviews = [
   {
     name: 'Rob John',
@@ -126,7 +128,7 @@ const reviews = [
                 </svg>
               ))}
             </div>
-            <span class="text-xs text-white/50">4.9 average · 17 reviews</span>
+            <span class="text-xs text-white/50">{BUSINESS_RATING.ratingValue} average · {BUSINESS_RATING.reviewCount} reviews</span>
           </div>
         </div>
       </div>

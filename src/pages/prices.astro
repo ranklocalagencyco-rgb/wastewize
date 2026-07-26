@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { BUSINESS_RATING } from '../data/business';
 
 const BASE = 'https://wastewize.co.uk';
 
@@ -63,7 +64,8 @@ const faqs = [
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "@id": "https://wastewize.co.uk/#business"
+      "@id": "https://wastewize.co.uk/#business",
+      "aggregateRating": BUSINESS_RATING
     })} />
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
