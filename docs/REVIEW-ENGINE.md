@@ -84,8 +84,9 @@ Reply to **every** review within a few days, and name the **service + area** in 
 
 ## Print assets (ready in this folder)
 
+- **[review-lanyard-card.html](review-lanyard-card.html)** — full print-ready lanyard card (74×105mm, front + back, logo + QR + trust panel). Open in a browser → Ctrl+P → Save as PDF at 100% with background graphics ON → hand the PDF to any print shop with the spec printed inside the file.
 - **[review-qr.png](review-qr.png)** — for the Waste Transfer Note footer / email signature
-- **[review-qr.svg](review-qr.svg)** — vector version for print (business cards, laminated van card: *"Happy with the job? Scan to leave a review — 60 seconds"*)
+- **[review-qr.svg](review-qr.svg)** — vector version for print (business cards, van stickers)
 
 Both encode the review link with high error correction, so they scan reliably even printed small or laminated.
 
