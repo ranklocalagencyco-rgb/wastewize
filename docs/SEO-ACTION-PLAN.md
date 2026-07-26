@@ -83,7 +83,7 @@ Everything else is picked up automatically via the sitemap (`/sitemap-index.xml`
   - Add each service line as a named **Service** with a description
   - Set the max **20 service areas** as counties + big towns (Reading, Slough, Windsor, Staines, Woking, Guildford, Watford, St Albans, Chelmsford, Romford…), not villages
   - UTM-tag the website link; monthly posts (before/after jobs, licence-check PSAs); seed Q&A ("Are you licensed?" → answer citing CBDU335711)
-- [ ] **Review engine** (1 hr setup, then habit) — target 23 → 75+ reviews in 12 months.
+- [ ] **Review engine** (1 hr setup, then habit) — target 23 → 75+ reviews in 12 months. **Full kit with templates: [REVIEW-ENGINE.md](REVIEW-ENGINE.md)** — just needs the review short link pasted in (GBP panel → "Ask for reviews" → copy link).
   - Review QR/link in the Waste Transfer Note handover email
   - Ask every client at sign-off to mention **service + town** ("builders waste collection in Slough") — review text feeds local-pack keyword matching
   - Reply to every review naming the service + area; weekly cadence beats bursts
