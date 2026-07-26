@@ -77,7 +77,7 @@ Everything else is picked up automatically via the sitemap (`/sitemap-index.xml`
 
 ## Step 2 — Free trust layer (this week, ~1 day total, £52)
 
-- [ ] **Google Business Profile overhaul** (1–2 hrs) — the biggest local-pack lever.
+- [x] **Google Business Profile overhaul** — DONE 26 Jul 2026 (categories incl. Shredding service, services cleaned, 20 service areas, UTM website link).
   - Primary category: **Waste management service**
   - Secondary categories: **Garbage collection service**, **Debris removal service**, **Shredding service** (exists as a GBP category; almost no waste competitor uses it — free differentiation for confidential waste)
   - Add each service line as a named **Service** with a description
