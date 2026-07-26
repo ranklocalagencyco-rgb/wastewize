@@ -23,23 +23,23 @@
 GSC caps manual requests (~10–12/day), so work through this list one day at a time:
 Search Console → URL Inspection → paste URL → **Request Indexing**.
 
-### Day 1 — hubs + hottest mid-tail queries
+### Batch 1 — DONE 26 Jul 2026 (quota hit at 10/day)
 
-- [ ] https://wastewize.co.uk/services/builders-waste-removal
-- [ ] https://wastewize.co.uk/services/asbestos-removal
-- [ ] https://wastewize.co.uk/services/confidential-waste
-- [ ] https://wastewize.co.uk/services/commercial-clearance
-- [ ] https://wastewize.co.uk/areas/west-london/brentford/builders-waste-removal
-- [ ] https://wastewize.co.uk/areas/berkshire/windsor/builders-waste-removal
-- [ ] https://wastewize.co.uk/areas/berkshire/bracknell/builders-waste-removal
-- [ ] https://wastewize.co.uk/areas/berkshire/reading/builders-waste-removal
-- [ ] https://wastewize.co.uk/areas/berkshire/slough/builders-waste-removal
-- [ ] https://wastewize.co.uk/areas/surrey/woking/asbestos-removal
+- [x] https://wastewize.co.uk/services/builders-waste-removal
+- [x] https://wastewize.co.uk/services/asbestos-removal
+- [x] https://wastewize.co.uk/services/confidential-waste
+- [x] https://wastewize.co.uk/services/commercial-clearance
+- [x] https://wastewize.co.uk/areas/west-london/brentford/builders-waste-removal
+- [x] https://wastewize.co.uk/areas/berkshire/windsor/builders-waste-removal
+- [x] https://wastewize.co.uk/areas/berkshire/bracknell/builders-waste-removal
+- [x] https://wastewize.co.uk/areas/berkshire/reading/builders-waste-removal
+- [x] https://wastewize.co.uk/areas/berkshire/slough/builders-waste-removal
+- [x] https://wastewize.co.uk/areas/surrey/woking/asbestos-removal
+
+### Batch 2 — 27 Jul (quota allows ~10; stop when blocked)
+
 - [ ] https://wastewize.co.uk/areas/surrey/guildford/asbestos-removal
 - [ ] https://wastewize.co.uk/areas/hertfordshire/st-albans/asbestos-removal
-
-### Day 2 — restored earner pages
-
 - [ ] https://wastewize.co.uk/areas/east-london/hackney/office-clearance
 - [ ] https://wastewize.co.uk/areas/east-london/hackney/house-clearance
 - [ ] https://wastewize.co.uk/areas/east-london/hackney/commercial-clearance
@@ -48,19 +48,22 @@ Search Console → URL Inspection → paste URL → **Request Indexing**.
 - [ ] https://wastewize.co.uk/areas/central-london/kensington/house-clearance
 - [ ] https://wastewize.co.uk/areas/central-london/kensington/office-clearance
 - [ ] https://wastewize.co.uk/areas/central-london/mayfair/office-clearance
+
+### Batch 3 — 28 Jul
+
 - [ ] https://wastewize.co.uk/areas/central-london/mayfair/commercial-clearance
 - [ ] https://wastewize.co.uk/areas/central-london/marylebone/asbestos-removal
 - [ ] https://wastewize.co.uk/areas/west-london/shepherd-s-bush/house-clearance
 - [ ] https://wastewize.co.uk/areas/west-london/wembley/scrap-metal-collection
-
-### Day 3 — remaining restored + mid-tail
-
 - [ ] https://wastewize.co.uk/areas/surrey/staines-upon-thames/commercial-clearance
 - [ ] https://wastewize.co.uk/areas/surrey/sunbury-on-thames/fly-tipping-removal
 - [ ] https://wastewize.co.uk/areas/north-london/edgware/builders-waste-removal
 - [ ] https://wastewize.co.uk/areas/north-london/southgate/office-clearance
 - [ ] https://wastewize.co.uk/areas/south-london/bromley/confidential-waste
 - [ ] https://wastewize.co.uk/areas/buckinghamshire/burnham/office-clearance
+
+### Batch 4 — 29 Jul
+
 - [ ] https://wastewize.co.uk/areas/central-london/harley-street/confidential-waste
 - [ ] https://wastewize.co.uk/areas/central-london/soho/confidential-waste
 - [ ] https://wastewize.co.uk/areas/berkshire/maidenhead/builders-waste-removal
