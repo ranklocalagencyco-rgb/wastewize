@@ -2,6 +2,12 @@
 import Layout from '../../layouts/Layout.astro';
 import { services } from '../../data/services';
 import { serviceDetails } from '../../data/service-detail';
+import { BUSINESS_RATING } from '../../data/business';
+import { LEAF_KEEP_SET } from '../../lib/leaf-keep-set';
+
+function slugify(str: string): string {
+  return str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
+}
 
 export function getStaticPaths() {
   const STANDALONE_SLUGS = new Set([
@@ -74,6 +80,13 @@ const pageUrl    = `${BASE}${svc.href}`;
         "name": q,
         "acceptedAnswer": { "@type": "Answer", "text": a }
       }))
+    })} />
+
+    <script type="application/ld+json" is:inline set:html={JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "@id": "https://wastewize.co.uk/#business",
+      "aggregateRating": BUSINESS_RATING
     })} />
   </Fragment>
 
@@ -461,18 +474,27 @@ const pageUrl    = `${BASE}${svc.href}`;
           { zone: 'Kent',            slug: 'kent',            towns: ['Bromley', 'Sevenoaks', 'Maidstone']          },
           { zone: 'Berkshire',       slug: 'berkshire',       towns: ['Reading', 'Slough', 'Windsor']               },
           { zone: 'Buckinghamshire', slug: 'buckinghamshire', towns: ['High Wycombe', 'Aylesbury', 'Amersham']      },
-        ].map(({ zone, slug, towns }) => (
-          <a href="/areas"
-             class="group bg-brand-dark-card border border-white/10 rounded-[12px] p-4
-                    hover:border-brand-lime/40 hover:-translate-y-0.5 hover:shadow-card
-                    transition-all duration-200 flex flex-col gap-2">
-            <span class="text-[14px] font-semibold text-white group-hover:text-brand-lime transition-colors">
+        ].map(({ zone, slug: zoneSlug, towns }) => (
+          <div class="group bg-brand-dark-card border border-white/10 rounded-[12px] p-4
+                      hover:border-brand-lime/40 hover:-translate-y-0.5 hover:shadow-card
+                      transition-all duration-200 flex flex-col gap-2">
+            <a href={`/areas/${zoneSlug}`}
+               class="text-[14px] font-semibold text-white group-hover:text-brand-lime transition-colors">
               {zone}
+            </a>
+            <span class="text-[11px] text-white/35 leading-snug flex flex-wrap gap-x-2 gap-y-0.5">
+              {towns.map((t) => {
+                const tSlug = slugify(t);
+                const leaf = `${zoneSlug}/${tSlug}/${slug}`;
+                return (
+                  <a href={LEAF_KEEP_SET.has(leaf) ? `/areas/${leaf}` : `/areas/${zoneSlug}/${tSlug}`}
+                     class="hover:text-brand-lime hover:underline underline-offset-2 transition-colors">
+                    {t}
+                  </a>
+                );
+              })}
             </span>
-            <span class="text-[11px] text-white/35 leading-snug">
-              {towns.join(' · ')}
-            </span>
-          </a>
+          </div>
         ))}
       </div>
 

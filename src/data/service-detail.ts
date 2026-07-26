@@ -209,6 +209,10 @@ export const serviceDetails: Record<string, ServiceDetail> = {
         q: 'What happens if hazardous materials are found during the clearance?',
         a: 'If we encounter asbestos, unknown chemical containers, or other hazardous materials, we pause work immediately and advise you on the appropriate specialist removal process. Hazardous waste is never mixed with general clearance loads — each stream requires its own licensed handler and documentation.',
       },
+      {
+        q: 'How much does commercial clearance cost in London?',
+        a: 'A single-floor office or retail unit typically starts from around £200. Larger premises — warehouses, restaurants, multi-floor offices — are priced after a site visit or photo assessment, and you always receive a written fixed-price quotation before any work begins. The price you are quoted is the price you pay, regardless of how long the job takes.',
+      },
     ],
     townFaqs: [
       {
@@ -495,6 +499,10 @@ export const serviceDetails: Record<string, ServiceDetail> = {
         q: 'Can you handle asbestos found during construction?',
         a: 'Not as a standard construction waste stream. If asbestos-containing materials are found during a refurbishment, work must pause and a licensed asbestos survey must be carried out. We coordinate directly with our HSE-licensed asbestos removal partners and can manage the handover so your project timeline is not disrupted.',
       },
+      {
+        q: 'How much does builders waste removal cost in London?',
+        a: 'A single mixed-waste collection typically starts from around £150 for a van load. Segregated loads — timber, plasterboard, or metal kept separate — cost less per collection because they attract lower processing charges. Active build programmes are agreed at a fixed weekly rate. Every price is confirmed in writing before collection, with no permit fees and no hidden extras.',
+      },
     ],
     townFaqs: [
       {
@@ -679,6 +687,10 @@ export const serviceDetails: Record<string, ServiceDetail> = {
         q: 'Can you collect confidential waste from a residential address?',
         a: 'Yes. Self-employed professionals, former directors, home workers, and individuals with significant amounts of personal data at home can book a residential confidential waste collection. All the same chain-of-custody and destruction standards apply as for business collections.',
       },
+      {
+        q: 'How much does confidential waste disposal cost in London?',
+        a: 'Confidential waste collection is priced by volume — small collections of one to five tamper-evident sacks typically start from around £50, including the certificate of destruction. Regular scheduled collections for offices are available at fixed monthly rates, and locked consoles are supplied for ongoing service. On-site shredding is quoted separately.',
+      },
     ],
     townFaqs: [
       {
@@ -716,6 +728,14 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       {
         heading: 'Asbestos in Domestic Properties — What Homeowners Need to Know',
         body:    'Many homeowners are surprised to learn that residential asbestos removal falls under the same legal framework as commercial projects. An HSE licence is required for all high-risk removal work in domestic properties — including friable asbestos, asbestos insulation board, and pipe lagging. For lower-risk materials such as textured ceiling coatings in good condition, the guidance is generally to leave the material undisturbed or encapsulate it rather than remove it — disturbing a stable coating creates more risk than managing it in place. If you are planning any work that will cut, drill, or abrade surfaces in a pre-2000 home, ask us about a refurbishment survey before your tradesperson begins.',
+      },
+      {
+        heading: 'Asbestos-Containing Materials We Remove',
+        body:    'Asbestos insulation board (AIB) removal is licensed work — AIB is found in ceiling tiles, partition walls, airing cupboards, and soffits, and its removal requires a sealed enclosure with air monitoring. Asbestos floor tile removal covers vinyl and thermoplastic tiles plus their bitumen adhesive; these are typically non-licensed but must still be removed, bagged, and consigned correctly. Asbestos flue pipe removal — cement flues serving boilers, stoves, and warm-air heating systems — is one of our most common domestic instructions, alongside asbestos cement garage roofs and corrugated roof sheets. We also handle pipe lagging (licensed), Artex and textured coatings, water tanks, and toilet cisterns. Every removal, licensed or not, ends with correct double-bagging in UN-approved sacks and a hazardous waste consignment note to an EA-permitted facility.',
+      },
+      {
+        heading: 'What Is a Four-Stage Clearance?',
+        body:    'After licensed asbestos removal, the work area cannot be reoccupied until an independent UKAS-accredited analyst completes the four-stage clearance procedure. Stage 1 is a preliminary check of the site condition and job completeness. Stage 2 is a thorough visual inspection inside the enclosure — the analyst physically checks every surface for residue. Stage 3 is air monitoring: air is drawn through filters and fibre counts must fall below the clearance indicator of 0.01 fibres per cm³. Stage 4 is the final assessment after the enclosure is dismantled. Only then is a certificate of reoccupation issued. The analyst is fully independent of the removal contractor — a legal separation that protects you. If a contractor offers to "self-certify" a clearance, that is a red flag; we arrange the independent analyst as standard on every licensed job.',
       },
     ],
     included: [
@@ -790,6 +810,10 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       {
         q: 'How much does asbestos removal cost in [Town]?',
         a: 'Asbestos removal pricing in [Town] depends on the type, location, and quantity of asbestos-containing material. A residential refurbishment survey typically starts from around £300; removal of small quantities (Artex, tiles, lagging) starts from around £400. Larger commercial projects are quoted after a site survey. Call 07929 771954 for a referral and cost indication.',
+      },
+      {
+        q: 'Do you arrange four-stage clearance testing in [Town]?',
+        a: 'Yes. Every licensed asbestos removal in [Town] ends with the four-stage clearance procedure carried out by an independent UKAS-accredited analyst — preliminary check, visual inspection, air monitoring below 0.01 fibres/cm³, and final assessment — before a certificate of reoccupation is issued. The analyst is never connected to the removal contractor.',
       },
     ],
     relatedIds: ['strip-out-demolition', 'builders-waste-removal', 'confidential-waste'],
