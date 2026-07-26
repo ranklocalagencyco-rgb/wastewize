@@ -5,14 +5,11 @@ Review count + review text mentioning **service and town** is the single biggest
 
 ---
 
-## One-time setup (10 seconds)
+## The review link
 
-1. Google **"Wastewize"** while signed in to the business account (the "Your business on Google" panel appears).
-2. Click **Ask for reviews**.
-3. Copy the short link Google shows (it looks like `https://g.page/r/XXXXXXXX/review`).
-4. Paste it over every `[REVIEW LINK]` below — then this doc is ready to hand over.
+> **https://g.page/r/CfRQXuztAk5TEBM/review**
 
-> **[REVIEW LINK]** = `https://g.page/r/____________/review`  ← paste here
+This is the official Google short link for the WasteWize profile — one tap opens the review box directly. It's already filled into every template below, and the QR codes in this folder ([review-qr.png](review-qr.png) for screens, [review-qr.svg](review-qr.svg) for print) point to it.
 
 ---
 
@@ -31,7 +28,7 @@ Send with (or right after) the Waste Transfer Note:
 > Hi [NAME], thanks for choosing WasteWize today — your Waste Transfer Note is attached for your records.
 >
 > If you were happy with the job, a quick Google review would mean a lot to our small team — it takes about a minute:
-> [REVIEW LINK]
+> https://g.page/r/CfRQXuztAk5TEBM/review
 >
 > If you can mention the service and your area (e.g. "office clearance in Watford"), it really helps other locals find us. Thanks again! — Timmy, WasteWize
 
@@ -44,7 +41,7 @@ Send with (or right after) the Waste Transfer Note:
 > Attached is your Duty of Care Waste Transfer Note for today's [SERVICE] at [ADDRESS/TOWN] — keep it with your compliance records.
 >
 > If everything was to your satisfaction, we'd be grateful for a short Google review — as a small EA-licensed firm, reviews are how new customers find and trust us:
-> [REVIEW LINK]
+> https://g.page/r/CfRQXuztAk5TEBM/review
 >
 > A sentence mentioning the service and your area (e.g. "confidential waste collection in Chelmsford") helps enormously.
 >
@@ -60,7 +57,7 @@ Send with (or right after) the Waste Transfer Note:
 
 ## Template 4 — One follow-up (3–4 days later, once only)
 
-> Hi [NAME], Timmy from WasteWize — just a gentle nudge in case it slipped the list: if you were happy with the [SERVICE] last week, a one-minute Google review would really help us out: [REVIEW LINK]. Either way, thanks for the business!
+> Hi [NAME], Timmy from WasteWize — just a gentle nudge in case it slipped the list: if you were happy with the [SERVICE] last week, a one-minute Google review would really help us out: https://g.page/r/CfRQXuztAk5TEBM/review. Either way, thanks for the business!
 
 **Never send more than one reminder.**
 
@@ -85,11 +82,12 @@ Reply to **every** review within a few days, and name the **service + area** in 
 
 ---
 
-## Print asset (optional)
+## Print assets (ready in this folder)
 
-Once [REVIEW LINK] is filled in, generate a QR code from it and add to:
-- the Waste Transfer Note footer / email signature
-- a small laminated card for the van ("Happy with the job? Scan to leave a review — 60 seconds")
+- **[review-qr.png](review-qr.png)** — for the Waste Transfer Note footer / email signature
+- **[review-qr.svg](review-qr.svg)** — vector version for print (business cards, laminated van card: *"Happy with the job? Scan to leave a review — 60 seconds"*)
+
+Both encode the review link with high error correction, so they scan reliably even printed small or laminated.
 
 ## Tracking
 
