@@ -1,7 +1,7 @@
 ﻿---
 import Layout from '../layouts/Layout.astro';
 import { areas } from '../data/areas';
-import { BUSINESS_RATING } from '../data/business';
+import { BUSINESS_ENTITY } from '../data/business';
 
 function slugify(str: string): string {
   return str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -24,9 +24,7 @@ const regionIcon = {
   <Fragment slot="head">
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": "https://wastewize.co.uk/#business",
-      "aggregateRating": BUSINESS_RATING
+      ...BUSINESS_ENTITY
     })} />
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",

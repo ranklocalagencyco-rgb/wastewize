@@ -3,7 +3,7 @@ import Layout from '../../../layouts/Layout.astro';
 import { areas } from '../../../data/areas';
 import { services } from '../../../data/services';
 import { serviceDetails } from '../../../data/service-detail';
-import { BUSINESS_RATING } from '../../../data/business';
+import { BUSINESS_ENTITY } from '../../../data/business';
 
 function slugify(str: string): string {
   return str.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
@@ -55,9 +55,7 @@ const pageDesc  = `EA-licensed waste collection, clearance, and specialist dispo
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": "https://wastewize.co.uk/#business",
-      "aggregateRating": BUSINESS_RATING
+      ...BUSINESS_ENTITY
     })} />
   </Fragment>
 

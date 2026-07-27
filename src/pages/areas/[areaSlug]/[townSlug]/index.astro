@@ -6,7 +6,7 @@ import { serviceDetails } from '../../../../data/service-detail';
 import { townDetails } from '../../../../data/town-detail';
 import { pageOverrides } from '../../../../data/page-overrides';
 import { LEAF_KEEP_SET } from '../../../../lib/leaf-keep-set';
-import { BUSINESS_RATING } from '../../../../data/business';
+import { BUSINESS_ENTITY } from '../../../../data/business';
 
 export function getStaticPaths() {
   function slugify(str: string): string {
@@ -86,9 +86,7 @@ const postcode    = detail?.postcode ?? null;
   <Fragment slot="head">
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": "https://wastewize.co.uk/#business",
-      "aggregateRating": BUSINESS_RATING
+      ...BUSINESS_ENTITY
     })} />
 
     <!-- Service schema -->

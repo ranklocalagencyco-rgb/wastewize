@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import { services } from '../../data/services';
 import { serviceDetails } from '../../data/service-detail';
-import { BUSINESS_RATING } from '../../data/business';
+import { BUSINESS_ENTITY } from '../../data/business';
 import { LEAF_KEEP_SET } from '../../lib/leaf-keep-set';
 
 function slugify(str: string): string {
@@ -84,9 +84,7 @@ const pageUrl    = `${BASE}${svc.href}`;
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "@id": "https://wastewize.co.uk/#business",
-      "aggregateRating": BUSINESS_RATING
+      ...BUSINESS_ENTITY
     })} />
   </Fragment>
 
