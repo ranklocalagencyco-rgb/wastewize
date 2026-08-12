@@ -47,7 +47,7 @@ Send with (or right after) the Waste Transfer Note:
 >
 > Many thanks,
 > Timmy — WasteWize UK
-> EA Licence CBDU335711 · 07929 771954
+> EA Licence CBDU335711 · 07498 363345
 
 ## Template 3 — In person at sign-off (verbal)
 
@@ -69,7 +69,7 @@ Reply to **every** review within a few days, and name the **service + area** in 
 
 - **5★ with detail:** "Thanks [NAME]! Glad the [builders waste collection in Slough] went smoothly — enjoy the extra space, and we're one call away next time. — Timmy"
 - **5★ short ("great service"):** "Thanks [NAME] — much appreciated! It was a pleasure handling your [house clearance in Enfield]. — Timmy, WasteWize"
-- **3★ or below:** reply calmly within 24h, no excuses: "Sorry this fell short, [NAME] — that's not our standard. I'd like to put it right; please call me directly on 07929 771954. — Timmy" Then take it offline. A well-handled bad review builds more trust than ten perfect ones.
+- **3★ or below:** reply calmly within 24h, no excuses: "Sorry this fell short, [NAME] — that's not our standard. I'd like to put it right; please call me directly on 07498 363345. — Timmy" Then take it offline. A well-handled bad review builds more trust than ten perfect ones.
 
 ---
 

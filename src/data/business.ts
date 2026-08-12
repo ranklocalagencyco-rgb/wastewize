@@ -18,7 +18,7 @@ export const BUSINESS_ENTITY = {
   name: 'WasteWize UK',
   image: 'https://wastewize.co.uk/Wastewize-logo.webp',
   url: 'https://wastewize.co.uk',
-  telephone: '+447929771954',
+  telephone: '+447498363345',
   priceRange: '££',
   address: {
     '@type': 'PostalAddress',

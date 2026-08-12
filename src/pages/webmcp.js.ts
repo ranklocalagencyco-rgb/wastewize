@@ -11,7 +11,7 @@ import { services } from '../data/services';
 import { areas } from '../data/areas';
 
 const SITE = 'https://wastewize.co.uk';
-const WA_NUMBER = '447929771954';
+const WA_NUMBER = '447498363345';
 
 const serviceData = services.map((s) => ({
   id: s.id,
@@ -106,7 +106,7 @@ const js = `(function () {
           var msg = encodeURIComponent("Hi WasteWize, I'm in " + loc + " and I'd like a quote for " + svc + '.');
           return text('To get a free quote from WasteWize UK:\\n' +
             '- WhatsApp (fastest): https://wa.me/' + WA + '?text=' + msg + '\\n' +
-            '- Phone: +44 7929 771954\\n' +
+            '- Phone: +44 7498 363345\\n' +
             '- Contact form: ${SITE}/contact\\n' +
             'Quotes are free, with same-week availability across London and the Home Counties.');
         },

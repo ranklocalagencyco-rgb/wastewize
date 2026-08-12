@@ -119,7 +119,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you carry out a strip-out in [Town] at short notice?',
-        a: 'Short notice is routine for us — particularly for projects where the asbestos survey has cleared and stripping can proceed immediately. Call 07929 771954 to confirm vehicle and crew availability in [Town].',
+        a: 'Short notice is routine for us — particularly for projects where the asbestos survey has cleared and stripping can proceed immediately. Call 07498 363345 to confirm vehicle and crew availability in [Town].',
       },
       {
         q: 'Do you cover commercial and residential properties in [Town]?',
@@ -127,7 +127,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'How much does a strip-out cost in [Town]?',
-        a: 'Strip-out pricing in [Town] depends on scope, floor area, and material streams. A small residential strip-out (single kitchen or bathroom) typically starts from around £500; a commercial floor strip-out is priced after a site visit. Call 07929 771954 or send photos for a same-day estimate.',
+        a: 'Strip-out pricing in [Town] depends on scope, floor area, and material streams. A small residential strip-out (single kitchen or bathroom) typically starts from around £500; a commercial floor strip-out is priced after a site visit. Call 07498 363345 or send photos for a same-day estimate.',
       },
     ],
     relatedIds: ['asbestos-removal', 'builders-waste-removal', 'commercial-clearance'],
@@ -217,7 +217,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you clear a commercial premises in [Town] at short notice?',
-        a: 'Short-notice clearances in [Town] are routine — particularly for end-of-tenancy work where lease surrender dates are fixed. Call 07929 771954 with your deadline and we confirm vehicle availability within the hour.',
+        a: 'Short-notice clearances in [Town] are routine — particularly for end-of-tenancy work where lease surrender dates are fixed. Call 07498 363345 with your deadline and we confirm vehicle availability within the hour.',
       },
       {
         q: 'Do you cover all types of commercial property in [Town]?',
@@ -315,11 +315,11 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you collect bulky items from [Town] at short notice?',
-        a: 'Often next working day, sometimes same day. Send a WhatsApp photo to 07929 771954 for an instant fixed price.',
+        a: 'Often next working day, sometimes same day. Send a WhatsApp photo to 07498 363345 for an instant fixed price.',
       },
       {
         q: 'Do you collect from all areas of [Town]?',
-        a: '[Town] and all surrounding [County] postcodes are within our standard area — no travel surcharges on residential collections. Call 07929 771954 to confirm same-day availability.',
+        a: '[Town] and all surrounding [County] postcodes are within our standard area — no travel surcharges on residential collections. Call 07498 363345 to confirm same-day availability.',
       },
       {
         q: 'How much does residential waste removal cost in [Town]?',
@@ -409,7 +409,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you collect garden waste from [Town] at short notice?',
-        a: 'Most domestic collections in [Town] are booked within two working days. Call 07929 771954 with your volume estimate for a same-day fixed price.',
+        a: 'Most domestic collections in [Town] are booked within two working days. Call 07498 363345 with your volume estimate for a same-day fixed price.',
       },
       {
         q: 'Do you offer regular garden waste collections in [Town]?',
@@ -417,7 +417,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'How much does garden waste removal cost in [Town]?',
-        a: 'A standard domestic garden clearance in [Town] — one van-load of mixed green waste — typically starts from around £80. Larger volumes including soil, tree sections, or full garden clearances are quoted by volume. Call 07929 771954 for a same-day fixed price.',
+        a: 'A standard domestic garden clearance in [Town] — one van-load of mixed green waste — typically starts from around £80. Larger volumes including soil, tree sections, or full garden clearances are quoted by volume. Call 07498 363345 for a same-day fixed price.',
       },
     ],
     relatedIds: ['residential-waste', 'rubble-wood-removal', 'builders-waste-removal'],
@@ -515,7 +515,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'How much does builders waste removal cost in [Town]?',
-        a: 'Builders waste removal pricing in [Town] depends on load volume and material stream. A single mixed-waste collection from a [Town] site typically starts from around £150 for a van load. Ongoing site programmes are agreed at a fixed weekly rate. Call 07929 771954 to confirm availability and pricing.',
+        a: 'Builders waste removal pricing in [Town] depends on load volume and material stream. A single mixed-waste collection from a [Town] site typically starts from around £150 for a van load. Ongoing site programmes are agreed at a fixed weekly rate. Call 07498 363345 to confirm availability and pricing.',
       },
     ],
     relatedIds: ['strip-out-demolition', 'rubble-wood-removal', 'asbestos-removal'],
@@ -601,7 +601,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you collect electrical equipment from a [Town] business at short notice?',
-        a: 'Short-notice WEEE collections in [Town] are routine — particularly for office clearances and IT asset disposals where timing is fixed. Call 07929 771954 to confirm vehicle availability.',
+        a: 'Short-notice WEEE collections in [Town] are routine — particularly for office clearances and IT asset disposals where timing is fixed. Call 07498 363345 to confirm vehicle availability.',
       },
       {
         q: 'Do you provide WEEE transfer notes for collections in [Town]?',
@@ -609,7 +609,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'How much does WEEE collection cost in [Town]?',
-        a: 'WEEE collection pricing in [Town] depends on volume and equipment type. A minimum charge applies for collections requiring a dedicated vehicle — typically from around £75 for small loads. Larger volumes, office floor decommissions, and server room clearances are priced per site. Call 07929 771954 for a same-day quote.',
+        a: 'WEEE collection pricing in [Town] depends on volume and equipment type. A minimum charge applies for collections requiring a dedicated vehicle — typically from around £75 for small loads. Larger volumes, office floor decommissions, and server room clearances are priced per site. Call 07498 363345 for a same-day quote.',
       },
     ],
     relatedIds: ['confidential-waste', 'commercial-clearance', 'strip-out-demolition'],
@@ -695,7 +695,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you collect confidential waste from a [Town] business at short notice?',
-        a: 'Short notice is available in [Town] — particularly for offices relocating, closing, or responding to a compliance deadline. Call 07929 771954 to confirm availability and timing.',
+        a: 'Short notice is available in [Town] — particularly for offices relocating, closing, or responding to a compliance deadline. Call 07498 363345 to confirm availability and timing.',
       },
       {
         q: 'Do you provide a certificate of destruction for collections in [Town]?',
@@ -703,7 +703,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'How much does confidential waste disposal cost in [Town]?',
-        a: 'Confidential waste disposal in [Town] is priced by volume — typically per tamper-evident sack or per consignment. Small collections (one to five sacks) typically start from around £50. Regular scheduled collections for [Town] offices are available at fixed monthly rates. Call 07929 771954 for a same-day quote.',
+        a: 'Confidential waste disposal in [Town] is priced by volume — typically per tamper-evident sack or per consignment. Small collections (one to five sacks) typically start from around £50. Regular scheduled collections for [Town] offices are available at fixed monthly rates. Call 07498 363345 for a same-day quote.',
       },
     ],
     relatedIds: ['electrical-equipment', 'commercial-clearance', 'residential-waste'],
@@ -801,7 +801,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you arrange asbestos removal in [Town] at short notice?',
-        a: 'We coordinate HSE-licensed surveys and removal for properties across [Town] and [County]. Refurbishment and demolition surveys can typically be arranged within 48 to 72 hours. Call 07929 771954 to discuss your timeline.',
+        a: 'We coordinate HSE-licensed surveys and removal for properties across [Town] and [County]. Refurbishment and demolition surveys can typically be arranged within 48 to 72 hours. Call 07498 363345 to discuss your timeline.',
       },
       {
         q: 'Do you cover residential properties in [Town]?',
@@ -809,7 +809,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'How much does asbestos removal cost in [Town]?',
-        a: 'Asbestos removal pricing in [Town] depends on the type, location, and quantity of asbestos-containing material. A residential refurbishment survey typically starts from around £300; removal of small quantities (Artex, tiles, lagging) starts from around £400. Larger commercial projects are quoted after a site survey. Call 07929 771954 for a referral and cost indication.',
+        a: 'Asbestos removal pricing in [Town] depends on the type, location, and quantity of asbestos-containing material. A residential refurbishment survey typically starts from around £300; removal of small quantities (Artex, tiles, lagging) starts from around £400. Larger commercial projects are quoted after a site survey. Call 07498 363345 for a referral and cost indication.',
       },
       {
         q: 'Do you arrange four-stage clearance testing in [Town]?',
@@ -899,7 +899,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you collect rubble or timber from a [Town] site at short notice?',
-        a: 'For active renovation sites, same-day or next-day collections are standard across [Town] and the wider [County] area. Call 07929 771954 to confirm vehicle availability.',
+        a: 'For active renovation sites, same-day or next-day collections are standard across [Town] and the wider [County] area. Call 07498 363345 to confirm vehicle availability.',
       },
       {
         q: 'Do you cover small renovation projects in [Town]?',
@@ -907,7 +907,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'How much does rubble and wood removal cost in [Town]?',
-        a: 'Rubble and timber removal pricing in [Town] depends on load volume and material type. A single van-load of mixed rubble or timber from a [Town] address typically starts from around £100. Segregated loads — clean hardcore or clean timber only — may attract a lower rate due to the direct recycling route. Call 07929 771954 for a fixed price based on your volume.',
+        a: 'Rubble and timber removal pricing in [Town] depends on load volume and material type. A single van-load of mixed rubble or timber from a [Town] address typically starts from around £100. Segregated loads — clean hardcore or clean timber only — may attract a lower rate due to the direct recycling route. Call 07498 363345 for a fixed price based on your volume.',
       },
     ],
     relatedIds: ['builders-waste-removal', 'strip-out-demolition', 'garden-refuse'],
@@ -993,7 +993,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you collect scrap metal from [Town] at short notice?',
-        a: 'Short notice is usually fine in [Town]. Call 07929 771954 with an estimate of your metal volume and type and we\'ll confirm collection timing.',
+        a: 'Short notice is usually fine in [Town]. Call 07498 363345 with an estimate of your metal volume and type and we\'ll confirm collection timing.',
       },
       {
         q: 'What types of metal do you collect from [Town] addresses?',
@@ -1001,7 +1001,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'How is scrap metal collection priced in [Town]?',
-        a: 'Scrap metal pricing in [Town] depends on the metal type, volume, and current market rate. High-value non-ferrous metals (copper, aluminium, brass) may result in a payment to you; ferrous metal collections may be free or at a small charge depending on volume. Call 07929 771954 with your metal description for an immediate indication.',
+        a: 'Scrap metal pricing in [Town] depends on the metal type, volume, and current market rate. High-value non-ferrous metals (copper, aluminium, brass) may result in a payment to you; ferrous metal collections may be free or at a small charge depending on volume. Call 07498 363345 with your metal description for an immediate indication.',
       },
     ],
     relatedIds: ['rubble-wood-removal', 'builders-waste-removal', 'electrical-equipment'],
@@ -1011,7 +1011,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'house-clearance',
     serviceType: 'House Clearance Service',
     metaTitle:   'House Clearance London | EA-Licensed Full & Part Clearances | WasteWize UK',
-    metaDesc:    'EA-licensed house clearance across London & Home Counties. Full and part clearances, same-day availability, duty-of-care documentation. Call 07929 771954.',
+    metaDesc:    'EA-licensed house clearance across London & Home Counties. Full and part clearances, same-day availability, duty-of-care documentation. Call 07498 363345.',
     heroDesc:    'WasteWize UK provides EA-licensed house clearances across London and the South East — from a single room to an entire estate. Our team handles furniture, white goods, electronics, and accumulated clutter, sorting for donation and recycling before any disposal. Full duty-of-care documentation on every job.',
     leadTemplate: 'In [Town], WasteWize UK\'s house clearance team handles full and part-clearances — from single rooms to entire estates — with same-day availability across [County]. We remove everything: furniture, white goods, personal effects, and accumulated clutter, leaving the property clean and cleared.',
     highlights: [
@@ -1090,7 +1090,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you clear a house in [Town] at short notice?',
-        a: 'Same-day and next-day slots are available across [Town] and the wider [County] area. Call 07929 771954 before noon and we can typically dispatch a crew the same day.',
+        a: 'Same-day and next-day slots are available across [Town] and the wider [County] area. Call 07498 363345 before noon and we can typically dispatch a crew the same day.',
       },
       {
         q: 'Do you operate in all parts of [Town]?',
@@ -1108,7 +1108,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'office-clearance',
     serviceType: 'Office Clearance Service',
     metaTitle:   'Office Clearance London | Commercial Premises Clearance | WasteWize UK',
-    metaDesc:    'EA-licensed office clearance across London & Home Counties. Desks, chairs, IT equipment — all removed in one visit. Duty-of-care docs. Call 07929 771954.',
+    metaDesc:    'EA-licensed office clearance across London & Home Counties. Desks, chairs, IT equipment — all removed in one visit. Duty-of-care docs. Call 07498 363345.',
     heroDesc:    'WasteWize UK provides EA-licensed office clearance for businesses relocating, downsizing, or surrendering a lease. We clear desks, chairs, IT equipment, filing cabinets, and all commercial waste — issuing full duty-of-care documentation for your business audit trail. Out-of-hours and weekend slots available.',
     leadTemplate: 'For businesses in [Town] needing to clear commercial premises — whether relocating, downsizing, or ending a lease — WasteWize UK provides same-day office clearance across [County]. We remove desks, chairs, IT equipment, filing cabinets, and all office waste, issuing full duty-of-care documentation for your commercial records.',
     highlights: [
@@ -1173,7 +1173,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'Can you clear an office outside business hours?',
-        a: 'Early morning, evening, and weekend slots are available to minimise disruption to your operations or neighbouring businesses. Out-of-hours bookings are subject to availability — call 07929 771954 to confirm.',
+        a: 'Early morning, evening, and weekend slots are available to minimise disruption to your operations or neighbouring businesses. Out-of-hours bookings are subject to availability — call 07498 363345 to confirm.',
       },
       {
         q: 'Do you handle confidential documents?',
@@ -1187,7 +1187,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Can you clear our office in [Town] the same day?',
-        a: 'For smaller clearances in [Town] we can often dispatch a crew the same day — call 07929 771954 before noon. Larger commercial clearances in [County] are typically scheduled within 24–48 hours.',
+        a: 'For smaller clearances in [Town] we can often dispatch a crew the same day — call 07498 363345 before noon. Larger commercial clearances in [County] are typically scheduled within 24–48 hours.',
       },
       {
         q: 'Do you cover commercial premises across [County]?',
@@ -1205,7 +1205,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'end-of-tenancy-clearance',
     serviceType: 'End of Tenancy Clearance Service',
     metaTitle:   'End of Tenancy Clearance London | Landlord & Tenant Clearance | WasteWize UK',
-    metaDesc:    'EA-licensed end of tenancy clearance across London & Home Counties. Landlords, letting agents & tenants — same-day, duty-of-care docs. Call 07929 771954.',
+    metaDesc:    'EA-licensed end of tenancy clearance across London & Home Counties. Landlords, letting agents & tenants — same-day, duty-of-care docs. Call 07498 363345.',
     heroDesc:    'WasteWize UK helps tenants and landlords clear rental properties quickly and completely at the end of a tenancy. From single items left behind to fully furnished properties requiring full clearance, our team covers London and the South East with same-day availability and full duty-of-care documentation.',
     leadTemplate: 'WasteWize UK helps tenants and landlords in [Town] clear rental properties quickly and completely at the end of a tenancy. From single items left behind to fully furnished properties requiring full clearance, our team covers all [County] postcodes with same-day availability and full duty-of-care documentation.',
     highlights: [
@@ -1284,7 +1284,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'How quickly can you clear a rental property in [Town]?',
-        a: 'For most standard clearances in [Town], we can attend the same day or next day. Call 07929 771954 — we confirm availability for [Town] and [County] within the hour.',
+        a: 'For most standard clearances in [Town], we can attend the same day or next day. Call 07498 363345 — we confirm availability for [Town] and [County] within the hour.',
       },
       {
         q: 'Do you cover all rental properties in [Town] ([Postcode])?',
@@ -1302,7 +1302,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'fly-tipping-removal',
     serviceType: 'Fly Tipping Removal Service',
     metaTitle:   'Fly Tipping Removal London | EA Licensed Same-Day Clearance | WasteWize UK',
-    metaDesc:    'EA-licensed fly tipping removal across London & Home Counties. Same-day clearance, photographic evidence, duty-of-care documentation. Call 07929 771954.',
+    metaDesc:    'EA-licensed fly tipping removal across London & Home Counties. Same-day clearance, photographic evidence, duty-of-care documentation. Call 07498 363345.',
     heroDesc:    'WasteWize UK provides same-day fly tipping removal from private land across London and the South East. We remove all dumped waste — furniture, rubble, mixed rubbish, and garden waste — photographing evidence before removal and issuing a full duty-of-care paper trail for council reporting and insurance purposes.',
     leadTemplate: 'When fly-tipped waste appears on your land or property in [Town], WasteWize UK provides fast, EA-licensed fly tipping removal across [County]. We remove dumped rubbish, furniture, builders waste, and mixed waste — clearing your site the same day and issuing a full duty-of-care paper trail for insurance and council purposes.',
     highlights: [
@@ -1375,13 +1375,13 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'How quickly can you remove fly-tipped waste?',
-        a: 'For most fly-tipping clearances, we can attend the same day or within 24 hours of booking. Urgent clearances — where the waste is causing a safety risk or you are under council notice — are prioritised. Call 07929 771954 for fastest response.',
+        a: 'For most fly-tipping clearances, we can attend the same day or within 24 hours of booking. Urgent clearances — where the waste is causing a safety risk or you are under council notice — are prioritised. Call 07498 363345 for fastest response.',
       },
     ],
     townFaqs: [
       {
         q: 'Can you clear fly-tipped waste in [Town] the same day?',
-        a: 'Same-day fly tipping removal is standard across [Town] and the wider [County] area. Call 07929 771954 and we\'ll confirm attendance time within the hour.',
+        a: 'Same-day fly tipping removal is standard across [Town] and the wider [County] area. Call 07498 363345 and we\'ll confirm attendance time within the hour.',
       },
       {
         q: 'Who is responsible for fly-tipping on private land in [Town]?',
@@ -1478,7 +1478,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     townFaqs: [
       {
         q: 'Is a Wait and Load service available in [Town] today?',
-        a: 'Same-day Wait & Load slots are available across [Town] and [County]. Call 07929 771954 before noon — we confirm within the hour.',
+        a: 'Same-day Wait & Load slots are available across [Town] and [County]. Call 07498 363345 before noon — we confirm within the hour.',
       },
       {
         q: 'Why choose Wait and Load over a skip in [Town]?',

@@ -72,10 +72,10 @@ export const pageOverrides: Record<string, PageOverride> = {
     responseTime:      'Same-day scrap metal collection available across Uxbridge UB8, UB9, and UB10 — call before noon for same-day attendance',
     localProof:        'Serving Hillingdon Borough contractors and industrial businesses since 2019',
     primaryQuery:      'scrap metal collection Uxbridge',
-    pricingContext:    'Copper, aluminium, and stainless steel from Uxbridge sites may attract a purchase rate paid by bank transfer. Ferrous metal (steel, iron, cast iron) collections from £75 depending on volume. Large Stockley Park and Cowley Mill Road clearances quoted on-site — call 07929 771954.',
+    pricingContext:    'Copper, aluminium, and stainless steel from Uxbridge sites may attract a purchase rate paid by bank transfer. Ferrous metal (steel, iron, cast iron) collections from £75 depending on volume. Large Stockley Park and Cowley Mill Road clearances quoted on-site — call 07498 363345.',
     localContext:      `Uxbridge generates substantial scrap metal volumes from its dual commercial character: the corporate business parks at Stockley Park and Uxbridge Business Park produce a steady stream of copper cabling, aluminium fixtures, and IT infrastructure from office fit-outs and technology refreshes, while the light industrial and trade estates along Cowley Mill Road and the Grand Union Canal corridor generate structural steel, cast iron, and mixed metals from manufacturing and engineering operations. Both environments require a licensed, documented collection with a Waste Transfer Note that protects the disposal client from duty-of-care liability under the Environmental Protection Act 1990.
 
-WasteWize collects all metal types across the full UB8, UB9, and UB10 postcode area — including commercial offices at Stockley Park, manufacturing units at Cowley Mill Road, and residential refurbishments across Hillingdon's suburban hinterland. High-value non-ferrous metals (copper, aluminium, brass) may attract a purchase rate; all payments are by bank transfer in compliance with the Scrap Metal Dealers Act 2013. Call 07929 771954 to confirm rates and same-day availability.`,
+WasteWize collects all metal types across the full UB8, UB9, and UB10 postcode area — including commercial offices at Stockley Park, manufacturing units at Cowley Mill Road, and residential refurbishments across Hillingdon's suburban hinterland. High-value non-ferrous metals (copper, aluminium, brass) may attract a purchase rate; all payments are by bank transfer in compliance with the Scrap Metal Dealers Act 2013. Call 07498 363345 to confirm rates and same-day availability.`,
     metaTitle: 'Scrap Metal Collection Uxbridge | EA Licensed | WasteWize UK',
     metaDesc:  'Licensed scrap metal collection Uxbridge UB8–UB10. Stockley Park & Cowley Mill Rd. Purchase rates on copper & aluminium. EA Licence CBDU335711. Same-day available.',
     faqs: [
@@ -85,11 +85,11 @@ WasteWize collects all metal types across the full UB8, UB9, and UB10 postcode a
       },
       {
         q: 'Do you cover all UB8, UB9, and UB10 postcodes for scrap metal collection in Uxbridge?',
-        a: 'Yes. We cover all three Uxbridge postcode areas: UB8 (Uxbridge town centre and Cowley), UB9 (Harefield and Denham Green), and UB10 (Hillingdon and Ickenham), plus the Stockley Park and Uxbridge Business Park corridors. Call 07929 771954 to confirm same-day availability at your specific address.',
+        a: 'Yes. We cover all three Uxbridge postcode areas: UB8 (Uxbridge town centre and Cowley), UB9 (Harefield and Denham Green), and UB10 (Hillingdon and Ickenham), plus the Stockley Park and Uxbridge Business Park corridors. Call 07498 363345 to confirm same-day availability at your specific address.',
       },
       {
         q: 'How do I book scrap metal collection in Uxbridge, and how quickly can you attend?',
-        a: 'Call 07929 771954 or complete the online form with your metal type and approximate volume. We confirm same-day or next-day attendance for most Uxbridge jobs — collection before 5 pm is possible for jobs placed before noon. A Duty of Care Waste Transfer Note is issued at the time of collection.',
+        a: 'Call 07498 363345 or complete the online form with your metal type and approximate volume. We confirm same-day or next-day attendance for most Uxbridge jobs — collection before 5 pm is possible for jobs placed before noon. A Duty of Care Waste Transfer Note is issued at the time of collection.',
       },
       {
         q: 'Do you pay for scrap metal collected in Uxbridge, and what rates apply?',
@@ -109,7 +109,7 @@ WasteWize collects all metal types across the full UB8, UB9, and UB10 postcode a
       },
       {
         q: 'How do I arrange scrap metal collection in Uxbridge today?',
-        a: 'Call 07929 771954 for same-day booking — collection is often possible on the same day for Uxbridge jobs placed before noon. Alternatively, complete the form at wastewize.co.uk/contact with your metal type and quantity. We confirm attendance within the hour and bring the Waste Transfer Note on collection.',
+        a: 'Call 07498 363345 for same-day booking — collection is often possible on the same day for Uxbridge jobs placed before noon. Alternatively, complete the form at wastewize.co.uk/contact with your metal type and quantity. We confirm attendance within the hour and bring the Waste Transfer Note on collection.',
       },
     ],
   },
@@ -131,7 +131,7 @@ WasteWize collects all metal types across the full UB8, UB9, and UB10 postcode a
     pricingContext:    'Fly-tipping removal in Thatcham from £150 for small mixed loads. Full van load clearances (furniture, rubble, mixed waste) from £275. Price includes pre-removal photography and Duty of Care Waste Transfer Note — send us a photo for a quote within the hour.',
     localContext:      `Thatcham's mix of residential development, the Colthrop Industrial Estate, and rural access lanes along the Kennet Valley makes it a consistent target for fly-tipping — particularly along the canal towpath, private farm track entrances off the A4, and in the lay-bys of rural lanes around Cold Ash and Headley. West Berkshire Council handles fly-tipping on public roads and council land; private landowners across RG18 and RG19 are legally responsible for removing fly-tipped waste from their own land under the Environmental Protection Act 1990, regardless of who dumped it.
 
-WasteWize provides same-day fly-tipping removal across the full Thatcham area — photographing all waste before removal for council reporting and insurance purposes, then clearing the site and issuing a Duty of Care Waste Transfer Note. If you are under council enforcement pressure or the waste poses a safety risk, call 07929 771954 for priority attendance. We advise clients on the West Berkshire Council fly-tipping reporting process and can provide the pre-removal photographs required by the council's evidence system.`,
+WasteWize provides same-day fly-tipping removal across the full Thatcham area — photographing all waste before removal for council reporting and insurance purposes, then clearing the site and issuing a Duty of Care Waste Transfer Note. If you are under council enforcement pressure or the waste poses a safety risk, call 07498 363345 for priority attendance. We advise clients on the West Berkshire Council fly-tipping reporting process and can provide the pre-removal photographs required by the council's evidence system.`,
     metaTitle: 'Fly Tipping Removal Thatcham | Same-Day | WasteWize UK',
     metaDesc:  'Same-day fly tipping removal Thatcham RG18/RG19. Private land cleared with photos & Duty of Care docs for West Berkshire Council. EA Licence CBDU335711.',
     faqs: [
@@ -145,7 +145,7 @@ WasteWize provides same-day fly-tipping removal across the full Thatcham area �
       },
       {
         q: 'How quickly can WasteWize remove fly-tipped waste in Thatcham?',
-        a: 'We aim to attend the same day for most Thatcham fly-tipping clearances — typically within 4 hours of booking. For urgent cases (active tipping site, safety risk, or council enforcement notice), call 07929 771954 directly for priority dispatch.',
+        a: 'We aim to attend the same day for most Thatcham fly-tipping clearances — typically within 4 hours of booking. For urgent cases (active tipping site, safety risk, or council enforcement notice), call 07498 363345 directly for priority dispatch.',
       },
       {
         q: 'How much does fly-tipping removal cost in Thatcham?',
@@ -165,7 +165,7 @@ WasteWize provides same-day fly-tipping removal across the full Thatcham area �
       },
       {
         q: 'How do I arrange same-day fly-tipping clearance in Thatcham?',
-        a: 'Call 07929 771954 or send photos via the online form at wastewize.co.uk/contact with your RG18 or RG19 postcode. We confirm attendance time within the hour. You can simultaneously report the fly-tipping to West Berkshire Council — our pre-removal photographs make that report straightforward to file.',
+        a: 'Call 07498 363345 or send photos via the online form at wastewize.co.uk/contact with your RG18 or RG19 postcode. We confirm attendance time within the hour. You can simultaneously report the fly-tipping to West Berkshire Council — our pre-removal photographs make that report straightforward to file.',
       },
     ],
   },
@@ -187,7 +187,7 @@ WasteWize provides same-day fly-tipping removal across the full Thatcham area �
     pricingContext:    'Fly-tipping removal in Brentford from £150 for small mixed loads. Development site perimeter clearances (rubble, mixed waste against hoardings) from £200 per load. Pre-removal photography and Duty of Care Waste Transfer Note included in every quote.',
     localContext:      `Brentford's Grand Union Canal corridor and the ongoing Brentford Waterside development create specific fly-tipping hotspots: the canal towpath, private access roads adjacent to development hoardings, and former industrial plots awaiting redevelopment see repeated tipping incidents that require fast, documented clearance. The London Borough of Hounslow handles fly-tipping on public roads and council land; private landowners and development site operators in TW8 are responsible under the Environmental Protection Act 1990 for clearing waste on their own land — regardless of who dumped it.
 
-WasteWize provides same-day fly-tipping removal across Brentford — photographing all waste before removal for Hounslow Council reporting and insurance purposes, then clearing the site and issuing a Duty of Care Waste Transfer Note. Active development sites on the Great West Road and Kew Bridge Road corridor are prioritised for same-day attendance. Call 07929 771954 directly for fastest response on urgent clearances.`,
+WasteWize provides same-day fly-tipping removal across Brentford — photographing all waste before removal for Hounslow Council reporting and insurance purposes, then clearing the site and issuing a Duty of Care Waste Transfer Note. Active development sites on the Great West Road and Kew Bridge Road corridor are prioritised for same-day attendance. Call 07498 363345 directly for fastest response on urgent clearances.`,
     metaTitle: 'Fly Tipping Removal Brentford TW8 | Same-Day | WasteWize UK',
     metaDesc:  'Same-day fly tipping removal Brentford TW8. Development sites & private land. Photos + Duty of Care docs for Hounslow Council. EA Licence CBDU335711.',
     faqs: [
@@ -201,7 +201,7 @@ WasteWize provides same-day fly-tipping removal across Brentford — photographi
       },
       {
         q: 'How quickly can you clear fly-tipped waste from a development site in Brentford?',
-        a: 'For urgent Brentford clearances — active development site hoardings, canal towpath incidents, or safety-risk waste — we aim to attend within 2–3 hours of booking. Call 07929 771954 directly for fastest response. We photograph the waste on arrival, clear the site, and issue a Duty of Care Waste Transfer Note before departing.',
+        a: 'For urgent Brentford clearances — active development site hoardings, canal towpath incidents, or safety-risk waste — we aim to attend within 2–3 hours of booking. Call 07498 363345 directly for fastest response. We photograph the waste on arrival, clear the site, and issue a Duty of Care Waste Transfer Note before departing.',
       },
       {
         q: 'How much does fly-tipping removal cost in Brentford?',
@@ -221,7 +221,7 @@ WasteWize provides same-day fly-tipping removal across Brentford — photographi
       },
       {
         q: 'How do I arrange same-day fly-tipping clearance in Brentford?',
-        a: 'Call 07929 771954 — for urgent Brentford clearances on development sites or the canal corridor, calling is fastest. Alternatively, send photos via wastewize.co.uk/contact with your TW8 address and we confirm attendance within the hour. You can simultaneously report to Hounslow Council\'s fly-tipping portal — our pre-removal photographs make this straightforward.',
+        a: 'Call 07498 363345 — for urgent Brentford clearances on development sites or the canal corridor, calling is fastest. Alternatively, send photos via wastewize.co.uk/contact with your TW8 address and we confirm attendance within the hour. You can simultaneously report to Hounslow Council\'s fly-tipping portal — our pre-removal photographs make this straightforward.',
       },
     ],
   },
@@ -243,7 +243,7 @@ WasteWize provides same-day fly-tipping removal across Brentford — photographi
     pricingContext:    'Copper, aluminium, and brass from Thatcham sites may attract a purchase rate paid by bank transfer. Ferrous metal (steel, cast iron) collections from £65 depending on volume. Colthrop Industrial Estate clearances can be quoted on-site. All payments by bank transfer — cash is illegal under the Scrap Metal Dealers Act 2013.',
     localContext:      `Thatcham's Colthrop Industrial Estate — one of Berkshire's most active manufacturing and trade zones — is a significant source of scrap metal: engineering businesses, fabricators, and commercial operators along Colthrop Way and the surrounding RG19 logistics corridor generate structural steel offcuts, copper wiring, and aluminium from regular operational and strip-out activity. Alongside the industrial profile, ongoing residential refurbishment in Thatcham town centre and Cold Ash generates aluminium window frames, copper plumbing, and cast iron from the area's older housing stock.
 
-WasteWize collects all metal types from Thatcham — covering the full RG18 and RG19 postcode area, including the Colthrop estate, commercial premises on the A4 Bath Road corridor, and residential addresses throughout the town. High-value non-ferrous metals attract competitive purchase rates paid by bank transfer within five working days; ferrous collections are typically free or at a small charge depending on volume. Call 07929 771954 for same-day collection in Thatcham.`,
+WasteWize collects all metal types from Thatcham — covering the full RG18 and RG19 postcode area, including the Colthrop estate, commercial premises on the A4 Bath Road corridor, and residential addresses throughout the town. High-value non-ferrous metals attract competitive purchase rates paid by bank transfer within five working days; ferrous collections are typically free or at a small charge depending on volume. Call 07498 363345 for same-day collection in Thatcham.`,
     metaTitle: 'Scrap Metal Collection Thatcham | EA Licensed | WasteWize UK',
     metaDesc:  'Licensed scrap metal collection Thatcham RG18/RG19. Colthrop Industrial Estate & West Berkshire. Purchase rates on copper & aluminium. EA Licence CBDU335711.',
     faqs: [
@@ -253,11 +253,11 @@ WasteWize collects all metal types from Thatcham — covering the full RG18 and 
       },
       {
         q: 'Do you collect scrap metal from Colthrop Industrial Estate and other commercial premises in Thatcham?',
-        a: 'Yes. We regularly collect from industrial estates and commercial premises in Thatcham — including Colthrop Way, Colthrop Lane, and the surrounding RG19 commercial zone. Call 07929 771954 for a quote on large industrial volumes or to discuss ongoing scheduled collections from Colthrop businesses.',
+        a: 'Yes. We regularly collect from industrial estates and commercial premises in Thatcham — including Colthrop Way, Colthrop Lane, and the surrounding RG19 commercial zone. Call 07498 363345 for a quote on large industrial volumes or to discuss ongoing scheduled collections from Colthrop businesses.',
       },
       {
         q: 'How do I book scrap metal collection in Thatcham, and how quickly can you attend?',
-        a: 'Call 07929 771954 or complete the online form with your metal type and estimated volume. Same-day or next-day collection is available for most Thatcham jobs placed before noon. We issue a Duty of Care Waste Transfer Note at the point of collection — essential for business duty-of-care compliance under the Environmental Protection Act 1990.',
+        a: 'Call 07498 363345 or complete the online form with your metal type and estimated volume. Same-day or next-day collection is available for most Thatcham jobs placed before noon. We issue a Duty of Care Waste Transfer Note at the point of collection — essential for business duty-of-care compliance under the Environmental Protection Act 1990.',
       },
       {
         q: 'Will WasteWize pay for scrap metal collected in Thatcham, and how are payments made?',
@@ -277,7 +277,7 @@ WasteWize collects all metal types from Thatcham — covering the full RG18 and 
       },
       {
         q: 'How do I arrange scrap metal collection in Thatcham today?',
-        a: 'Call 07929 771954 for a verbal quote and same-day booking, or complete the form at wastewize.co.uk/contact with your metal type and RG18 or RG19 postcode. We confirm attendance time within the hour and bring the Waste Transfer Note on collection.',
+        a: 'Call 07498 363345 for a verbal quote and same-day booking, or complete the form at wastewize.co.uk/contact with your metal type and RG18 or RG19 postcode. We confirm attendance time within the hour and bring the Waste Transfer Note on collection.',
       },
     ],
   },
@@ -299,7 +299,7 @@ WasteWize collects all metal types from Thatcham — covering the full RG18 and 
     pricingContext:    'Copper, aluminium, and non-ferrous metals from Hillingdon UB10 sites may attract a purchase rate paid by bank transfer. Ferrous metal collections from £75 depending on volume and access. Long Lane industrial clearances can be quoted on-site. All payments by bank transfer only.',
     localContext:      `Hillingdon's Long Lane industrial zone is the primary commercial scrap metal source in the UB10 area — light industrial units, trade businesses, and engineering companies along Long Lane and Colham Avenue generate structural steel offcuts, copper plumbing, and cast iron from regular operational and strip-out activity. The residential hinterland of Hillingdon village and Hillingdon Heath, with its mix of interwar and post-war housing undergoing ongoing renovation, adds aluminium window frames, copper piping, and cast iron radiators to the collection mix.
 
-WasteWize covers the full UB10 postcode — from the Long Lane industrial zone through Hillingdon village to the Ickenham boundary, and along the full Uxbridge Road (A4020) corridor. High-value non-ferrous metals may attract a purchase rate paid by bank transfer within five working days; ferrous metal is typically collected free or at a small charge depending on volume. All collections include a Duty of Care Waste Transfer Note. Call 07929 771954 for same-day collection or to discuss large industrial volumes from Long Lane.`,
+WasteWize covers the full UB10 postcode — from the Long Lane industrial zone through Hillingdon village to the Ickenham boundary, and along the full Uxbridge Road (A4020) corridor. High-value non-ferrous metals may attract a purchase rate paid by bank transfer within five working days; ferrous metal is typically collected free or at a small charge depending on volume. All collections include a Duty of Care Waste Transfer Note. Call 07498 363345 for same-day collection or to discuss large industrial volumes from Long Lane.`,
     metaTitle: 'Scrap Metal Collection Hillingdon | EA Licensed | WasteWize UK',
     metaDesc:  'Licensed scrap metal collection Hillingdon UB10. Long Lane industrial zone. Purchase rates on copper & aluminium. EA Licence CBDU335711. Same-day available.',
     faqs: [
@@ -309,11 +309,11 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'Do you collect from Long Lane industrial estate and commercial premises across Hillingdon UB10?',
-        a: 'Yes. We regularly collect scrap metal from Long Lane, Colham Avenue, and commercial premises throughout the Hillingdon and Hillingdon Heath UB10 area. For large industrial volumes — structural steel, copper cabling, and mixed metals from strip-out projects — call 07929 771954 for an on-site quote.',
+        a: 'Yes. We regularly collect scrap metal from Long Lane, Colham Avenue, and commercial premises throughout the Hillingdon and Hillingdon Heath UB10 area. For large industrial volumes — structural steel, copper cabling, and mixed metals from strip-out projects — call 07498 363345 for an on-site quote.',
       },
       {
         q: 'How do I book scrap metal collection in Hillingdon, and how quickly can you attend?',
-        a: 'Call 07929 771954 or use the online form at wastewize.co.uk/contact with your metal type and approximate volume. Same-day collection is available for most UB10 jobs placed before noon. We bring the Duty of Care Waste Transfer Note to every collection — essential for business compliance under the Environmental Protection Act 1990.',
+        a: 'Call 07498 363345 or use the online form at wastewize.co.uk/contact with your metal type and approximate volume. Same-day collection is available for most UB10 jobs placed before noon. We bring the Duty of Care Waste Transfer Note to every collection — essential for business compliance under the Environmental Protection Act 1990.',
       },
       {
         q: 'Does WasteWize pay for scrap metal in Hillingdon, and how are rates calculated?',
@@ -333,7 +333,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I arrange scrap metal collection in Hillingdon today?',
-        a: 'Call 07929 771954 for same-day booking — collection before 5 pm is possible for most Hillingdon UB10 jobs placed before noon. Or complete the online form at wastewize.co.uk/contact with your metal type and postcode. We confirm timing within the hour and issue a Waste Transfer Note at collection.',
+        a: 'Call 07498 363345 for same-day booking — collection before 5 pm is possible for most Hillingdon UB10 jobs placed before noon. Or complete the online form at wastewize.co.uk/contact with your metal type and postcode. We confirm timing within the hour and issue a Waste Transfer Note at collection.',
       },
     ],
   },
@@ -355,7 +355,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Same-day and next-day end-of-tenancy clearances across Kilburn NW6 and NW2 — confirmed by noon for afternoon attendance on most jobs',
     localProof:        'Regular supplier to Kilburn High Road letting agents and NW6 HMO landlords requiring short-notice clearances',
     primaryQuery:      'end of tenancy clearance Kilburn',
-    pricingContext:    'End-of-tenancy clearance in Kilburn from £150 for a one-bedroom flat to £350 for a three-bedroom HMO. Includes all loading, segregated disposal, and Duty of Care Waste Transfer Note. Same-day available — call 07929 771954.',
+    pricingContext:    'End-of-tenancy clearance in Kilburn from £150 for a one-bedroom flat to £350 for a three-bedroom HMO. Includes all loading, segregated disposal, and Duty of Care Waste Transfer Note. Same-day available — call 07498 363345.',
     localContext: `Kilburn's end-of-tenancy clearance market is driven by the area's dense stock of converted Victorian and Edwardian properties spread across NW6 and NW2. The majority are HMOs and flat-share arrangements on streets including Iverson Road, Loveridge Road, Belsize Road, and Buckley Road — properties where multiple short assured shorthold tenancies produce some of north-west London's highest clearance volumes. Letting agents based on and around Kilburn High Road routinely require same-day and next-day clearances with very short notice windows, particularly at peak changeover periods when multiple properties need turning around in the same week.\n\nThe physical challenges of Kilburn clearances reflect the age of its housing stock. Most properties are pre-1965 conversions with narrow Victorian staircases, limited hall width, and no passenger lift — bulky items must be manoeuvred by hand down internal staircases or through ground-floor bay windows. Many properties also contain accumulated property from successive tenancies: white goods stored in damp back additions, furniture too large to be removed through a standard doorway, and mixed waste left by tenants who vacated at short notice. WasteWize handles all of this without surcharge — we confirm access requirements when booking and bring the right equipment on arrival.`,
     metaTitle: 'End of Tenancy Clearance Kilburn NW6 | Same-Day | WasteWize',
     metaDesc:  'Fast end-of-tenancy clearance Kilburn NW6/NW2. HMO and flat clearances for landlords and letting agents. Same-day available. EA Licence CBDU335711.',
@@ -366,7 +366,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'Do you cover all NW6 and NW2 postcodes in Kilburn for end-of-tenancy clearances?',
-        a: 'Yes. We cover all NW6 and NW2 addresses including properties on Kilburn High Road, Iverson Road, Loveridge Road, Brondesbury Park, and streets between Kilburn Park and West Hampstead stations. Call 07929 771954 to confirm same-day availability.',
+        a: 'Yes. We cover all NW6 and NW2 addresses including properties on Kilburn High Road, Iverson Road, Loveridge Road, Brondesbury Park, and streets between Kilburn Park and West Hampstead stations. Call 07498 363345 to confirm same-day availability.',
       },
       {
         q: 'How quickly can WasteWize complete an end-of-tenancy clearance in Kilburn?',
@@ -374,7 +374,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How much does end-of-tenancy clearance cost in Kilburn NW6?',
-        a: 'End-of-tenancy clearances in Kilburn start from around £150 for a one-bedroom flat and from £350 for a three-bedroom HMO. Price includes the full clearance, loading, segregated disposal, and a Duty of Care Waste Transfer Note. Large volumes are quoted on-site — call 07929 771954 for a same-day estimate.',
+        a: 'End-of-tenancy clearances in Kilburn start from around £150 for a one-bedroom flat and from £350 for a three-bedroom HMO. Price includes the full clearance, loading, segregated disposal, and a Duty of Care Waste Transfer Note. Large volumes are quoted on-site — call 07498 363345 for a same-day estimate.',
       },
       {
         q: 'Is WasteWize licensed to carry out end-of-tenancy clearances in Brent and Camden?',
@@ -390,7 +390,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I book a same-day end-of-tenancy clearance in Kilburn?',
-        a: 'Call 07929 771954 before noon for same-day attendance — we confirm the booking and attendance window immediately. Alternatively complete the form at wastewize.co.uk/contact with your NW6 or NW2 postcode. The Duty of Care Waste Transfer Note is issued on the day of clearance.',
+        a: 'Call 07498 363345 before noon for same-day attendance — we confirm the booking and attendance window immediately. Alternatively complete the form at wastewize.co.uk/contact with your NW6 or NW2 postcode. The Duty of Care Waste Transfer Note is issued on the day of clearance.',
       },
     ],
   },
@@ -404,7 +404,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Same-day residential waste collection across Kilburn NW6 — typical attendance within 2–4 hours of booking',
     localProof:        'Serving NW6 homeowners, residential landlords, and flat-dwellers with single-item and multi-item collections across Kilburn since 2019',
     primaryQuery:      'residential waste removal Kilburn NW6',
-    pricingContext:    'Residential waste collection in Kilburn from £50 for a single bulky item to £180 for a half-van mixed household load. No council permit required. Same-day collection available — call 07929 771954.',
+    pricingContext:    'Residential waste collection in Kilburn from £50 for a single bulky item to £180 for a half-van mixed household load. No council permit required. Same-day collection available — call 07498 363345.',
     localContext: `Residential waste removal in Kilburn NW6 differs from suburban London collection in one key respect: the majority of properties are converted Victorian and Edwardian terraces divided into two, three, or four flats, often with no on-site storage and narrow access to the rear of the building. Ground-floor flat tenants can typically move items to the street; upper-floor tenants must navigate steep Victorian staircases, narrow hallways, and in some cases no direct rear access — all of which makes bulky item disposal through the standard council collection service impractical for large or heavy items. Brent Council's bulky waste booking service operates on a scheduled basis rather than on-demand, with lead times that don't suit urgent removals.\n\nWasteWize collects any volume of residential waste from NW6 Kilburn addresses — a single sofa, a washing machine swap, or a full flat's worth of accumulated items — on a same-day or next-day basis. We carry items from wherever they are in the property at no extra charge for additional stairs, load and segregate on the vehicle, and dispose at licensed facilities. A Duty of Care Waste Transfer Note is issued after collection. For regular landlord or managing agent accounts, we offer repeat booking arrangements with a single point of contact.`,
     metaTitle: 'Residential Waste Removal Kilburn NW6 | Same-Day | WasteWize',
     metaDesc:  'Residential waste removal Kilburn NW6. Sofa, mattress, white goods and mixed household waste collected same-day. No permit needed. EA licensed CBDU335711.',
@@ -419,11 +419,11 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How quickly can you collect residential waste in Kilburn?',
-        a: 'We typically attend same-day or the following day for residential waste collections in NW6. Jobs booked before noon are frequently attended the same afternoon. Call 07929 771954 to confirm availability.',
+        a: 'We typically attend same-day or the following day for residential waste collections in NW6. Jobs booked before noon are frequently attended the same afternoon. Call 07498 363345 to confirm availability.',
       },
       {
         q: 'How much does residential waste removal cost in Kilburn NW6?',
-        a: 'A single bulky item (sofa, mattress, or appliance) from a Kilburn address costs from £50. A half-van mixed household load starts from around £180. Prices include loading, transport, and licensed disposal. Call 07929 771954 or send a photo via wastewize.co.uk/contact for a firm quote.',
+        a: 'A single bulky item (sofa, mattress, or appliance) from a Kilburn address costs from £50. A half-van mixed household load starts from around £180. Prices include loading, transport, and licensed disposal. Call 07498 363345 or send a photo via wastewize.co.uk/contact for a firm quote.',
       },
       {
         q: 'Do I need a council permit to have residential waste collected from my Kilburn property?',
@@ -439,7 +439,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I book residential waste removal in Kilburn today?',
-        a: 'Call 07929 771954 for same-day booking — we confirm attendance within the hour. Alternatively, send a photo via wastewize.co.uk/contact with your NW6 postcode and we quote immediately. Payment on completion.',
+        a: 'Call 07498 363345 for same-day booking — we confirm attendance within the hour. Alternatively, send a photo via wastewize.co.uk/contact with your NW6 postcode and we quote immediately. Payment on completion.',
       },
     ],
   },
@@ -453,7 +453,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Next-day commercial clearance available across Kilburn NW6 — out-of-hours and weekend slots to avoid trading disruption',
     localProof:        'Regular commercial clearance contractor for Kilburn High Road businesses, NW6 estate agents, and property managers requiring vacated unit clearances',
     primaryQuery:      'commercial clearance Kilburn NW6',
-    pricingContext:    'Commercial clearances in Kilburn from £200 for a single room or small retail unit to £750+ for a full multi-room commercial property. Fully insured. WEEE compliant. Call 07929 771954 for a quoted price before attending.',
+    pricingContext:    'Commercial clearances in Kilburn from £200 for a single room or small retail unit to £750+ for a full multi-room commercial property. Fully insured. WEEE compliant. Call 07498 363345 for a quoted price before attending.',
     localContext: `Kilburn High Road is one of London's longest unbroken high streets, running approximately two kilometres through NW6 and into NW10, with a dense mix of independent retail, food and beverage, professional services, and community businesses. Retail tenancy turnover on the High Road is consistent — the combination of high footfall but variable catchment demographics creates a pattern of short-term lettings and frequent unit changes. Commercial clearances for vacating businesses on the High Road must often be completed out-of-hours or over a weekend to avoid disrupting active trading in adjacent units, and they frequently involve a mix of specialist shop fittings, commercial equipment, and mixed waste requiring segregation for licensed disposal.\n\nAway from the High Road, Kilburn's commercial character shifts to smaller business units and trade premises on roads including Quex Road, Canterbury Road, and the Harrow Road corridor approaching NW10. These sites generate builders' waste, scrap metal, and commercial general waste that must be handled under a Duty of Care Waste Transfer Note. WasteWize provides fully documented commercial clearances across all NW6 and NW10 addresses — electrical equipment under WEEE regulations, confidential documents under certificate of destruction, and all other waste under licensed carrier documentation. We quote before attending and confirm the price before starting work.`,
     metaTitle: 'Commercial Clearance Kilburn NW6 | Fully Insured | WasteWize',
     metaDesc:  'Commercial clearance Kilburn NW6/NW10. Retail units, offices and commercial premises cleared same-week. WEEE compliant. EA Licence CBDU335711. From £200.',
@@ -468,7 +468,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How long does a commercial clearance in Kilburn typically take?',
-        a: 'A small retail unit or single-room commercial space typically takes 3–5 hours for two operatives. Larger multi-room properties are usually completed within one to two days. We confirm the programme when you book — call 07929 771954 to discuss your specific unit.',
+        a: 'A small retail unit or single-room commercial space typically takes 3–5 hours for two operatives. Larger multi-room properties are usually completed within one to two days. We confirm the programme when you book — call 07498 363345 to discuss your specific unit.',
       },
       {
         q: 'How much does commercial clearance cost in Kilburn NW6?',
@@ -488,7 +488,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I book a commercial clearance in Kilburn?',
-        a: 'Call 07929 771954 or complete the form at wastewize.co.uk/contact with the address, a rough description of the contents, and your target date. We confirm a quoted price before attending and bring full Duty of Care documentation on the day.',
+        a: 'Call 07498 363345 or complete the form at wastewize.co.uk/contact with the address, a rough description of the contents, and your target date. We confirm a quoted price before attending and bring full Duty of Care documentation on the day.',
       },
     ],
   },
@@ -504,7 +504,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Next-day end-of-tenancy clearances in Maida Vale W9 — weekend slots available for premium lettings with handover deadlines',
     localProof:        'Regular supplier to Westminster estate agents and W9 mansion block managing agents requiring documented tenancy-end clearances',
     primaryQuery:      'end of tenancy clearance Maida Vale W9',
-    pricingContext:    'End-of-tenancy clearance in Maida Vale from £175 for a one-bedroom flat to £450 for a large three-bedroom mansion block apartment. All loading, disposal, and Duty of Care documentation included. Call 07929 771954.',
+    pricingContext:    'End-of-tenancy clearance in Maida Vale from £175 for a one-bedroom flat to £450 for a large three-bedroom mansion block apartment. All loading, disposal, and Duty of Care documentation included. Call 07498 363345.',
     localContext: `Maida Vale's residential stock is dominated by large Edwardian mansion blocks concentrated along Maida Avenue, Elgin Avenue, Sutherland Avenue, and Warwick Avenue — substantial properties that regularly let as two and three-bedroom flats to professional tenants, many on corporate or diplomatic lettings managed through Westminster estate agencies. The end-of-tenancy clearance requirements for mansion block flats differ from those of smaller conversions: apartments are often larger, contain higher volumes of furniture, and have shared internal staircases and communal hallways governed by building management rules that restrict access hours and require advance resident notification for large-item moves.\n\nWasteWize has specific experience clearing mansion block properties in W9 — we confirm access hours with the managing agent before booking, bring appropriate manpower for large items in buildings without goods lifts, and carry out clearances within the access windows specified by building management. City of Westminster regulations require that waste left on the public pavement is collected and not left for extended periods — we clear to vehicle on the day with no overnight street storage of items. A Duty of Care Waste Transfer Note is issued immediately after clearance, providing the documentation required by Westminster estate agency records.`,
     metaTitle: 'End of Tenancy Clearance Maida Vale W9 | WasteWize UK',
     metaDesc:  'End-of-tenancy clearance Maida Vale W9. Mansion block flats cleared for Westminster estate agents. Duty of Care docs included. EA Licence CBDU335711.',
@@ -515,7 +515,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'Do you cover all W9 postcodes in Maida Vale for end-of-tenancy clearances?',
-        a: 'Yes. We cover all W9 addresses including Maida Avenue, Elgin Avenue, Sutherland Avenue, Warwick Avenue, and the streets between Little Venice and the Kilburn Lane boundary. Call 07929 771954 to confirm availability for your specific address.',
+        a: 'Yes. We cover all W9 addresses including Maida Avenue, Elgin Avenue, Sutherland Avenue, Warwick Avenue, and the streets between Little Venice and the Kilburn Lane boundary. Call 07498 363345 to confirm availability for your specific address.',
       },
       {
         q: 'How do you handle building access and management rules during a Maida Vale clearance?',
@@ -523,7 +523,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How much does end-of-tenancy clearance cost in Maida Vale W9?',
-        a: 'Maida Vale clearances start from around £175 for a one-bedroom flat and from £450 for a large three-bedroom mansion block apartment. Price is based on volume and access — call 07929 771954 or send photos via wastewize.co.uk/contact for a same-day quote.',
+        a: 'Maida Vale clearances start from around £175 for a one-bedroom flat and from £450 for a large three-bedroom mansion block apartment. Price is based on volume and access — call 07498 363345 or send photos via wastewize.co.uk/contact for a same-day quote.',
       },
       {
         q: 'Is WasteWize authorised to carry out end-of-tenancy clearances in the City of Westminster?',
@@ -539,7 +539,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I arrange an end-of-tenancy clearance in Maida Vale quickly?',
-        a: 'Call 07929 771954 and tell us the address, flat size, and target date — we confirm a slot the same day. Weekend clearances are available for properties with Friday handover dates. The Duty of Care Waste Transfer Note is issued on the day of clearance.',
+        a: 'Call 07498 363345 and tell us the address, flat size, and target date — we confirm a slot the same day. Weekend clearances are available for properties with Friday handover dates. The Duty of Care Waste Transfer Note is issued on the day of clearance.',
       },
     ],
   },
@@ -553,7 +553,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Strip-out programmes in Maida Vale W9 booked 3–5 days in advance — we work around building management access restrictions and Westminster planning conditions',
     localProof:        'Serving W9 contractors and private clients with documented soft demolition and strip-out waste removal across Westminster conservation area properties',
     primaryQuery:      'strip out demolition Maida Vale W9',
-    pricingContext:    'Strip-out and demolition in Maida Vale from £500 for a single-room residential strip to £2,500+ for a full flat. Price includes waste removal, segregation, and all documentation. Call 07929 771954 for a site visit quote.',
+    pricingContext:    'Strip-out and demolition in Maida Vale from £500 for a single-room residential strip to £2,500+ for a full flat. Price includes waste removal, segregation, and all documentation. Call 07498 363345 for a site visit quote.',
     localContext: `Maida Vale sits within a Westminster conservation area, which places specific restrictions on the extent of structural work permitted without consent and on how waste from that work can be managed on the public highway. Strip-out and soft demolition projects in W9 — whether converting a mansion block flat back to original layout, updating period bathrooms and kitchens, or preparing a property for full refurbishment — require a waste management approach that complies with Westminster Highways licensing for street skips and manages the removal of large volumes of debris without long-term storage on the public pavement. Many Maida Vale properties have no direct street-level loading access and require debris to be moved through communal hallways on sack trucks — making the right manpower and equipment critical to completing the strip-out within building management access windows.\n\nStrip-out waste from pre-1945 Maida Vale properties routinely includes materials requiring specialist disposal: Artex and textured coatings that may contain chrysotile asbestos, original lead pipework, and lagged pipe runs in older buildings. WasteWize segregates all waste on-site — plasterboard is removed separately as controlled waste, timber is chipped for biomass, metal goes to smelter, and rubble is processed for secondary aggregate. Where asbestos-containing materials are identified or suspected, we halt the affected area and arrange an HSE-licensed asbestos contractor before proceeding. All strip-out waste is documented under a Duty of Care Waste Transfer Note.`,
     metaTitle: 'Strip Out Demolition Maida Vale W9 | Westminster | WasteWize',
     metaDesc:  'Strip-out and soft demolition Maida Vale W9. Mansion block and conservation area compliant. Asbestos-aware. Duty of Care docs. EA Licence CBDU335711.',
@@ -572,7 +572,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How much does a strip-out cost in Maida Vale W9?',
-        a: 'Strip-outs in Maida Vale start from around £500 for a single room and from £2,500 for a full flat. Price depends on scope, floor level, access, and waste volume. Call 07929 771954 for a site visit and written quote before booking.',
+        a: 'Strip-outs in Maida Vale start from around £500 for a single room and from £2,500 for a full flat. Price depends on scope, floor level, access, and waste volume. Call 07498 363345 for a site visit and written quote before booking.',
       },
       {
         q: 'Is WasteWize licensed to carry out strip-out and demolition waste removal in the City of Westminster?',
@@ -588,7 +588,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I book a strip-out in Maida Vale W9?',
-        a: 'Call 07929 771954 to arrange a site visit — we inspect the scope, identify any specialist waste streams, and provide a written quote within 48 hours. We then schedule the strip-out around your contractor programme and building access windows.',
+        a: 'Call 07498 363345 to arrange a site visit — we inspect the scope, identify any specialist waste streams, and provide a written quote within 48 hours. We then schedule the strip-out around your contractor programme and building access windows.',
       },
     ],
   },
@@ -602,7 +602,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Same-day residential waste collection across Maida Vale W9 — Westminster kerbside restrictions mean we collect to vehicle immediately with no pavement storage',
     localProof:        'Serving W9 residents and property managers in Maida Vale with compliant residential waste collections across Westminster',
     primaryQuery:      'residential waste removal Maida Vale W9',
-    pricingContext:    'Residential waste collection Maida Vale from £50 for a single item to £200 for a half-van household load. Westminster pavement licensing not required — we collect and go. Call 07929 771954.',
+    pricingContext:    'Residential waste collection Maida Vale from £50 for a single item to £200 for a half-van household load. Westminster pavement licensing not required — we collect and go. Call 07498 363345.',
     localContext: `Maida Vale's residential waste collection requirements reflect the area's predominantly apartment-based housing stock: most properties are mansion block flats with shared communal areas, no on-site storage, and Westminster City Council kerbside restrictions that limit how long bulky items can be left on the public pavement. Westminster's bulky item collection service is available for qualifying residents, but operating hours and scheduling mean it does not suit urgent collections or landlords needing same-day clearance ahead of a new tenancy. For residents of W9 apartment buildings, access for item removal is also constrained by building management rules — large items cannot be left in communal hallways and must be cleared directly to the collection vehicle.\n\nWasteWize provides fully compliant residential waste collections from Maida Vale W9 addresses — we collect from inside the property, carry items through communal areas according to building rules, and load directly to our vehicle without leaving anything on the pavement beyond the immediate loading period. Westminster City Council's cleanliness enforcement operates actively in W9 and our collections meet those requirements. Whether you need a single sofa removed, a full kitchen appliance swap, or a multi-item household clearance, we attend same-day or next-day and issue a Duty of Care Waste Transfer Note on completion.`,
     metaTitle: 'Residential Waste Removal Maida Vale W9 | WasteWize UK',
     metaDesc:  'Residential waste removal Maida Vale W9. Furniture, white goods and household waste from flats and houses. Westminster compliant. EA Licence CBDU335711.',
@@ -637,7 +637,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I book residential waste removal in Maida Vale?',
-        a: 'Call 07929 771954 for same-day booking, or send photos via wastewize.co.uk/contact with your W9 postcode. We confirm attendance and price within the hour. Payment on completion — no upfront deposit required.',
+        a: 'Call 07498 363345 for same-day booking, or send photos via wastewize.co.uk/contact with your W9 postcode. We confirm attendance and price within the hour. Payment on completion — no upfront deposit required.',
       },
     ],
   },
@@ -653,7 +653,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Same-day residential waste collection across Queens Park NW6 and W10 — call before noon for afternoon attendance',
     localProof:        'Serving Queens Park NW6 homeowners and Brent residential landlords with same-day waste collections since 2019',
     primaryQuery:      'residential waste removal Queens Park NW6',
-    pricingContext:    'Residential waste removal in Queens Park from £50 for a single item to £180 for a half-van load. Same-day available. No council permit needed. Call 07929 771954.',
+    pricingContext:    'Residential waste removal in Queens Park from £50 for a single item to £180 for a half-van load. Same-day available. No council permit needed. Call 07498 363345.',
     localContext: `Queens Park's residential character is defined by its stock of Victorian and Edwardian terraced houses — primarily three and four-bedroom properties on streets including Lonsdale Road, Harvist Road, Exeter Road, and Chevening Road. Unlike the flat conversions of neighbouring Kilburn and Maida Vale, Queens Park has a higher proportion of whole-house occupation, with family households and professional sharers occupying properties on full tenancies or as owner-occupiers. Residential waste volumes in this character of housing include the full range of household items that accumulate over long-term occupancy: garden furniture from established back gardens, period furniture too large or damaged to sell, bedroom and living room clearances ahead of renovation, and the accumulated contents of loft storage that residential moves require emptying.\n\nBrent Council's bulky waste collection service covers Queens Park NW6 addresses on a scheduled appointment basis — waiting times can extend to 2–3 weeks at peak periods and the service does not cover items that cannot be brought to the kerbside unaided. WasteWize provides same-day and next-day residential waste collection across all Queens Park NW6 and W10 addresses — carrying items from any floor or room in the property, loading to the vehicle, and disposing at licensed recycling facilities. A Duty of Care Waste Transfer Note is provided after collection. We separate garden waste, wood, metal, and textiles for recycling streams rather than sending everything to landfill.`,
     metaTitle: 'Residential Waste Removal Queens Park NW6 | WasteWize UK',
     metaDesc:  'Residential waste removal Queens Park NW6/W10. Furniture, white goods and household clearance. Same-day from £50. EA Licence CBDU335711.',
@@ -664,11 +664,11 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'Do you cover all of Queens Park NW6 and W10 for residential waste removal?',
-        a: 'Yes. We cover all NW6 and W10 addresses in Queens Park including Salusbury Road, Lonsdale Road, Chamberlayne Road, Harvist Road, Chevening Road, and the Harvist Estate. Call 07929 771954 to confirm same-day availability at your postcode.',
+        a: 'Yes. We cover all NW6 and W10 addresses in Queens Park including Salusbury Road, Lonsdale Road, Chamberlayne Road, Harvist Road, Chevening Road, and the Harvist Estate. Call 07498 363345 to confirm same-day availability at your postcode.',
       },
       {
         q: 'How quickly can WasteWize collect residential waste in Queens Park?',
-        a: 'Most Queens Park residential collections are completed same-day or the following morning. Jobs booked before noon can typically be attended the same afternoon. Call 07929 771954 to check today\'s availability.',
+        a: 'Most Queens Park residential collections are completed same-day or the following morning. Jobs booked before noon can typically be attended the same afternoon. Call 07498 363345 to check today\'s availability.',
       },
       {
         q: 'How much does residential waste removal cost in Queens Park NW6?',
@@ -688,7 +688,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I book residential waste removal in Queens Park today?',
-        a: 'Call 07929 771954 for same-day booking. Or send photos of the items to wastewize.co.uk/contact with your NW6 postcode and we quote within the hour. Payment on completion.',
+        a: 'Call 07498 363345 for same-day booking. Or send photos of the items to wastewize.co.uk/contact with your NW6 postcode and we quote within the hour. Payment on completion.',
       },
     ],
   },
@@ -702,7 +702,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Next-day builders waste collection in Queens Park NW6 — regular site clears during active renovation programmes',
     localProof:        'Serving Queens Park builders, contractors, and self-builders with documented construction waste removal across NW6 Victorian terrace renovation projects',
     primaryQuery:      'builders waste removal Queens Park NW6',
-    pricingContext:    'Builders waste removal in Queens Park from £150 for a single van load of mixed construction debris to £400 for a full large van load. Plasterboard removed separately as controlled waste. Call 07929 771954.',
+    pricingContext:    'Builders waste removal in Queens Park from £150 for a single van load of mixed construction debris to £400 for a full large van load. Plasterboard removed separately as controlled waste. Call 07498 363345.',
     localContext: `Queens Park's Victorian terraced houses — predominantly three and four-storey properties dating from 1880–1910 — are among the most actively renovated residential stock in north-west London. The area's appeal to professional buyers willing to invest in period property improvement has made loft conversions, full kitchen and bathroom refurbishments, rear extensions, and full internal renovations commonplace on streets including Salusbury Road, Chevening Road, Lonsdale Road, and Harvist Road. These projects generate substantial builders waste volumes at multiple stages — structural demolition debris at the start, mixed construction waste during the build, and final clean-down loads at handover. Coordinating builders waste removal between trades is often the critical bottleneck: a loft conversion site where timber and plasterboard cannot be cleared before the next trade arrives becomes a safety and programme risk.\n\nWasteWize provides regular site clears for Queens Park renovation projects — attending before, during, or between trades on a scheduled or on-call basis, removing and segregating all construction waste streams on the vehicle, and issuing a Duty of Care Waste Transfer Note for every collection. Plasterboard is removed separately from other debris as a controlled waste stream. Heavy materials (concrete, rubble, hardcore) are handled on a weight-based quote. We work directly with project managers, site foremen, and self-builders — and we do not need a site manager present if access is confirmed in advance.`,
     metaTitle: 'Builders Waste Removal Queens Park NW6 | WasteWize UK',
     metaDesc:  'Builders waste removal Queens Park NW6/W10. Loft conversions, extensions and renovation sites cleared. Plasterboard segregated. EA Licence CBDU335711. From £150.',
@@ -721,7 +721,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How much does builders waste removal cost in Queens Park NW6?',
-        a: 'Builders waste removal in Queens Park starts from around £150 for a single van load of mixed light construction debris and from £400 for a large van load of heavy materials. Plasterboard and rubble may be quoted by weight. Call 07929 771954 for a same-day estimate.',
+        a: 'Builders waste removal in Queens Park starts from around £150 for a single van load of mixed light construction debris and from £400 for a large van load of heavy materials. Plasterboard and rubble may be quoted by weight. Call 07498 363345 for a same-day estimate.',
       },
       {
         q: 'Is WasteWize licensed to remove construction waste in London Borough of Brent?',
@@ -729,7 +729,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'Can you collect heavy rubble and concrete from Queens Park renovation sites?',
-        a: 'Yes. We collect hardcore, rubble, concrete, and similar heavy materials from NW6 renovation sites. Heavy waste is quoted by weight and payload rather than volume — call 07929 771954 with the estimated quantity and we confirm a price before collecting.',
+        a: 'Yes. We collect hardcore, rubble, concrete, and similar heavy materials from NW6 renovation sites. Heavy waste is quoted by weight and payload rather than volume — call 07498 363345 with the estimated quantity and we confirm a price before collecting.',
       },
       {
         q: 'Do you carry out regular scheduled site clears for ongoing renovation projects in Queens Park?',
@@ -737,7 +737,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I arrange builders waste removal in Queens Park NW6?',
-        a: 'Call 07929 771954 or complete the form at wastewize.co.uk/contact with your NW6 address, a description of the waste types, and a target collection date. We confirm availability and price the same day — next-day attendance is available for most Queens Park sites.',
+        a: 'Call 07498 363345 or complete the form at wastewize.co.uk/contact with your NW6 address, a description of the waste types, and a target collection date. We confirm availability and price the same day — next-day attendance is available for most Queens Park sites.',
       },
     ],
   },
@@ -751,7 +751,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Next-day garden refuse collection across Queens Park NW6 — seasonal clearances booked 2–3 days ahead at peak spring and autumn periods',
     localProof:        'Serving Queens Park homeowners with garden clearance and green waste removal across NW6 Victorian terrace gardens since 2019',
     primaryQuery:      'garden clearance Queens Park NW6',
-    pricingContext:    'Garden refuse removal in Queens Park from £80 for a small green waste load to £350 for a full garden clearance with overgrown shrubs and a shed. PAS 100 composted — zero green waste to landfill. Call 07929 771954.',
+    pricingContext:    'Garden refuse removal in Queens Park from £80 for a small green waste load to £350 for a full garden clearance with overgrown shrubs and a shed. PAS 100 composted — zero green waste to landfill. Call 07498 363345.',
     localContext: `Queens Park's Victorian terraced houses almost universally have rear gardens — typically 40–80 feet in depth on the principal streets, narrower on the backland roads. These gardens, many of which were maintained through the 1980s and 1990s but have since been allowed to overgrow during periods of rental occupation or absentee ownership, represent one of the most consistent sources of green waste and garden clearance work in NW6. Full clearances in Queens Park regularly involve mature leylandii that have exceeded manageable height, untamed buddleia and elder growth, accumulated grass cuttings, leaf and organic debris, and in some cases a collapsed or redundant timber shed requiring removal alongside the green waste. Many properties have limited rear access — a narrow side return gate, no direct rear lane — making mechanical clearance impossible and requiring hand-cutting and manual removal throughout.\n\nWasteWize provides complete garden clearances for Queens Park NW6 properties — cutting and removing all green waste by hand, dismantling and clearing timber structures where required, and removing all garden refuse in a single visit where volume allows. All green waste is processed through PAS 100-certified composting facilities rather than landfill. A Duty of Care Waste Transfer Note is issued after clearance. For smaller regular collections of garden waste bags, we also offer a collection service for homeowners who maintain their own gardens and need a green waste collection route beyond the council's fortnightly collection cycle.`,
     metaTitle: 'Garden Clearance Queens Park NW6 | Zero Landfill | WasteWize',
     metaDesc:  'Garden refuse removal Queens Park NW6/W10. Full clearances, overgrown gardens, green waste bags. PAS 100 composting. EA Licence CBDU335711. From £80.',
@@ -770,7 +770,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How much does garden clearance cost in Queens Park NW6?',
-        a: 'Garden clearances in Queens Park start from around £80 for a small green waste load and from £350 for a full clearance of an established rear garden with overgrown shrubs. Timber structures (sheds, garden furniture) add to the total — call 07929 771954 for a quote from a site visit or from photos.',
+        a: 'Garden clearances in Queens Park start from around £80 for a small green waste load and from £350 for a full clearance of an established rear garden with overgrown shrubs. Timber structures (sheds, garden furniture) add to the total — call 07498 363345 for a quote from a site visit or from photos.',
       },
       {
         q: 'Is WasteWize licensed to remove garden waste in Brent?',
@@ -778,15 +778,15 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'Can you remove a garden shed as part of a Queens Park garden clearance?',
-        a: 'Yes. We dismantle and remove timber garden sheds, log stores, and other outbuildings as part of a Queens Park garden clearance or as a standalone job. Treated timber is chipped for biomass processing. Call 07929 771954 to confirm the size and condition of the structure when booking.',
+        a: 'Yes. We dismantle and remove timber garden sheds, log stores, and other outbuildings as part of a Queens Park garden clearance or as a standalone job. Treated timber is chipped for biomass processing. Call 07498 363345 to confirm the size and condition of the structure when booking.',
       },
       {
         q: 'Do you offer regular garden waste collection in Queens Park beyond the council fortnightly cycle?',
-        a: 'Yes. For homeowners who maintain their own garden but need green waste removal more frequently than Brent Council\'s fortnightly collection, we offer a regular on-call collection for filled garden bags — call 07929 771954 when your bags are ready and we attend within 48 hours.',
+        a: 'Yes. For homeowners who maintain their own garden but need green waste removal more frequently than Brent Council\'s fortnightly collection, we offer a regular on-call collection for filled garden bags — call 07498 363345 when your bags are ready and we attend within 48 hours.',
       },
       {
         q: 'How do I book a garden clearance in Queens Park NW6?',
-        a: 'Call 07929 771954 or send photos of the garden via wastewize.co.uk/contact. We quote based on the volume and scope — send photos from both ends of the garden for the most accurate estimate. We confirm a booking date within the hour.',
+        a: 'Call 07498 363345 or send photos of the garden via wastewize.co.uk/contact. We quote based on the volume and scope — send photos from both ends of the garden for the most accurate estimate. We confirm a booking date within the hour.',
       },
     ],
   },
@@ -802,7 +802,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Next-day builders waste removal across Kensal Green NW10 and W10 — regular site clears for canal corridor regeneration and residential conversion projects',
     localProof:        'Serving Kensal Green contractors, self-builders, and canal corridor developers with documented construction waste removal since 2019',
     primaryQuery:      'builders waste removal Kensal Green NW10',
-    pricingContext:    'Builders waste removal in Kensal Green from £150 for a single van load of mixed light debris to £450 for heavy rubble and structural materials. Plasterboard as separate controlled waste. Call 07929 771954.',
+    pricingContext:    'Builders waste removal in Kensal Green from £150 for a single van load of mixed light debris to £450 for heavy rubble and structural materials. Plasterboard as separate controlled waste. Call 07498 363345.',
     localContext: `Kensal Green sits at the intersection of two distinct regeneration dynamics: the canal-side conversion of former industrial and warehouse properties into residential use along Kensal Road and the Grand Union Canal corridor, and the ongoing renovation of the area's Victorian and Edwardian terraced streets around College Road, Chamberlayne Road, and the streets north of Harrow Road. The canal corridor sites generate construction waste at a commercial scale — structural steel, concrete, block rubble, and mixed demolition debris from industrial-to-residential conversions — while the residential streets generate the renovation waste typical of an area in active gentrification: loft conversion debris, kitchen and bathroom refurbishment waste, and the material residue of upgrading Victorian terrace properties.\n\nWasteWize provides builders waste removal for both scales of project in Kensal Green NW10 and W10 — from single-load residential renovation clears to multi-day construction waste programmes for canal-side conversion sites. Heavy materials including concrete, blockwork, and structural steel are quoted by payload weight rather than volume. Plasterboard is always removed separately as a controlled waste stream and documented separately on the Duty of Care Waste Transfer Note. We work with contractors, project managers, and self-builders throughout the NW10 area, attending on a scheduled basis or on-call as the construction programme requires.`,
     metaTitle: 'Builders Waste Removal Kensal Green NW10 | WasteWize UK',
     metaDesc:  'Builders waste removal Kensal Green NW10/W10. Canal corridor and Victorian terrace renovation sites. Plasterboard segregated. EA Licence CBDU335711. From £150.',
@@ -813,7 +813,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'Do you cover canal-side development and conversion sites in Kensal Green?',
-        a: 'Yes. We cover the Kensal Road and Grand Union Canal corridor development sites in NW10 — both residential conversion projects and commercial-to-residential change-of-use schemes. Large-volume construction waste programmes are quoted on-site — call 07929 771954 to arrange a site visit.',
+        a: 'Yes. We cover the Kensal Road and Grand Union Canal corridor development sites in NW10 — both residential conversion projects and commercial-to-residential change-of-use schemes. Large-volume construction waste programmes are quoted on-site — call 07498 363345 to arrange a site visit.',
       },
       {
         q: 'How is plasterboard waste handled from Kensal Green construction sites?',
@@ -821,7 +821,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How much does builders waste removal cost in Kensal Green NW10?',
-        a: 'Light construction debris from a Kensal Green renovation starts from around £150 per van load. Heavy materials (rubble, concrete, steel) are quoted by payload weight — typically £200–£450 per load depending on volume and density. Call 07929 771954 for a same-day estimate from site photos or a site visit.',
+        a: 'Light construction debris from a Kensal Green renovation starts from around £150 per van load. Heavy materials (rubble, concrete, steel) are quoted by payload weight — typically £200–£450 per load depending on volume and density. Call 07498 363345 for a same-day estimate from site photos or a site visit.',
       },
       {
         q: 'Is WasteWize licensed to remove construction waste from Kensal Green and surrounding NW10 postcodes?',
@@ -833,11 +833,11 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'Do you carry out regular site clears for renovation projects in Kensal Green?',
-        a: 'Yes. For ongoing renovation projects — loft conversions and full refurbishments on Kensal Green\'s Victorian terrace streets — we set up a regular collection schedule to keep the site clear between trades. Call 07929 771954 to agree a programme alongside your contractor schedule.',
+        a: 'Yes. For ongoing renovation projects — loft conversions and full refurbishments on Kensal Green\'s Victorian terrace streets — we set up a regular collection schedule to keep the site clear between trades. Call 07498 363345 to agree a programme alongside your contractor schedule.',
       },
       {
         q: 'How do I book builders waste removal in Kensal Green?',
-        a: 'Call 07929 771954 or submit a request at wastewize.co.uk/contact with your NW10 or W10 address, the waste types, and your target date. We confirm price and availability the same day — next-day attendance is available for most Kensal Green sites.',
+        a: 'Call 07498 363345 or submit a request at wastewize.co.uk/contact with your NW10 or W10 address, the waste types, and your target date. We confirm price and availability the same day — next-day attendance is available for most Kensal Green sites.',
       },
     ],
   },
@@ -851,7 +851,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Next-day commercial clearance across Kensal Green NW10 — weekend and out-of-hours available for premises handover deadlines',
     localProof:        'Regular commercial clearance contractor for Kensal Green trade premises, canal-side industrial units, and NW10 business owners vacating on lease expiry',
     primaryQuery:      'commercial clearance Kensal Green NW10',
-    pricingContext:    'Commercial clearances in Kensal Green from £200 for a small trade unit to £1,000+ for a large industrial or warehouse premises. Scrap metal purchased where value warrants. WEEE compliant. Call 07929 771954 for a site visit quote.',
+    pricingContext:    'Commercial clearances in Kensal Green from £200 for a small trade unit to £1,000+ for a large industrial or warehouse premises. Scrap metal purchased where value warrants. WEEE compliant. Call 07498 363345 for a site visit quote.',
     localContext: `Kensal Green's commercial and industrial character is primarily concentrated along the Harrow Road corridor and the Grand Union Canal frontage — trade units, light industrial premises, small warehouses, and the mixed-use commercial properties that occupy the ground floors of converted Victorian terraces and canal-side buildings. These premises generate commercial clearance requirements at both ends of the occupancy lifecycle: businesses vacating at lease expiry leave behind workshop fittings, storage racking, specialised equipment, and accumulated trade waste, while new occupiers converting the space generate pre-fit-out clearances of previous tenant residue and mixed demolition debris. Kensal Green's proximity to the Ladbroke Grove corridor and North Kensington means some of its commercial properties serve the creative industries — studios, workshops, and production facilities that leave specialist fittings requiring careful segregation.\n\nWasteWize provides commercial clearances across all Kensal Green NW10 and W10 commercial addresses — handling workshop equipment, office furniture, racking and shelving, WEEE items, scrap metal (purchased where value warrants), and mixed commercial waste under full EA licencing and Duty of Care documentation. Canal-side industrial units with restricted vehicle access are managed with appropriate equipment and advance access confirmation. For commercial clearances generating substantial scrap metal volumes, we assess the metal content on-site and advise on purchase rates before clearing. All commercial waste is documented under the Duty of Care Waste Transfer Note and disposed of at licensed facilities.`,
     metaTitle: 'Commercial Clearance Kensal Green NW10 | WasteWize UK',
     metaDesc:  'Commercial clearance Kensal Green NW10/W10. Trade units, industrial premises and canal-side properties cleared. EA Licence CBDU335711. From £200.',
@@ -866,7 +866,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How quickly can WasteWize complete a commercial clearance in Kensal Green NW10?',
-        a: 'A small trade unit or single-room commercial space is typically cleared in 3–5 hours. Larger industrial or warehouse premises take one to two days. We confirm the programme when you book — call 07929 771954 to discuss the scope of your specific premises.',
+        a: 'A small trade unit or single-room commercial space is typically cleared in 3–5 hours. Larger industrial or warehouse premises take one to two days. We confirm the programme when you book — call 07498 363345 to discuss the scope of your specific premises.',
       },
       {
         q: 'How much does commercial clearance cost in Kensal Green?',
@@ -886,7 +886,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I book a commercial clearance in Kensal Green NW10?',
-        a: 'Call 07929 771954 or complete the form at wastewize.co.uk/contact with the premises address, a description of the contents, and your handover or target date. We quote before attending and confirm the programme — weekend and out-of-hours clearances are available for premises with lease-end or handover deadlines.',
+        a: 'Call 07498 363345 or complete the form at wastewize.co.uk/contact with the premises address, a description of the contents, and your handover or target date. We quote before attending and confirm the programme — weekend and out-of-hours clearances are available for premises with lease-end or handover deadlines.',
       },
     ],
   },
@@ -900,7 +900,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
     responseTime:      'Strip-out programmes in Kensal Green NW10 booked 3–5 days in advance — phased programmes available for canal corridor conversion projects with staged access',
     localProof:        'Serving Kensal Green conversion developers, refurbishment contractors, and NW10 self-builders with documented strip-out waste removal since 2019',
     primaryQuery:      'strip out demolition Kensal Green NW10',
-    pricingContext:    'Strip-out and demolition waste removal in Kensal Green from £500 for a single-room residential strip to £3,000+ for a full commercial-to-residential conversion. All waste segregated by stream. Call 07929 771954 for a site visit quote.',
+    pricingContext:    'Strip-out and demolition waste removal in Kensal Green from £500 for a single-room residential strip to £3,000+ for a full commercial-to-residential conversion. All waste segregated by stream. Call 07498 363345 for a site visit quote.',
     localContext: `Kensal Green is one of west London's most active regeneration corridors — the canal-side stretch of Kensal Road between Ladbroke Grove and the Harrow Road junction is the subject of multiple commercial-to-residential and mixed-use conversion projects, while the Victorian and Edwardian terraced streets around College Road and Chamberlayne Road are undergoing the full refurbishment typical of neighbourhoods in an advanced stage of gentrification. Strip-out and soft demolition work in NW10 therefore spans two distinct project types: large-scale commercial conversions where former industrial or commercial interiors must be stripped to structural shell before residential fit-out begins, and residential renovation strip-outs on Victorian terrace properties where decades of accumulated fit-out must be removed before a full refurbishment.\n\nBoth project types generate substantial waste volumes requiring careful segregation and documentation. Commercial conversion strip-outs in Kensal Green typically include suspended ceiling systems, raised access floors, full M&E infrastructure (conduit, cabling, pipework), partitions, and specialist commercial finishes — these must be segregated into metal, timber, inert, and mixed streams. Pre-1945 residential properties often contain asbestos-containing materials (Artex, lagged pipework, old floor tiles) that must be identified and handled by an HSE-licensed contractor before the strip-out proceeds. WasteWize provides the full waste management element of strip-out programmes in Kensal Green NW10 — segregating all waste streams on-site, documenting every load under a Duty of Care Waste Transfer Note, and coordinating with the principal contractor on access windows and waste removal schedules.`,
     metaTitle: 'Strip Out Demolition Kensal Green NW10 | WasteWize UK',
     metaDesc:  'Strip-out and soft demolition Kensal Green NW10/W10. Canal conversions, commercial and residential. Asbestos-aware. EA Licence CBDU335711. From £500.',
@@ -935,7 +935,7 @@ WasteWize covers the full UB10 postcode — from the Long Lane industrial zone t
       },
       {
         q: 'How do I arrange a strip-out waste removal quote in Kensal Green NW10?',
-        a: 'Call 07929 771954 to arrange a site visit — we inspect the scope, identify any specialist waste streams, and provide a written quote within 48 hours. For straightforward residential strip-outs we can quote from detailed photos without a site visit.',
+        a: 'Call 07498 363345 to arrange a site visit — we inspect the scope, identify any specialist waste streams, and provide a written quote within 48 hours. For straightforward residential strip-outs we can quote from detailed photos without a site visit.',
       },
     ],
   },
