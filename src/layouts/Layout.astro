@@ -94,6 +94,9 @@ const canonicalHref = Astro.url.pathname === '/'
     })();
   </script>
 
+  <!-- GA4 enhanced tracking: WhatsApp/call clicks, form submits, page_name dimension -->
+  <script src="/wastewize-tracking.js" defer is:inline></script>
+
   <!-- WebMCP: registers agent tools (quote, coverage, services) — origin-trial token served via vercel.json header -->
   <script src="/webmcp.js" defer is:inline></script>
 
