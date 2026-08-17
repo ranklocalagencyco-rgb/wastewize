@@ -85,7 +85,9 @@
         link_url      : el.href || '',
         link_text     : (el.innerText || el.textContent || 'WhatsApp').trim(),
         service       : urlService,
-        source        : pagePath
+        source        : pagePath,
+        value         : 10,
+        currency      : 'GBP'
       });
     });
 
@@ -96,7 +98,9 @@
         link_location : getLinkLocation(el),
         link_url      : el.href || '',
         link_text     : (el.innerText || el.textContent || '').trim(),
-        source        : pagePath
+        source        : pagePath,
+        value         : 10,
+        currency      : 'GBP'
       });
     });
 
