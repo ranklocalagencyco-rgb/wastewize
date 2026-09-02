@@ -1,0 +1,83 @@
+---
+// src/pages/thank-you.astro
+// Post-submit landing page for both enquiry forms (FormSubmit `_next` redirect).
+// noindex + excluded from the sitemap (astro.config.mjs) — it's a utility page.
+// FormSubmit lands here with ?form=<hero|contact>&from=<page the form was on>;
+// public/wastewize-tracking.js reads those to fire the GA4 generate_lead event
+// and then strips them from the URL.
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Thanks — Enquiry Sent | WasteWize UK"
+  description="Your enquiry has been sent to WasteWize UK. We'll be in touch within 2 hours during business hours with a free, no-obligation quote."
+  noindex={true}
+  hideBlogSnippet={true}
+>
+  <section class="bg-brand-dark py-20 lg:py-28 min-h-[60vh] flex items-center">
+    <div class="container mx-auto px-4">
+      <div class="max-w-2xl mx-auto text-center">
+
+        <div class="w-16 h-16 rounded-full bg-brand-lime/15 border border-brand-lime/40
+                    flex items-center justify-center mx-auto mb-6">
+          <svg class="w-8 h-8 text-brand-lime" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M5 12l5 5L19 8"/>
+          </svg>
+        </div>
+
+        <h1 class="font-display text-4xl sm:text-5xl font-extrabold leading-tight text-white mb-4">
+          Enquiry sent.
+        </h1>
+        <p class="text-lg text-white/60 leading-relaxed mb-3">
+          Thanks for getting in touch. We'll come back to you within 2 hours during business hours
+          with a free, no-obligation quote.
+        </p>
+        <p class="text-sm text-white/50 mb-10">
+          In a hurry? Call
+          <a href="tel:+447498363345" class="text-brand-lime font-semibold hover:underline">07498 363345</a>
+          or
+          <a href="https://wa.me/447498363345" target="_blank" rel="noopener noreferrer"
+             class="text-brand-lime font-semibold hover:underline">WhatsApp us</a>.
+        </p>
+
+        <div class="grid sm:grid-cols-3 gap-4 text-left mb-10">
+          <div class="bg-brand-dark-card border border-white/10 rounded-[12px] p-5">
+            <p class="text-[11px] font-bold tracking-widest uppercase text-brand-lime mb-1.5">Step 1</p>
+            <p class="text-sm font-semibold text-white mb-1">We read your enquiry</p>
+            <p class="text-xs text-white/50 leading-relaxed">It goes straight to the WasteWize team — no call centre.</p>
+          </div>
+          <div class="bg-brand-dark-card border border-white/10 rounded-[12px] p-5">
+            <p class="text-[11px] font-bold tracking-widest uppercase text-brand-lime mb-1.5">Step 2</p>
+            <p class="text-sm font-semibold text-white mb-1">We call or email you back</p>
+            <p class="text-xs text-white/50 leading-relaxed">Within 2 hours during business hours, to confirm what needs clearing.</p>
+          </div>
+          <div class="bg-brand-dark-card border border-white/10 rounded-[12px] p-5">
+            <p class="text-[11px] font-bold tracking-widest uppercase text-brand-lime mb-1.5">Step 3</p>
+            <p class="text-sm font-semibold text-white mb-1">Fixed quote, then we collect</p>
+            <p class="text-xs text-white/50 leading-relaxed">Same-day and next-day slots. EA-licensed, 99% landfill diversion.</p>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-3">
+          <a href="/"
+             class="inline-flex items-center gap-2 bg-brand-forest text-white px-6 py-3 rounded-[8px]
+                    text-sm font-semibold hover:bg-brand-forest-dark hover:-translate-y-0.5 hover:shadow-cta
+                    transition-all duration-200">
+            Back to home
+          </a>
+          <a href="/services"
+             class="inline-flex items-center gap-2 border border-white/20 text-white px-6 py-3 rounded-[8px]
+                    text-sm font-semibold hover:border-brand-lime/50 hover:text-brand-lime transition-colors duration-200">
+            View services
+          </a>
+          <a href="/areas"
+             class="inline-flex items-center gap-2 border border-white/20 text-white px-6 py-3 rounded-[8px]
+                    text-sm font-semibold hover:border-brand-lime/50 hover:text-brand-lime transition-colors duration-200">
+            Areas we cover
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+</Layout>

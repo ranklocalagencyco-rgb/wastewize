@@ -12,6 +12,9 @@ export const BUSINESS_RATING = {
 // Google's review-snippet validator requires `name` (and wants address/image)
 // on the same node as aggregateRating — a bare @id stub is treated as an
 // invalid item. Spread this after "@context" in each page's JSON-LD block.
+// Business inbox — enquiry forms (FormSubmit) deliver here; mailto links use it too.
+export const CONTACT_EMAIL = 'wastewizeuk@gmail.com';
+
 export const BUSINESS_ENTITY = {
   '@type': 'LocalBusiness',
   '@id': 'https://wastewize.co.uk/#business',

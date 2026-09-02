@@ -287,6 +287,8 @@ export default defineConfig({
   integrations: [
     mdx(),
     sitemap({
+      // Utility page (FormSubmit redirect target) — noindex, keep out of the sitemap.
+      filter: (page) => !page.includes('/thank-you'),
       serialize(item) {
         // Strip trailing slash from all URLs except the homepage to match canonical format
         if (item.url !== 'https://wastewize.co.uk/') {

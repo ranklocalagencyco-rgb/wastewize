@@ -4,6 +4,19 @@
 // Uses astro:assets <Image /> for Core Web Vitals (LCP optimisation)
 // import { Image } from 'astro:assets';
 // import heroImg from '../assets/hero-waste-facility.jpg';
+//
+// The quote form submits natively (no JS required) to FormSubmit
+// (https://formsubmit.co), which emails every submission to CONTACT_EMAIL.
+// No API key: the first-ever submission triggers a one-time activation email to
+// that inbox that must be clicked. The full form on /contact posts to the same
+// address; `_subject` differs so the team can tell which form an enquiry came
+// from. After sending, FormSubmit redirects the visitor to `_next` (/thank-you),
+// carrying which form and which page it was on for GA4 lead attribution.
+import { CONTACT_EMAIL } from '../data/business';
+
+const FORM_ACTION   = `https://formsubmit.co/${CONTACT_EMAIL}`;
+const pagePath      = Astro.url.pathname.replace(/\/+$/, '') || '/';
+const THANK_YOU_URL = new URL(`/thank-you?form=hero&from=${encodeURIComponent(pagePath)}`, Astro.site).href;
 ---
 
 <section class="relative overflow-hidden bg-brand-dark pt-8 pb-16 lg:pt-16 lg:pb-24">
@@ -129,11 +142,21 @@
           <p class="text-xs text-white/50 mb-4">We'll get back to you within 2 hours.</p>
 
           <form
+            id="hero-form"
             method="POST"
-            action="#"
+            action={FORM_ACTION}
             class="flex flex-col gap-3"
-            novalidate
           >
+            <!-- FormSubmit config (https://formsubmit.co/documentation) -->
+            <input type="hidden" name="_subject" value="New quote request (website) - WasteWize UK" />
+            <input type="hidden" name="_next" value={THANK_YOU_URL} />
+            <input type="hidden" name="_template" value="table" />
+            <!-- Skip FormSubmit's interstitial reCAPTCHA page; the honeypot below still filters bots. -->
+            <input type="hidden" name="_captcha" value="false" />
+            <!-- Honeypot: bots fill this, humans don't -->
+            <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none;" />
+            <!-- Which page the enquiry was sent from (homepage or an area/service page) -->
+            <input type="hidden" name="page" value={pagePath} />
 
             <!-- Name -->
             <div class="flex flex-col gap-1.5">
@@ -227,3 +250,20 @@
     </div>
   </div>
 </section>
+
+<script is:inline>
+  // Progressive enhancement only: show "Sending…" and block double-clicks
+  // while the browser performs the native POST + redirect to FormSubmit.
+  (function () {
+    var form = document.getElementById('hero-form');
+    if (!form) return;
+    form.addEventListener('submit', function () {
+      var btn = form.querySelector('button[type="submit"]');
+      if (!btn) return;
+      btn.disabled = true;
+      btn.style.opacity = '0.6';
+      btn.style.cursor = 'wait';
+      btn.textContent = 'Sending…';
+    });
+  })();
+</script>

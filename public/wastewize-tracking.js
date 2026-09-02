@@ -5,8 +5,8 @@
     return str.replace(/-/g, ' ').replace(/\b\w/g, function (c) { return c.toUpperCase(); });
   }
 
-  function getPageName() {
-    var parts = window.location.pathname.split('/').filter(Boolean);
+  function getPageName(path) {
+    var parts = (path || window.location.pathname).split('/').filter(Boolean);
     if (parts.length === 0) return 'Home';
     if (parts[0] === 'areas') {
       if (parts.length >= 4) return toTitle(parts[3]) + ' – ' + toTitle(parts[2]);
@@ -17,8 +17,8 @@
     return toTitle(parts[parts.length - 1]);
   }
 
-  function getServiceFromUrl() {
-    var parts = window.location.pathname.split('/').filter(Boolean);
+  function getServiceFromUrl(path) {
+    var parts = (path || window.location.pathname).split('/').filter(Boolean);
     return parts.length >= 4 ? toTitle(parts[3]) : '';
   }
 
@@ -104,17 +104,29 @@
       });
     });
 
-    document.addEventListener('submit', function (e) {
-      var form   = e.target;
-      var formId = form.id || (form.querySelector('[id]') ? (form.querySelector('[id]').id.split('-')[0] + '-form') : 'contact-form');
-      window.gtag('event', 'generate_lead', {
-        form_id        : formId,
-        service        : urlService,
-        source         : pagePath,
-        event_category : 'Form',
-        event_label    : 'Form Submit: ' + formId
-      });
-    });
+    // Lead: both enquiry forms POST natively to FormSubmit, which then redirects
+    // the visitor to /thank-you?form=<hero|contact>&from=<page the form was on>.
+    // Fire generate_lead on that landing (i.e. only for a confirmed send), then
+    // strip the params so a refresh of the thank-you page doesn't count twice.
+    if (pagePath.replace(/\/+$/, '') === '/thank-you') {
+      var params = new URLSearchParams(window.location.search);
+      var formId = params.get('form');
+      if (formId) {
+        var from = params.get('from') || '';
+        formId   = formId.replace(/[^a-z0-9]/gi, '') + '-form';
+        window.gtag('event', 'generate_lead', {
+          form_id        : formId,
+          service        : from ? getServiceFromUrl(from) : '',
+          source         : from || pagePath,
+          page_name      : from ? getPageName(from) : pageName,
+          event_category : 'Form',
+          event_label    : 'Form Submit: ' + formId,
+          value          : 50,
+          currency       : 'GBP'
+        });
+        try { window.history.replaceState(null, '', window.location.pathname); } catch (_) {}
+      }
+    }
   }
 
   if (document.readyState === 'loading') {

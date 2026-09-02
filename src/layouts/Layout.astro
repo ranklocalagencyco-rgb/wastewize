@@ -13,6 +13,7 @@ interface Props {
   townName?:        string;
   serviceName?:     string;
   hideBlogSnippet?: boolean;
+  noindex?:         boolean;
 }
 
 const {
@@ -22,6 +23,7 @@ const {
   townName        = 'London',
   serviceName     = 'waste removal',
   hideBlogSnippet = false,
+  noindex         = false,
 } = Astro.props;
 
 const _waNumber = '447498363345';
@@ -44,7 +46,7 @@ const canonicalHref = Astro.url.pathname === '/'
   <!-- Primary SEO -->
   <title>{title}</title>
   <meta name="description"        content={description} />
-  <meta name="robots"             content="index, follow" />
+  <meta name="robots"             content={noindex ? "noindex, nofollow" : "index, follow"} />
   <link rel="canonical"           href={canonicalHref} />
   <link rel="sitemap"             href="/sitemap.xml" />
 

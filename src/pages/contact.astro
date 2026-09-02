@@ -1,7 +1,15 @@
 ﻿---
 // src/pages/contact.astro
 import Layout from '../layouts/Layout.astro';
-import { BUSINESS_ENTITY } from '../data/business';
+import { BUSINESS_ENTITY, CONTACT_EMAIL } from '../data/business';
+
+// The form submits natively (no JS required) to FormSubmit (https://formsubmit.co),
+// which emails every submission to CONTACT_EMAIL. No API key. The first-ever
+// submission triggers a one-time activation email to that inbox that must be
+// clicked. The hero form (components/Hero.astro) posts to the same address.
+// After sending, FormSubmit redirects to `_next` (/thank-you).
+const FORM_ACTION   = `https://formsubmit.co/${CONTACT_EMAIL}`;
+const THANK_YOU_URL = new URL('/thank-you?form=contact&from=%2Fcontact', Astro.site).href;
 ---
 
 <Layout
@@ -29,7 +37,7 @@ import { BUSINESS_ENTITY } from '../data/business';
       "@type": "ContactPage",
       "name": "Contact WasteWize UK",
       "url": "https://wastewize.co.uk/contact",
-      "description": "Contact WasteWize UK for a free, no-obligation waste management quote. Call 07498 363345, email info@wastewize.co.uk, or complete our online form. Same-week collection available across London and the Home Counties.",
+      "description": "Contact WasteWize UK for a free, no-obligation waste management quote. Call 07498 363345, email wastewizeuk@gmail.com, or complete our online form. Same-week collection available across London and the Home Counties.",
       "publisher": {
         "@type": "Organization",
         "name": "WasteWize UK",
@@ -106,8 +114,8 @@ import { BUSINESS_ENTITY } from '../data/business';
 
             <a
               href="#"
-              data-user="info"
-              data-host="wastewize.co.uk"
+              data-user="wastewizeuk"
+              data-host="gmail.com"
               class="group flex items-center gap-4 bg-brand-dark-card border border-white/10
                      rounded-[12px] p-5 hover:border-brand-lime/40 hover:shadow-card
                      transition-all duration-300"
@@ -190,11 +198,19 @@ import { BUSINESS_ENTITY } from '../data/business';
             <p class="text-sm text-white/50 mb-7">We'll respond within 2 hours during business hours.</p>
 
             <form
+              id="contact-form"
               method="POST"
-              action="#"
+              action={FORM_ACTION}
               class="flex flex-col gap-6"
-              novalidate
             >
+              <!-- FormSubmit config (https://formsubmit.co/documentation) -->
+              <input type="hidden" name="_subject" value="New website enquiry (contact page) - WasteWize UK" />
+              <input type="hidden" name="_next" value={THANK_YOU_URL} />
+              <input type="hidden" name="_template" value="table" />
+              <!-- Skip FormSubmit's interstitial reCAPTCHA page; the honeypot below still filters bots. -->
+              <input type="hidden" name="_captcha" value="false" />
+              <!-- Honeypot: bots fill this, humans don't -->
+              <input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none;" />
 
               <!-- Name + Company row -->
               <div class="grid sm:grid-cols-2 gap-5">
@@ -369,5 +385,21 @@ import { BUSINESS_ENTITY } from '../data/business';
     </div>
   </section>
 
-</Layout>
+  <script is:inline>
+    // Progressive enhancement only: show "Sending…" and block double-clicks
+    // while the browser performs the native POST + redirect to FormSubmit.
+    (function () {
+      var form = document.getElementById('contact-form');
+      if (!form) return;
+      form.addEventListener('submit', function () {
+        var btn = form.querySelector('button[type="submit"]');
+        if (!btn) return;
+        btn.disabled = true;
+        btn.style.opacity = '0.6';
+        btn.style.cursor = 'wait';
+        btn.textContent = 'Sending…';
+      });
+    })();
+  </script>
 
+</Layout>
