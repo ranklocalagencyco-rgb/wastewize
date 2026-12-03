@@ -26,7 +26,7 @@ All service pages now live under /services/:
 - [Office Clearance](https://wastewize.co.uk/services/office-clearance) — Desks, IT equipment, filing and all commercial waste removed. WEEE compliant. From £200.
 - [End of Tenancy Clearance](https://wastewize.co.uk/services/end-of-tenancy-clearance) — Fast turnaround for landlords, letting agents and tenants. Same-week availability.
 - [Skip Hire Alternative](https://wastewize.co.uk/services/skip-hire-alternative) — No council permit required, we load everything and leave the area clean. Often cheaper than a skip. From £150.
-- [Fly Tipping Removal](https://wastewize.co.uk/services/fly-tipping-removal) — Licensed removal of illegally dumped waste from private land and commercial sites.
+- [Fly Tipping Removal](https://wastewize.co.uk/services/fly-tipping-removal) — Removal of illegally dumped waste from private land and commercial sites.
 - [Builders Waste Removal](https://wastewize.co.uk/services/builders-waste-removal) — Segregated site collections, muck-away, plasterboard, timber and hardcore. Full site compliance documentation. From £150.
 - [Electrical Equipment (WEEE)](https://wastewize.co.uk/services/electrical-equipment) — WEEE-compliant recycling with transfer notes and certified data destruction. From £75.
 - [Confidential Waste](https://wastewize.co.uk/services/confidential-waste) — Secure document shredding with certificate of destruction. GDPR compliant. From £50.

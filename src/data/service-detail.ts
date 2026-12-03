@@ -403,7 +403,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'Does a homeowner need a waste transfer note for garden waste?',
-        a: 'For homeowners using a licensed carrier, a Waste Transfer Note is issued as standard and is evidence of your duty of care. Businesses — including landscaping contractors and housing associations — are legally required to hold a WTN for every commercial waste collection under the Environmental Protection Act 1990.',
+        a: 'For homeowners using a registered waste carrier, a Waste Transfer Note is issued as standard and is evidence of your duty of care. Businesses — including landscaping contractors and housing associations — are legally required to hold a WTN for every commercial waste collection under the Environmental Protection Act 1990.',
       },
     ],
     townFaqs: [

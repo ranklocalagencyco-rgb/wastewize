@@ -74,7 +74,7 @@ export const areas: Area[] = [
     name:   'Surrey',
     region: 'Home Counties',
     slug:   'surrey',
-    desc:   'Covering all major Surrey towns for commercial clearance, asbestos removal, and construction waste under full EA licensing.',
+    desc:   'Covering all major Surrey towns for commercial clearance, asbestos removal, and construction waste as a registered waste carrier.',
     towns:  ['Camberley', 'Epsom', 'Farnham', 'Guildford', 'Reigate', 'Shepperton', 'Staines-upon-Thames', 'Stanwell', 'Sunbury-on-Thames', 'Sutton', 'Woking'],
   },
   {
