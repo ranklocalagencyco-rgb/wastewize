@@ -18,7 +18,7 @@ interface Props {
 
 const {
   title           = 'WasteWize UK | Waste Removal for Homeowners & Businesses — London & Home Counties',
-  description     = 'EA-licensed waste removal across London & the Home Counties. House clearances, commercial collections & more. 99% landfill diversion. Free quote.',
+  description     = 'EA-registered waste removal across London & the Home Counties. House clearances, commercial collections & more. 99% landfill diversion. Free quote.',
   ogImage         = '/og-image.jpg',
   townName        = 'London',
   serviceName     = 'waste removal',
@@ -36,6 +36,9 @@ const GA_ID = 'G-8XEKHDT3J0';
 const canonicalHref = Astro.url.pathname === '/'
   ? new URL('/', Astro.site).href
   : new URL(Astro.url.pathname.replace(/\/+$/, ''), Astro.site).href;
+
+// Social crawlers need an absolute image URL. The default image is 1200x630.
+const ogImageUrl = new URL(ogImage, Astro.site).href;
 ---
 <!DOCTYPE html>
 <html lang="en-GB" class="scroll-smooth">
@@ -56,14 +59,17 @@ const canonicalHref = Astro.url.pathname === '/'
   <meta property="og:title"       content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:url"         content={canonicalHref} />
-  <meta property="og:image"       content={ogImage} />
+  <meta property="og:image"        content={ogImageUrl} />
+  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt"    content="WasteWize UK tipper truck in central London" />
 
   <!-- Twitter / X -->
   <meta name="twitter:card"        content="summary_large_image" />
   <meta name="twitter:site"        content="@wastewizeltd" />
   <meta name="twitter:title"       content={title} />
   <meta name="twitter:description" content={description} />
-  <meta name="twitter:image"       content={ogImage} />
+  <meta name="twitter:image"       content={ogImageUrl} />
 
   <!-- Favicons -->
   <link rel="icon"             href="/wastewizeuk-favicon.png" type="image/png" />

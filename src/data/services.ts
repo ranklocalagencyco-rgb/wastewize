@@ -18,8 +18,8 @@ export const services: Service[] = [
     catLabel:  'Clearance',
     icon:      'M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z',
     shortDesc: 'Full property clearances for homeowners, landlords & estate executors. From £150.',
-    desc:      'Full-property clearances for homeowners, landlords, letting agents, and estate executors. Furniture, white goods, garden waste, and accumulated clutter removed in a single visit. EA-licensed, 99% landfill diversion.',
-    pills:     ['From £150', 'EA Licensed', 'Same-week availability'],
+    desc:      'Full-property clearances for homeowners, landlords, letting agents, and estate executors. Furniture, white goods, garden waste, and accumulated clutter removed in a single visit. EA-registered, 99% landfill diversion.',
+    pills:     ['From £150', 'EA Registered', 'Same-week availability'],
     href:      '/services/house-clearance',
   },
   {
@@ -29,8 +29,8 @@ export const services: Service[] = [
     catLabel:  'Clearance',
     icon:      'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4',
     shortDesc: 'Flat & apartment clearances for tenants, landlords & letting agents. From £150.',
-    desc:      'Full flat and apartment clearances across London — end-of-tenancy, landlord, and letting-agent clearances from studios to mansion block apartments. Stairs, no lift, and permit parking all handled. EA-licensed, 99% landfill diversion.',
-    pills:     ['From £150', 'EA Licensed', 'Same-week availability'],
+    desc:      'Full flat and apartment clearances across London — end-of-tenancy, landlord, and letting-agent clearances from studios to mansion block apartments. Stairs, no lift, and permit parking all handled. EA-registered, 99% landfill diversion.',
+    pills:     ['From £150', 'EA Registered', 'Same-week availability'],
     href:      '/services/flat-clearance',
   },
   {
@@ -63,7 +63,7 @@ export const services: Service[] = [
     icon:      'M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z',
     shortDesc: 'Licensed removal of illegally dumped waste from private land & commercial sites.',
     desc:      'Licensed collection and disposal of fly-tipped waste from private land, car parks, and commercial sites. We segregate, document, and responsibly dispose of all materials with full compliance paperwork.',
-    pills:     ['EA Licensed', 'Private land', 'Evidence documentation'],
+    pills:     ['EA Registered', 'Private land', 'Evidence documentation'],
     href:      '/services/fly-tipping-removal',
   },
   {
@@ -85,7 +85,7 @@ export const services: Service[] = [
     icon:      'M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16',
     shortDesc: 'Interior strip-outs & soft demolition with full waste-transfer documentation.',
     desc:      'Full strip-out and soft demolition of commercial and residential interiors. We remove fixtures, fittings, and non-structural elements with full waste-transfer documentation.',
-    pills:     ['From £500', 'EA Licensed', 'Same-week availability'],
+    pills:     ['From £500', 'EA Registered', 'Same-week availability'],
     href:      '/services/strip-out-demolition',
   },
   {

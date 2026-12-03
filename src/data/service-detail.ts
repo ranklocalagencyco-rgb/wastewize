@@ -42,10 +42,10 @@ export const serviceDetails: Record<string, ServiceDetail> = {
   'strip-out-demolition': {
     slug:        'strip-out-demolition',
     serviceType: 'Strip Out and Demolition Service',
-    metaTitle:   'Strip Out & Demolition London | EA-Licensed | WasteWize',
-    metaDesc:  'Interior strip-out and soft demolition across London & Home Counties. EA-licensed, same-week availability, full duty-of-care docs. Free quote.',
-    heroDesc:     'Professional interior strip-out and soft demolition for commercial and residential projects across London and the Home Counties. Our experienced crews remove fixtures, fittings, partitions, raised floors, and all non-structural elements safely and efficiently, with full waste segregation and EA-licensed disposal on every project. Every job includes duty-of-care Waste Transfer Notes delivered within 24 hours.',
-    leadTemplate: 'In [Town], WasteWize UK\'s strip-out team provides EA-licensed interior strip-out and soft demolition for commercial and residential refurbishments across [County]. From partition removal and raised-floor clearance to full fixture and fitting strip-outs, we keep active sites clear with same-week scheduling and full compliance documentation on every job.',
+    metaTitle:   'Strip Out & Demolition London | EA-Registered | WasteWize',
+    metaDesc:  'Interior strip-out and soft demolition across London & Home Counties. EA-registered, same-week availability, full duty-of-care docs. Free quote.',
+    heroDesc:     'Professional interior strip-out and soft demolition for commercial and residential projects across London and the Home Counties. Our experienced crews remove fixtures, fittings, partitions, raised floors, and all non-structural elements safely and efficiently, with full waste segregation and EA-registered disposal on every project. Every job includes duty-of-care Waste Transfer Notes delivered within 24 hours.',
+    leadTemplate: 'In [Town], WasteWize UK\'s strip-out team provides EA-registered interior strip-out and soft demolition for commercial and residential refurbishments across [County]. From partition removal and raised-floor clearance to full fixture and fitting strip-outs, we keep active sites clear with same-week scheduling and full compliance documentation on every job.',
     bodySections: [
       {
         heading: 'Strip-Out for Commercial Refurbishments',
@@ -89,11 +89,11 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         title: 'Waste Removal & Documentation',
-        desc:  'All loads are removed to EA-licensed facilities. Duty-of-care Waste Transfer Notes are issued and emailed within 24 hours of final clearance.',
+        desc:  'All loads are removed to EA-permitted facilities. Duty-of-care Waste Transfer Notes are issued and emailed within 24 hours of final clearance.',
       },
     ],
     compliance: [
-      { badge: 'EA',   title: 'EA Upper-Tier Waste Carrier Licence', desc: 'Licence No. CBDU335711 — legally authorised to collect, transport, and broker all controlled waste streams.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
+      { badge: 'EA',   title: 'EA Upper-Tier Carrier & Dealer Registration', desc: 'EA upper tier waste carrier and dealer registration CBDU335711. Covers collecting, transporting and dealing in controlled waste.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
       { badge: 'WTN',  title: 'Duty of Care Waste Transfer Notes',   desc: 'Issued for every load under the Environmental Protection Act 1990. Your legal protection against fly-tipping liability.' },
       { badge: 'ACM',  title: 'Asbestos Awareness Trained',          desc: 'All strip-out crews hold UKATA Asbestos Awareness certification. Licensed asbestos removal arranged through our specialist partners before any stripping commences.' },
       { badge: '99%',  title: '99% Landfill Diversion',              desc: 'On most strip-out projects all recovered material is stream-segregated for recycling — achieving near-zero landfill.' },
@@ -137,9 +137,9 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'commercial-clearance',
     serviceType: 'Commercial Clearance Service',
     metaTitle:   'Commercial Clearance London | WasteWize UK',
-    metaDesc:  'EA-licensed commercial clearance for retail, warehouses, restaurants & industrial premises across London & Home Counties. Fixed-price, short-notice.',
-    heroDesc:     'EA-licensed commercial clearance for retail units, warehouses, restaurants, and industrial premises across London and the Home Counties. Property managers, landlords, and facilities teams choose WasteWize for fast end-of-tenancy turnarounds, flexible scheduling, and a complete compliance paper trail on every job. Need a dedicated office clearance? See our specialist office clearance service.',
-    leadTemplate: 'WasteWize UK provides EA-licensed commercial clearance for businesses in [Town] — clearing retail units, warehouses, offices, and industrial premises with fixed-price quotes, same-week availability, and full duty-of-care documentation across [County]. From end-of-tenancy turnarounds to large-scale decommissions, we handle every size of commercial instruction.',
+    metaDesc:  'EA-registered commercial clearance for retail, warehouses, restaurants & industrial premises across London & Home Counties. Fixed-price, short-notice.',
+    heroDesc:     'EA-registered commercial clearance for retail units, warehouses, restaurants, and industrial premises across London and the Home Counties. Property managers, landlords, and facilities teams choose WasteWize for fast end-of-tenancy turnarounds, flexible scheduling, and a complete compliance paper trail on every job. Need a dedicated office clearance? See our specialist office clearance service.',
+    leadTemplate: 'WasteWize UK provides EA-registered commercial clearance for businesses in [Town] — clearing retail units, warehouses, offices, and industrial premises with fixed-price quotes, same-week availability, and full duty-of-care documentation across [County]. From end-of-tenancy turnarounds to large-scale decommissions, we handle every size of commercial instruction.',
     bodySections: [
       {
         heading: 'Retail & Warehouse End-of-Tenancy Clearance',
@@ -187,7 +187,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
     ],
     compliance: [
-      { badge: 'EA',   title: 'EA Upper-Tier Waste Carrier Licence', desc: 'Licence No. CBDU335711 — legally authorised to collect, transport, and broker all controlled waste.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
+      { badge: 'EA',   title: 'EA Upper-Tier Carrier & Dealer Registration', desc: 'EA upper tier waste carrier and dealer registration CBDU335711. Covers collecting, transporting and dealing in controlled waste.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
       { badge: 'WEEE', title: 'WEEE-Registered Disposal',            desc: 'All electrical and electronic equipment is collected and processed by WEEE-registered handlers. Transfer notes issued for every load.' },
       { badge: '£5m',  title: 'Public Liability Insurance',          desc: 'WasteWize carries £5 million public liability insurance on all commercial clearance operations.' },
       { badge: 'DBS',  title: 'DBS-Checked Crew',                   desc: 'All crew members working on commercial premises are DBS checked and uniformed.' },
@@ -235,9 +235,9 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'residential-waste',
     serviceType: 'Residential Waste Removal Service',
     metaTitle:   'Residential Waste Removal London | WasteWize UK',
-    metaDesc:  'EA-licensed residential waste removal across London & Home Counties. Single items to full room clearances. Bulky items, loft, garage. Same-week.',
-    heroDesc:     'EA-licensed residential waste removal and bulky item collection for London homeowners, landlords, and residents across the Home Counties. Whether you need a single sofa collected, a garage emptied, a loft cleared after decades of accumulation, or a mixed load of household rubbish removed, WasteWize handles every size of job with a fixed-price quote, same-week availability, and a Duty of Care Waste Transfer Note on every collection. Need a full property cleared? See our dedicated house clearance service.',
-    leadTemplate: 'WasteWize UK provides EA-licensed residential waste removal and bulky item collection across [Town] and the wider [County] area. From single-item pickups — sofas, mattresses, white goods — to full garage and loft clearances, we load everything ourselves with a fixed-price quote and a Duty of Care Waste Transfer Note on every job. Prices from £50.',
+    metaDesc:  'EA-registered residential waste removal across London & Home Counties. Single items to full room clearances. Bulky items, loft, garage. Same-week.',
+    heroDesc:     'EA-registered residential waste removal and bulky item collection for London homeowners, landlords, and residents across the Home Counties. Whether you need a single sofa collected, a garage emptied, a loft cleared after decades of accumulation, or a mixed load of household rubbish removed, WasteWize handles every size of job with a fixed-price quote, same-week availability, and a Duty of Care Waste Transfer Note on every collection. Need a full property cleared? See our dedicated house clearance service.',
+    leadTemplate: 'WasteWize UK provides EA-registered residential waste removal and bulky item collection across [Town] and the wider [County] area. From single-item pickups — sofas, mattresses, white goods — to full garage and loft clearances, we load everything ourselves with a fixed-price quote and a Duty of Care Waste Transfer Note on every job. Prices from £50.',
     bodySections: [
       {
         heading: 'Bulky Items & Partial Clearances — No Volume Too Small',
@@ -277,7 +277,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         title: 'Responsible Disposal',
-        desc:  'All material goes to EA-licensed facilities. Reusable items are donated; recyclables are recovered; only genuine residual waste goes to energy-from-waste.',
+        desc:  'All material goes to EA-permitted facilities. Reusable items are donated; recyclables are recovered; only genuine residual waste goes to energy-from-waste.',
       },
       {
         title: 'Waste Transfer Note',
@@ -285,7 +285,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
     ],
     compliance: [
-      { badge: 'EA',   title: 'EA Waste Carrier Licence CBDU335711', desc: 'Legally registered to collect and transport household waste. Your WTN protects you if waste is later found fly-tipped.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
+      { badge: 'EA',   title: 'EA Waste Carrier Registration CBDU335711', desc: 'Legally registered to collect and transport household waste. Your WTN protects you if waste is later found fly-tipped.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
       { badge: 'WTN',  title: 'Duty of Care Waste Transfer Note',    desc: 'Issued on every collection under the Environmental Protection Act 1990. Your legal proof of compliant household waste disposal.' },
       { badge: '£5m',  title: 'Public Liability Insurance',          desc: 'Full public liability insurance on every residential collection visit.' },
       { badge: '99%',  title: '99% Landfill Diversion',              desc: 'Reusable items donated; recyclable materials recovered; only genuine residual waste goes to energy-from-waste.' },
@@ -305,7 +305,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'How do I know my rubbish will not be fly-tipped?',
-        a: 'WasteWize holds an Environment Agency Waste Carrier Licence (CBDU335711) and issues a Duty of Care Waste Transfer Note on every collection. This document traces your waste to its licensed destination — and is your legal protection if waste is ever found fly-tipped and investigated back to its source.',
+        a: 'WasteWize holds an Environment Agency Waste Carrier Registration (CBDU335711) and issues a Duty of Care Waste Transfer Note on every collection. This document traces your waste to its licensed destination — and is your legal protection if waste is ever found fly-tipped and investigated back to its source.',
       },
       {
         q: 'Do you take fridges, freezers, and televisions?',
@@ -333,9 +333,9 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'garden-refuse',
     serviceType: 'Garden Clearance & Garden Waste Removal Service',
     metaTitle:   'Garden Clearance & Garden Refuse London | Green Waste Collection | WasteWize UK',
-    metaDesc:  'Garden clearance and garden refuse removal across London & Home Counties. Project clear-outs and regular green-waste collections. Composted, zero landfill. EA-licensed.',
-    heroDesc:     'EA-licensed garden clearance and garden refuse removal for homeowners, housing associations, and landscaping contractors across London and the Home Counties. Whether you need a full garden clearance — clearing overgrown plots, removing accumulated debris after landscaping works, or emptying a neglected garden before sale — or a regular garden refuse collection for grass cuttings, hedge trimmings, and green waste, WasteWize handles both. All material is diverted to PAS 100-certified composting and biomass facilities. No landfill, no hassle, full duty-of-care documentation.',
-    leadTemplate: 'WasteWize UK provides EA-licensed garden waste collection and responsible composting for homeowners and landscaping contractors across [Town] and [County]. From one-off seasonal clearances to regular scheduled collections, we collect all green waste — grass cuttings, branches, soil, and more — from your garden or driveway. From £80.',
+    metaDesc:  'Garden clearance and garden refuse removal across London & Home Counties. Project clear-outs and regular green-waste collections. Composted, zero landfill. EA-registered.',
+    heroDesc:     'EA-registered garden clearance and garden refuse removal for homeowners, housing associations, and landscaping contractors across London and the Home Counties. Whether you need a full garden clearance — clearing overgrown plots, removing accumulated debris after landscaping works, or emptying a neglected garden before sale — or a regular garden refuse collection for grass cuttings, hedge trimmings, and green waste, WasteWize handles both. All material is diverted to PAS 100-certified composting and biomass facilities. No landfill, no hassle, full duty-of-care documentation.',
+    leadTemplate: 'WasteWize UK provides EA-registered garden waste collection and responsible composting for homeowners and landscaping contractors across [Town] and [County]. From one-off seasonal clearances to regular scheduled collections, we collect all green waste — grass cuttings, branches, soil, and more — from your garden or driveway. From £80.',
     bodySections: [
       {
         heading: 'One-Off and Seasonal Garden Clearances',
@@ -383,7 +383,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
     ],
     compliance: [
-      { badge: 'EA',   title: 'EA Waste Carrier Licence CBDU335711', desc: 'Required by law for any business transporting garden waste. Protects you from fly-tipping liability.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
+      { badge: 'EA',   title: 'EA Waste Carrier Registration CBDU335711', desc: 'Required by law for any business transporting garden waste. Protects you from fly-tipping liability.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
       { badge: 'PAS',  title: 'PAS 100-Certified Composting',        desc: 'All green waste is directed to composting facilities certified to the PAS 100 British standard for quality compost.' },
       { badge: 'WTN',  title: 'Duty of Care Waste Transfer Note',    desc: 'Issued on every commercial collection under the Environmental Protection Act 1990.' },
       { badge: '0%',   title: 'Zero Landfill on Green Waste',        desc: 'Green and garden waste is composted, chipped for biomass, or used in soil recovery — none goes to landfill.' },
@@ -427,7 +427,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'builders-waste-removal',
     serviceType: 'Builders Waste Removal Service',
     metaTitle:   'Builders Waste Removal London | WasteWize UK',
-    metaDesc:  'EA-licensed builders waste removal across London & Home Counties. Timber, plasterboard, hardcore, mixed loads. Compliance docs included. Same-day.',
+    metaDesc:  'EA-registered builders waste removal across London & Home Counties. Timber, plasterboard, hardcore, mixed loads. Compliance docs included. Same-day.',
     heroDesc:     'Builders waste removal and on-site construction waste management for sites of all scales across London and the Home Counties. We collect every stream of builders waste and site debris — mixed construction waste, plasterboard, hardcore, timber, and excavation material — with full site compliance documentation on every job. Our flexible, on-call model keeps active build sites clear without the cost and inflexibility of static skip hire.',
     leadTemplate: 'WasteWize UK provides on-call builders waste removal for construction sites in [Town] and across [County]. Our flexible model keeps active build programmes clear — segregated collections for timber, plasterboard, hardcore, and mixed waste — with full site compliance documentation on every load. From £150 per collection.',
     bodySections: [
@@ -441,7 +441,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         heading: 'Compliance Documentation for Contractors and Principal Contractors',
-        body:    'Under the Environmental Protection Act 1990, any contractor producing waste on a client\'s site is legally responsible for ensuring it is disposed of correctly — regardless of whether you physically handle it. Every WasteWize construction collection comes with a signed Duty of Care Waste Transfer Note per load, a copy of our EA Waste Carrier Licence, and copies of our public liability and employers\' liability insurance. We compile these into a single compliance pack on request, ready for building control inspections, planning enforcement visits, or principal contractor supply chain audits.',
+        body:    'Under the Environmental Protection Act 1990, any contractor producing waste on a client\'s site is legally responsible for ensuring it is disposed of correctly — regardless of whether you physically handle it. Every WasteWize construction collection comes with a signed Duty of Care Waste Transfer Note per load, a copy of our EA Waste Carrier Registration, and copies of our public liability and employers\' liability insurance. We compile these into a single compliance pack on request, ready for building control inspections, planning enforcement visits, or principal contractor supply chain audits.',
       },
     ],
     included: [
@@ -477,7 +477,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
     ],
     compliance: [
-      { badge: 'EA',   title: 'EA Upper-Tier Waste Carrier Licence', desc: 'Licence No. CBDU335711. Required by law for any contractor transporting controlled waste from a construction site.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
+      { badge: 'EA',   title: 'EA Upper-Tier Waste Carrier Registration', desc: 'Registration No. CBDU335711. Required by law for any contractor transporting controlled waste from a construction site.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
       { badge: 'WTN',  title: 'Duty of Care Waste Transfer Notes',   desc: 'Issued per-load under the Environmental Protection Act 1990. Satisfies EA inspection and planning enforcement requirements.' },
       { badge: 'PLB',  title: 'Plasterboard Segregation Compliance', desc: 'Since 2009, plasterboard must be segregated from biodegradable waste. We collect it as a separate stream at no additional charge when pre-sorted.' },
       { badge: 'SWM',  title: 'Site Waste Management Plan Support',  desc: 'We can provide waste volume and stream data to support your SWMP, planning condition compliance, or BREEAM waste assessment.' },
@@ -493,7 +493,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'What compliance documentation do you provide for site inspections?',
-        a: 'We provide a Duty of Care Waste Transfer Note for every single collection, a copy of our EA Waste Carrier Licence, and copies of our public liability and employers\' liability insurance certificates. We can compile these into a single compliance pack on request for planning enforcement or building inspector queries.',
+        a: 'We provide a Duty of Care Waste Transfer Note for every single collection, a copy of our EA Waste Carrier Registration, and copies of our public liability and employers\' liability insurance certificates. We can compile these into a single compliance pack on request for planning enforcement or building inspector queries.',
       },
       {
         q: 'Can you handle asbestos found during construction?',
@@ -511,7 +511,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         q: 'Do you provide compliance documentation for [Town] construction sites?',
-        a: 'Every [Town] site collection includes a signed Duty of Care Waste Transfer Note, a copy of our EA Waste Carrier Licence (CBDU335711), and public liability insurance copies — compiled into a single pack on request for building control.',
+        a: 'Every [Town] site collection includes a signed Duty of Care Waste Transfer Note, a copy of our EA Waste Carrier Registration (CBDU335711), and public liability insurance copies — compiled into a single pack on request for building control.',
       },
       {
         q: 'How much does builders waste removal cost in [Town]?',
@@ -578,7 +578,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       { badge: 'WEEE', title: 'WEEE Regulations 2013',             desc: 'WasteWize is registered under the UK WEEE Regulations 2013. All electrical equipment is collected and treated by AATF-registered facilities only.' },
       { badge: 'AATF', title: 'Approved Treatment Facility',      desc: 'Equipment is processed exclusively by EA-approved Authorised Treatment Facilities registered for each equipment category.' },
       { badge: 'GDPR', title: 'GDPR-Compliant Data Destruction',  desc: 'Blancco-certified software wipe or physical shredding to BS EN 15713. Certificate issued per device with serial number.' },
-      { badge: 'EA',   title: 'EA Waste Carrier Licence',         desc: 'Licence No. CBDU335711 covers transportation of WEEE between your premises and the treatment facility.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
+      { badge: 'EA',   title: 'EA Waste Carrier Registration',    desc: 'Registration No. CBDU335711 covers transportation of WEEE between your premises and the treatment facility.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
     ],
     faqs: [
       {
@@ -823,7 +823,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'rubble-wood-removal',
     serviceType: 'Rubble and Wood Removal Service',
     metaTitle:   'Rubble & Wood Removal London | WasteWize UK',
-    metaDesc:  'EA-licensed rubble & wood removal across London & Home Counties. Hardcore, bricks, concrete, timber — crushed for aggregate or biomass. Zero landfill.',
+    metaDesc:  'EA-registered rubble & wood removal across London & Home Counties. Hardcore, bricks, concrete, timber — crushed for aggregate or biomass. Zero landfill.',
     heroDesc:     'Rubble and wood waste removal from renovation, construction, and demolition sites across London and the Home Counties. All rubble — including hardcore, bricks, and concrete — is crushed and processed for recycling as secondary aggregate, displacing virgin quarried material. Clean wood and timber is chipped and processed for biomass energy or panel board. Segregated loads attract lower rates and achieve near-zero landfill.',
     leadTemplate: 'WasteWize UK provides licensed rubble, concrete, brick, and timber removal for renovation and construction projects in [Town] and across [County]. Hardcore is crushed for secondary aggregate; timber is chipped for biomass — achieving near-zero landfill on most loads. From £100 per collection.',
     bodySections: [
@@ -873,7 +873,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
     ],
     compliance: [
-      { badge: 'EA',   title: 'EA Waste Carrier Licence CBDU335711', desc: 'Legally required for transportation of hardcore and timber waste from construction sites.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
+      { badge: 'EA',   title: 'EA Waste Carrier Registration CBDU335711', desc: 'Legally required for transportation of hardcore and timber waste from construction sites.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
       { badge: 'WTN',  title: 'Duty of Care Waste Transfer Note',    desc: 'Issued per load confirming the stream, approximate weight, and receiving facility. Required for all controlled waste.' },
       { badge: 'QP',   title: 'QP Aggregate Recycling Protocol',    desc: 'Hardcore crushed under the Quality Protocol for Aggregate Recycling meets end-of-waste criteria and can be reused as secondary aggregate without waste classification.' },
       { badge: '0%',   title: 'Zero Landfill on Inert Streams',     desc: 'Concrete and brick achieve near-zero landfill through aggregate recycling. Clean timber achieves the same through biomass recovery.' },
@@ -917,13 +917,13 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'scrap-metal-collection',
     serviceType: 'Scrap Metal Collection Service',
     metaTitle:   'Scrap Metal Collection London | WasteWize UK',
-    metaDesc:  'Free scrap metal collection across London & Home Counties. Copper, brass, aluminium & steel. Competitive rates. Waste transfer note included. EA-licensed.',
-    heroDesc:     'Collection and responsible recycling of ferrous and non-ferrous scrap metal from commercial, industrial, and construction sites across London and the Home Counties. Competitive rates are available for large volumes; all collections are carried out under our Environment Agency Waste Carrier Licence with a full Duty of Care Waste Transfer Note issued as standard. We operate exclusively on a cashless basis in full compliance with the Scrap Metal Dealers Act 2013.',
+    metaDesc:  'Free scrap metal collection across London & Home Counties. Copper, brass, aluminium & steel. Competitive rates. Waste transfer note included. EA-registered.',
+    heroDesc:     'Collection and responsible recycling of ferrous and non-ferrous scrap metal from commercial, industrial, and construction sites across London and the Home Counties. Competitive rates are available for large volumes; all collections are carried out under our Environment Agency Waste Carrier Registration with a full Duty of Care Waste Transfer Note issued as standard. We operate exclusively on a cashless basis in full compliance with the Scrap Metal Dealers Act 2013.',
     leadTemplate: 'WasteWize UK provides licensed scrap metal collection and recycling for commercial, industrial, and residential customers in [Town] and across [County]. Ferrous and non-ferrous metals collected with competitive rates and official Waste Transfer Notes included on every job. High-value metals (copper, aluminium, brass) may attract a purchase rate.',
     bodySections: [
       {
         heading: 'Scrap Metal Collection for London Businesses and Contractors',
-        body:    'Construction sites, engineering workshops, electrical contractors, and commercial properties across London generate significant scrap metal volumes during normal operations — structural steel offcuts, copper cabling stripped during rewiring, aluminium window frames from building refurbishments, and cast iron radiators from heating system replacements. WasteWize collects all of these under our EA Waste Carrier Licence, with a full Duty of Care Waste Transfer Note on every collection. For large volumes of high-value metals — particularly copper, aluminium, and stainless steel — we offer competitive purchase rates paid by bank transfer within five working days of collection.',
+        body:    'Construction sites, engineering workshops, electrical contractors, and commercial properties across London generate significant scrap metal volumes during normal operations — structural steel offcuts, copper cabling stripped during rewiring, aluminium window frames from building refurbishments, and cast iron radiators from heating system replacements. WasteWize collects all of these under our EA Waste Carrier Registration, with a full Duty of Care Waste Transfer Note on every collection. For large volumes of high-value metals — particularly copper, aluminium, and stainless steel — we offer competitive purchase rates paid by bank transfer within five working days of collection.',
       },
       {
         heading: 'Metal Recycling — Why It Matters',
@@ -967,7 +967,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
     ],
     compliance: [
-      { badge: 'EA',   title: 'EA Waste Carrier Licence CBDU335711', desc: 'Legally required for transportation of scrap metal as controlled waste between sites.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
+      { badge: 'EA',   title: 'EA Waste Carrier Registration CBDU335711', desc: 'Legally required for transportation of scrap metal as controlled waste between sites.', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
       { badge: 'SMA',  title: 'Scrap Metal Dealers Act 2013',        desc: 'WasteWize is registered as a scrap metal collector and dealer. All payments are made by bank transfer — cash payments for scrap metal are illegal under the Act.' },
       { badge: 'WTN',  title: 'Duty of Care Waste Transfer Note',    desc: 'Issued on every collection under the Environmental Protection Act 1990. Required for all business scrap metal disposals.' },
       { badge: 'CML',  title: 'Cashless Payments Only',              desc: 'Under the Scrap Metal Dealers Act 2013, cash payment for scrap metal is a criminal offence. All purchase payments are made by bank transfer.' },
@@ -1010,23 +1010,23 @@ export const serviceDetails: Record<string, ServiceDetail> = {
   'house-clearance': {
     slug:        'house-clearance',
     serviceType: 'House Clearance Service',
-    metaTitle:   'House Clearance London | EA-Licensed Full & Part Clearances | WasteWize UK',
-    metaDesc:    'EA-licensed house clearance across London & Home Counties. Full and part clearances, same-day availability, duty-of-care documentation. Call 07498 363345.',
-    heroDesc:    'WasteWize UK provides EA-licensed house clearances across London and the South East — from a single room to an entire estate. Our team handles furniture, white goods, electronics, and accumulated clutter, sorting for donation and recycling before any disposal. Full duty-of-care documentation on every job.',
+    metaTitle:   'House Clearance London | EA-Registered Full & Part Clearances | WasteWize UK',
+    metaDesc:    'EA-registered house clearance across London & Home Counties. Full and part clearances, same-day availability, duty-of-care documentation. Call 07498 363345.',
+    heroDesc:    'WasteWize UK provides EA-registered house clearances across London and the South East — from a single room to an entire estate. Our team handles furniture, white goods, electronics, and accumulated clutter, sorting for donation and recycling before any disposal. Full duty-of-care documentation on every job.',
     leadTemplate: 'In [Town], WasteWize UK\'s house clearance team handles full and part-clearances — from single rooms to entire estates — with same-day availability across [County]. We remove everything: furniture, white goods, personal effects, and accumulated clutter, leaving the property clean and cleared.',
     highlights: [
       'Full house clearances from £250 across [County]',
       'Single room or part-clearance also available',
       'Same-day and next-day availability in [Town]',
       'Furniture and white goods accepted',
-      'EA Licensed carrier — CBDU335711',
+      'EA Registered carrier — CBDU335711',
       'Duty of Care Waste Transfer Note included',
       '99% landfill diversion — items donated or recycled first',
     ],
     bodySections: [
       {
         heading: 'House Clearance Services',
-        body:    'WasteWize UK provides full and part house clearance across London and the South East. From single rooms to entire estates, our EA-licensed team handles all waste types including furniture, white goods, electrical items, and personal effects.',
+        body:    'WasteWize UK provides full and part house clearance across London and the South East. From single rooms to entire estates, our EA-registered team handles all waste types including furniture, white goods, electrical items, and personal effects.',
       },
     ],
     included: [
@@ -1049,8 +1049,8 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     compliance: [
       {
         badge: 'EA',
-        title: 'EA Carrier Licence CBDU335711',
-        desc:  'Registered with the Environment Agency as a licensed waste carrier — legally authorised to transport controlled waste.',
+        title: 'EA Carrier Registration CBDU335711',
+        desc:  'Registered with the Environment Agency as a waste carrier, legally authorised to transport controlled waste.',
         href:  'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers',
       },
       {
@@ -1108,15 +1108,15 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'office-clearance',
     serviceType: 'Office Clearance Service',
     metaTitle:   'Office Clearance London | Commercial Premises Clearance | WasteWize UK',
-    metaDesc:    'EA-licensed office clearance across London & Home Counties. Desks, chairs, IT equipment — all removed in one visit. Duty-of-care docs. Call 07498 363345.',
-    heroDesc:    'WasteWize UK provides EA-licensed office clearance for businesses relocating, downsizing, or surrendering a lease. We clear desks, chairs, IT equipment, filing cabinets, and all commercial waste — issuing full duty-of-care documentation for your business audit trail. Out-of-hours and weekend slots available.',
+    metaDesc:    'EA-registered office clearance across London & Home Counties. Desks, chairs, IT equipment — all removed in one visit. Duty-of-care docs. Call 07498 363345.',
+    heroDesc:    'WasteWize UK provides EA-registered office clearance for businesses relocating, downsizing, or surrendering a lease. We clear desks, chairs, IT equipment, filing cabinets, and all commercial waste — issuing full duty-of-care documentation for your business audit trail. Out-of-hours and weekend slots available.',
     leadTemplate: 'For businesses in [Town] needing to clear commercial premises — whether relocating, downsizing, or ending a lease — WasteWize UK provides same-day office clearance across [County]. We remove desks, chairs, IT equipment, filing cabinets, and all office waste, issuing full duty-of-care documentation for your commercial records.',
     highlights: [
       'Commercial office clearance from £200 in [Town]',
       'Full premises cleared in a single visit where possible',
       'IT equipment and WEEE handled responsibly',
       'Out-of-hours and weekend slots available',
-      'EA Licensed — CBDU335711 for commercial compliance',
+      'EA Registered — CBDU335711 for commercial compliance',
       'Duty of Care documentation for your audit trail',
       'Serving businesses across [County]',
     ],
@@ -1146,7 +1146,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     compliance: [
       {
         badge: 'EA',
-        title: 'EA Carrier Licence CBDU335711',
+        title: 'EA Carrier Registration CBDU335711',
         desc:  'Environment Agency registered carrier — essential for commercial waste removal under the Environmental Protection Act 1990.',
         href:  'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers',
       },
@@ -1205,7 +1205,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'end-of-tenancy-clearance',
     serviceType: 'End of Tenancy Clearance Service',
     metaTitle:   'End of Tenancy Clearance London | Landlord & Tenant Clearance | WasteWize UK',
-    metaDesc:    'EA-licensed end of tenancy clearance across London & Home Counties. Landlords, letting agents & tenants — same-day, duty-of-care docs. Call 07498 363345.',
+    metaDesc:    'EA-registered end of tenancy clearance across London & Home Counties. Landlords, letting agents & tenants — same-day, duty-of-care docs. Call 07498 363345.',
     heroDesc:    'WasteWize UK helps tenants and landlords clear rental properties quickly and completely at the end of a tenancy. From single items left behind to fully furnished properties requiring full clearance, our team covers London and the South East with same-day availability and full duty-of-care documentation.',
     leadTemplate: 'WasteWize UK helps tenants and landlords in [Town] clear rental properties quickly and completely at the end of a tenancy. From single items left behind to fully furnished properties requiring full clearance, our team covers all [County] postcodes with same-day availability and full duty-of-care documentation.',
     highlights: [
@@ -1213,7 +1213,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       'Help tenants recover deposits by clearing on time',
       'Landlords — property cleared and ready for re-let',
       'Single items or full property clearances',
-      'EA Licensed carrier — CBDU335711',
+      'EA Registered carrier — CBDU335711',
       'Duty of Care documentation included',
       'Same-day and next-day slots across [Town]',
     ],
@@ -1243,8 +1243,8 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     compliance: [
       {
         badge: 'EA',
-        title: 'EA Carrier Licence CBDU335711',
-        desc:  'Registered with the Environment Agency as a licensed waste carrier — legally authorised to collect and transport residential waste.',
+        title: 'EA Carrier Registration CBDU335711',
+        desc:  'Registered with the Environment Agency as a waste carrier, legally authorised to collect and transport residential waste.',
         href:  'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers',
       },
       {
@@ -1301,16 +1301,16 @@ export const serviceDetails: Record<string, ServiceDetail> = {
   'fly-tipping-removal': {
     slug:        'fly-tipping-removal',
     serviceType: 'Fly Tipping Removal Service',
-    metaTitle:   'Fly Tipping Removal London | EA Licensed Same-Day Clearance | WasteWize UK',
-    metaDesc:    'EA-licensed fly tipping removal across London & Home Counties. Same-day clearance, photographic evidence, duty-of-care documentation. Call 07498 363345.',
+    metaTitle:   'Fly Tipping Removal London | EA Registered Same-Day Clearance | WasteWize UK',
+    metaDesc:    'EA-registered fly tipping removal across London & Home Counties. Same-day clearance, photographic evidence, duty-of-care documentation. Call 07498 363345.',
     heroDesc:    'WasteWize UK provides same-day fly tipping removal from private land across London and the South East. We remove all dumped waste — furniture, rubble, mixed rubbish, and garden waste — photographing evidence before removal and issuing a full duty-of-care paper trail for council reporting and insurance purposes.',
-    leadTemplate: 'When fly-tipped waste appears on your land or property in [Town], WasteWize UK provides fast, EA-licensed fly tipping removal across [County]. We remove dumped rubbish, furniture, builders waste, and mixed waste — clearing your site the same day and issuing a full duty-of-care paper trail for insurance and council purposes.',
+    leadTemplate: 'When fly-tipped waste appears on your land or property in [Town], WasteWize UK provides fast, EA-registered fly tipping removal across [County]. We remove dumped rubbish, furniture, builders waste, and mixed waste — clearing your site the same day and issuing a full duty-of-care paper trail for insurance and council purposes.',
     highlights: [
       'Same-day fly tipping removal across [County]',
       'Landowners — protect yourself from council enforcement',
       'Full duty-of-care documentation for insurance claims',
       'All fly-tipped waste types removed',
-      'EA Licensed carrier — CBDU335711',
+      'EA Registered carrier — CBDU335711',
       'We photograph evidence before removal for your records',
       'Council reporting guidance included with every job',
     ],
@@ -1340,7 +1340,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     compliance: [
       {
         badge: 'EA',
-        title: 'EA Carrier Licence CBDU335711',
+        title: 'EA Carrier Registration CBDU335711',
         desc:  'Environment Agency registered carrier — legally authorised to remove fly-tipped and controlled waste from private and commercial land.',
         href:  'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers',
       },
@@ -1399,7 +1399,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     slug:        'skip-hire-alternative',
     serviceType: 'Wait and Load Skip Hire Alternative',
     metaTitle:   'Skip Hire Alternative London | Wait & Load Same-Day Service | WasteWize UK',
-    metaDesc:    'No skip permit needed. WasteWize\'s Wait & Load service collects your waste same-day across London — faster and simpler than traditional skip hire. EA Licensed.',
+    metaDesc:    'No skip permit needed. WasteWize\'s Wait & Load service collects your waste same-day across London — faster and simpler than traditional skip hire. EA Registered.',
     heroDesc:    'WasteWize UK\'s Wait & Load service is the flexible skip hire alternative for London — our crew arrives, waits on-site while you load, and removes waste immediately. No council permit required, no street obstruction, no 7-day hire window. Same-day availability at skip-equivalent pricing.',
     leadTemplate: 'WasteWize UK\'s Wait & Load service is the flexible skip alternative for residents and businesses in [Town]. Our crew waits on-site while you load, removing waste immediately — no permit needed, no street obstruction, no 7-day hire window. Available same-day across [County] at skip-equivalent pricing.',
     highlights: [
@@ -1408,7 +1408,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       'Pay only for the space you use — no minimum fill',
       'Crew waits while you load — faster than skip hire',
       'Legal on all roads — no parking restrictions',
-      'EA Licensed carrier — CBDU335711',
+      'EA Registered carrier — CBDU335711',
       'Duty of Care documentation included',
     ],
     bodySections: [
@@ -1437,8 +1437,8 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     compliance: [
       {
         badge: 'EA',
-        title: 'EA Carrier Licence CBDU335711',
-        desc:  'Registered waste carrier licensed by the Environment Agency — all waste is transported and disposed of legally.',
+        title: 'EA Carrier Registration CBDU335711',
+        desc:  'Waste carrier registered with the Environment Agency. All waste is transported and disposed of legally.',
         href:  'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers',
       },
       {

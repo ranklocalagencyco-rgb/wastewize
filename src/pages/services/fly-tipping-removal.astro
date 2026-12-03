@@ -19,7 +19,7 @@ const faqs = [
   },
   {
     q: 'Can you remove fly-tipped waste from a private driveway or garden?',
-    a: 'Yes — private driveways, front gardens, back gardens, garages, and outbuildings are all standard jobs. We are EA-licensed to collect controlled waste from private land and provide a Waste Transfer Note confirming legal disposal. Most private residential fly-tips can be cleared same-day.',
+    a: 'Yes — private driveways, front gardens, back gardens, garages, and outbuildings are all standard jobs. We are EA-registered to collect controlled waste from private land and provide a Waste Transfer Note confirming legal disposal. Most private residential fly-tips can be cleared same-day.',
   },
   {
     q: 'Can you remove hazardous fly-tipped waste such as asbestos?',
@@ -79,8 +79,8 @@ const steps = [
 ---
 
 <Layout
-  title="Fly Tipping Removal London | EA Licensed Same-Day Clearance | WasteWize UK"
-  description="EA-licensed fly tipping removal across London & Home Counties. Same-day clearance, photographic evidence, duty-of-care documentation. Call 07498 363345."
+  title="Fly Tipping Removal London | EA Registered Same-Day Clearance | WasteWize UK"
+  description="EA-registered fly tipping removal across London & Home Counties. Same-day clearance, photographic evidence, duty-of-care documentation. Call 07498 363345."
 >
 
   <Fragment slot="head">
@@ -109,17 +109,6 @@ const steps = [
       }))
     })} />
 
-    <script type="application/ld+json" is:inline set:html={JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "HowTo",
-      "name": "How to arrange fly tipping removal from private land",
-      "description": "Step-by-step process for booking EA-licensed fly tipping removal from private land in London and the Home Counties with WasteWize.",
-      "step": steps.map((s) => ({
-        "@type": "HowToStep",
-        "name": s.title,
-        "text": s.desc
-      }))
-    })} />
   </Fragment>
 
   <!-- Breadcrumb -->
@@ -141,13 +130,13 @@ const steps = [
       <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
         <div>
           <span class="text-xs font-semibold tracking-widest uppercase text-brand-lime mb-4 block">
-            EA Licensed · Same Day · Private Land
+            EA Registered · Same Day · Private Land
           </span>
           <h1 class="font-display text-4xl sm:text-5xl lg:text-5xl font-extrabold text-white mb-5 leading-[1.06]">
             Fly Tipping Removal from Private Land
           </h1>
           <p class="text-base sm:text-lg text-white/60 leading-relaxed mb-8">
-            Landowners are legally responsible for clearing fly-tipped waste — even waste they didn't dump. WasteWize provides same-day EA-licensed fly tipping removal across London and the Home Counties, with photographic evidence and full duty-of-care documentation for council or insurance purposes.
+            Landowners are legally responsible for clearing fly-tipped waste — even waste they didn't dump. WasteWize provides same-day EA-registered fly tipping removal across London and the Home Counties, with photographic evidence and full duty-of-care documentation for council or insurance purposes.
           </p>
           <div class="flex flex-col sm:flex-row gap-3">
             <a href="tel:+447498363345"
@@ -220,7 +209,7 @@ const steps = [
             All Fly-Tipped Waste Types Removed
           </h2>
           <p class="text-white/60 leading-relaxed mb-8">
-            We take everything in a single visit — no need to sort or separate before we arrive. Every clearance is completed under EA licence CBDU335711 with a Waste Transfer Note issued on the day.
+            We take everything in a single visit — no need to sort or separate before we arrive. Every clearance is completed under EA registration CBDU335711 with a Waste Transfer Note issued on the day.
           </p>
           <ul class="flex flex-col gap-3" role="list">
             {included.map((item) => (
@@ -399,7 +388,7 @@ const steps = [
         Fly Tip on Your Land? We Can Clear It Today.
       </h2>
       <p class="text-white/80 mb-8 leading-relaxed">
-        Send photos for a fixed quote — we respond within the hour and attend same-day across London and the Home Counties. EA-licensed, fully insured, full duty-of-care documentation on every job.
+        Send photos for a fixed quote — we respond within the hour and attend same-day across London and the Home Counties. EA-registered, fully insured, full duty-of-care documentation on every job.
       </p>
       <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
         <a href="tel:+447498363345"
@@ -414,7 +403,7 @@ const steps = [
           Send Photos for a Quote →
         </a>
       </div>
-      <p class="mt-6 text-xs text-white/60">EA Licence CBDU335711 · Same-day attendance · Photographic evidence on every job</p>
+      <p class="mt-6 text-xs text-white/60">EA Registration CBDU335711 · Same-day attendance · Photographic evidence on every job</p>
     </div>
   </section>
 

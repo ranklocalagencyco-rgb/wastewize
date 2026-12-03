@@ -1,20 +1,20 @@
-// Single source of truth for the AggregateRating used across every page's
-// LocalBusiness JSON-LD block. Update here when the review count/score changes.
+// Google review figures shown as visible text (ReviewsWidget, area meta
+// descriptions). Not emitted as aggregateRating in JSON-LD: Google does not
+// show review stars for a business's own reviews of itself on LocalBusiness
+// markup. Update reviewCount here when the Google Business Profile count changes.
 export const BUSINESS_RATING = {
   '@type': 'AggregateRating',
   ratingValue: '5.0',
-  reviewCount: '23',
+  reviewCount: '31',
   bestRating: '5',
   worstRating: '1',
 };
 
-// Complete LocalBusiness entity for pages that reference the business.
-// Google's review-snippet validator requires `name` (and wants address/image)
-// on the same node as aggregateRating — a bare @id stub is treated as an
-// invalid item. Spread this after "@context" in each page's JSON-LD block.
 // Business inbox — enquiry forms (FormSubmit) deliver here; mailto links use it too.
 export const CONTACT_EMAIL = 'wastewizeuk@gmail.com';
 
+// Complete LocalBusiness entity for pages that reference the business.
+// Spread this after "@context" in each page's JSON-LD block.
 export const BUSINESS_ENTITY = {
   '@type': 'LocalBusiness',
   '@id': 'https://wastewize.co.uk/#business',
@@ -30,5 +30,4 @@ export const BUSINESS_ENTITY = {
     postalCode: 'W10 5AY',
     addressCountry: 'GB',
   },
-  aggregateRating: BUSINESS_RATING,
 };

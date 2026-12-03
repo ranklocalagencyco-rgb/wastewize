@@ -13,7 +13,7 @@ const filters = [
 
 <Layout
   title="Waste Removal Services London & Home Counties | WasteWize"
-  description="EA-licensed waste removal for homes & businesses across London & Home Counties. House clearances, commercial, scrap metal, asbestos & more. Same-day."
+  description="EA-registered waste removal for homes & businesses across London & Home Counties. House clearances, commercial, scrap metal, asbestos & more. Same-day."
 >
 
   <Fragment slot="head">
@@ -29,7 +29,7 @@ const filters = [
       "@context": "https://schema.org",
       "@type": "ItemList",
       "name": "WasteWize UK Waste Removal Services",
-      "description": "EA-licensed waste removal services for homeowners and businesses across London and the Home Counties.",
+      "description": "EA-registered waste removal services for homeowners and businesses across London and the Home Counties.",
       "url": "https://wastewize.co.uk/services",
       "numberOfItems": services.length,
       "itemListElement": services.map((svc, i) => ({
@@ -46,10 +46,10 @@ const filters = [
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "Does WasteWize hold an Environment Agency waste carrier licence?",
+          "name": "Does WasteWize hold an Environment Agency waste carrier registration?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. WasteWize UK holds an Upper-Tier Environment Agency Waste Carrier, Broker and Dealer licence (CBDU335711). This is the highest tier of EA licensing and is required by law for any business that carries, brokers, or deals in controlled waste for profit. You can verify this licence on the EA Public Register."
+            "text": "Yes. WasteWize UK is registered with the Environment Agency as an upper tier waste carrier and dealer (registration CBDU335711). Upper tier registration is required by law for any business that carries or deals in other people's controlled waste. You can check the registration on the EA public register."
           }
         },
         {
@@ -100,7 +100,7 @@ const filters = [
       <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-6 mb-10">
         <div class="max-w-xl">
           <span class="text-xs font-semibold tracking-widest uppercase text-brand-lime block mb-3">
-            15 EA-Licensed Waste Services
+            15 EA-Registered Waste Services
           </span>
           <h1
             id="services-heading"
@@ -110,7 +110,7 @@ const filters = [
           </h1>
           <p class="text-[15px] text-white/60 leading-relaxed">
             Fifteen specialist services covering clearance, construction, hazardous, and materials
-            streams — each backed by full EA licensing and duty-of-care documentation.
+            streams — each backed by Environment Agency registration and duty-of-care documentation.
           </p>
         </div>
 
@@ -309,8 +309,8 @@ const filters = [
 
 <script>
   const SERVICES = [
-    { id:'strip-out',            title:'Strip out & Demolition',  cat:'clearance',    catLabel:'Clearance',    icon:'M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16',                                                                                                                                                               desc:'Full strip-out and soft demolition of commercial and residential interiors. Our experienced crews remove fixtures, fittings, partitions, raised floors, and all non-structural elements safely and efficiently. Every job includes full waste-transfer documentation, duty-of-care records, and EA-licensed disposal — with same-week availability across London and the Home Counties.',                 pills:['EA Licensed','Duty of care','Same-week availability'],                href:'/services/strip-out-demolition' },
-    { id:'commercial-clearance', title:'Commercial Clearance',    cat:'clearance',    catLabel:'Clearance',    icon:'M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4',                                                                                                                                                                                                                               desc:'End-of-tenancy and office clearance for retail units, warehouses, offices, and commercial premises of any size. We remove furniture, IT equipment, racking, and all general debris — leaving the space clean and ready for handover. Fully insured, EA licensed, and available at short notice with flexible scheduling to minimise disruption to your business.',                            pills:['Office & retail','Fully insured','Flexible scheduling'],              href:'/services/commercial-clearance' },
+    { id:'strip-out',            title:'Strip out & Demolition',  cat:'clearance',    catLabel:'Clearance',    icon:'M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16',                                                                                                                                                               desc:'Full strip-out and soft demolition of commercial and residential interiors. Our experienced crews remove fixtures, fittings, partitions, raised floors, and all non-structural elements safely and efficiently. Every job includes full waste-transfer documentation, duty-of-care records, and EA-registered disposal — with same-week availability across London and the Home Counties.',                 pills:['EA Registered','Duty of care','Same-week availability'],                href:'/services/strip-out-demolition' },
+    { id:'commercial-clearance', title:'Commercial Clearance',    cat:'clearance',    catLabel:'Clearance',    icon:'M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4',                                                                                                                                                                                                                               desc:'End-of-tenancy and office clearance for retail units, warehouses, offices, and commercial premises of any size. We remove furniture, IT equipment, racking, and all general debris — leaving the space clean and ready for handover. Fully insured, EA registered, and available at short notice with flexible scheduling to minimise disruption to your business.',                            pills:['Office & retail','Fully insured','Flexible scheduling'],              href:'/services/commercial-clearance' },
     { id:'residential-waste',    title:'Residential Waste Removal', cat:'clearance',    catLabel:'Clearance',    icon:'M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6',                                                                                                                                               desc:'House clearances, bulky item collections, and domestic waste removal handled with care and professionalism. From single-item pickups to full property clearances after bereavement, relocation, or renovation — we work quickly and sensitively, leaving the property clean. All waste is disposed of responsibly with full duty-of-care documentation provided.',                                  pills:['House clearance','Bulky items','Short-notice bookings'],              href:'/services/residential-waste' },
     { id:'garden-refuse',        title:'Garden Clearance & Garden Refuse', cat:'clearance',    catLabel:'Clearance',    icon:'M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z',                                                                                                                                                                                      desc:'Collection and responsible composting of all garden waste including grass cuttings, hedge trimmings, branches, logs, soil, and general green waste. Suitable for domestic gardens, housing estates, schools, and commercial landscaping projects. We offer one-off clearances and regular scheduled collections, diverting all material from landfill through certified composting facilities.',                      pills:['Green waste','Composted responsibly','Seasonal surge capacity'],      href:'/services/garden-refuse' },
     { id:'builders-waste-removal',title:'Builders Waste Removal',cat:'construction', catLabel:'Construction', icon:'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4',                                                                                                                                                  desc:'Builders waste removal and on-site construction waste management for London sites. Segregated collections for site debris — timber, hardcore, plasterboard, and mixed construction waste — alongside muck-away. Every collection includes waste transfer notes and duty-of-care compliance documentation to keep your project audit-ready.',                                                                             pills:['On-site segregation','Muck-away','Site compliance docs'],             href:'/services/builders-waste-removal' },

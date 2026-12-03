@@ -3,8 +3,8 @@ import Layout from '../layouts/Layout.astro';
 ---
 
 <Layout
-  title="About WasteWize | EA-Licensed Waste Removal Since 2018"
-  description="EA-licensed waste removal specialist serving London & Home Counties since 2018. 99% landfill diversion, 500+ clients, SafeContractor accredited."
+  title="About WasteWize | EA-Registered Waste Removal Since 2018"
+  description="EA-registered waste removal specialist serving London & Home Counties since 2018. 99% landfill diversion, 500+ clients, SafeContractor accredited."
 >
 
   <Fragment slot="head">
@@ -16,7 +16,7 @@ import Layout from '../layouts/Layout.astro';
       "url": "https://wastewize.co.uk",
       "logo": "https://wastewize.co.uk/Wastewize-logo.webp",
       "foundingDate": "2018",
-      "description": "End-to-end waste removal, recycling, and compliance services for homeowners and businesses across London and the Home Counties since 2018. EA Upper-Tier licensed (CBDU335711) with a 99% landfill diversion rate.",
+      "description": "End-to-end waste removal, recycling, and compliance services for homeowners and businesses across London and the Home Counties since 2018. Upper-Tier Environment Agency registered waste carrier (CBDU335711) with a 99% landfill diversion rate.",
       "telephone": ["+447498363345", "+447929771954"],
       "email": "wastewizeuk@gmail.com",
       "address": {
@@ -37,8 +37,8 @@ import Layout from '../layouts/Layout.astro';
       "hasCredential": [
         {
           "@type": "EducationalOccupationalCredential",
-          "name": "EA Upper-Tier Waste Carrier, Broker and Dealer Licence",
-          "credentialCategory": "licence",
+          "name": "EA Upper-Tier Waste Carrier and Dealer Registration",
+          "credentialCategory": "registration",
           "recognizedBy": { "@type": "Organization", "name": "Environment Agency" },
           "identifier": "CBDU335711",
           "url": "https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711"
@@ -140,7 +140,7 @@ import Layout from '../layouts/Layout.astro';
           { value: '2018',  label: 'Founded'           },
           { value: '500+',  label: 'Business Clients'  },
           { value: '99%',   label: 'Landfill Diversion'},
-          { value: '100%',  label: 'EA Licensed'       },
+          { value: '100%',  label: 'EA Registered'       },
         ].map(({ value, label }) => (
           <div class="text-center">
             <p class="font-display text-3xl sm:text-4xl font-bold text-brand-lime mb-1">{value}</p>
@@ -175,8 +175,8 @@ import Layout from '../layouts/Layout.astro';
           {[
             {
               icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>`,
-              title: 'EA-Licensed Compliance on Every Collection',
-              desc:  'Upper-Tier EA licence and WEEE registration on every applicable job.'
+              title: 'EA-Registered Compliance on Every Collection',
+              desc:  'Upper-Tier EA carrier registration and WEEE registration on every applicable job.'
             },
             {
               icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/>`,
@@ -231,8 +231,8 @@ import Layout from '../layouts/Layout.astro';
           },
           {
             year: '2020',
-            title: 'EA Upper-Tier Licence and WEEE Registration Secured',
-            desc: 'Secured Upper-Tier Environment Agency licensing and WEEE registration to handle specialist waste streams.'
+            title: 'EA Upper-Tier Carrier Registration and WEEE Registration Secured',
+            desc: 'Secured Upper-Tier Environment Agency waste carrier registration and WEEE registration to handle specialist waste streams.'
           },
           {
             year: '2022',
@@ -276,16 +276,16 @@ import Layout from '../layouts/Layout.astro';
     </div>
   </section>
 
-  <!-- ── Licences & Accreditations ── -->
+  <!-- ── Registrations & Accreditations ── -->
   <section class="py-16 bg-brand-dark-card border-t border-white/8">
     <div class="container mx-auto px-4 sm:px-6">
       <div class="text-center mb-10">
         <span class="text-brand-lime font-bold uppercase tracking-[0.2em] text-xs mb-3 block">Credentials</span>
-        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">WasteWize UK Licences: EA, WEEE, SafeContractor &amp; Duty of Care</h2>
+        <h2 class="font-display text-2xl sm:text-3xl font-bold text-white">WasteWize UK Credentials: EA, WEEE, SafeContractor &amp; Duty of Care</h2>
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-4xl mx-auto">
         {[
-          { badge: 'EA',   title: 'Environment Agency',   sub: 'Upper-Tier Carrier Licence — CBDU335711', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
+          { badge: 'EA',   title: 'Environment Agency',   sub: 'Upper-Tier Carrier Registration CBDU335711', href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers?regIdentifier=CBDU335711' },
           { badge: 'WEEE', title: 'WEEE Registration',    sub: 'Electrical Equipment Disposal',            href: 'https://environment.data.gov.uk/public-register/view/search-waste-carriers-brokers' },
           { badge: 'DC',   title: 'Duty of Care',         sub: 'Full Documentation Provided',              href: '/duty-of-care' },
           { badge: 'SC',   title: 'SafeContractor',       sub: 'Approved Contractor',                      href: 'https://www.safecontractor.com/en-gb' },

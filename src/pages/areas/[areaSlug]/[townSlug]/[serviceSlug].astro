@@ -100,7 +100,7 @@ const _localFaqQ = townDetail?.keyAreas?.length
   ? `Do you collect from ${townDetail.keyAreas[0]} and other parts of ${town}?`
   : `What is the fastest way to book ${svc.title.toLowerCase()} in ${town}?`;
 const _localFaqA = townDetail?.keyAreas?.length
-  ? `Yes. We serve ${townDetail.keyAreas.slice(0, 4).join(', ')}, and all surrounding streets in ${town}${postcode ? ` (${postcode})` : ''}. All jobs include EA-licensed documentation and a named point of contact from booking to completion.`
+  ? `Yes. We serve ${townDetail.keyAreas.slice(0, 4).join(', ')}, and all surrounding streets in ${town}${postcode ? ` (${postcode})` : ''}. Every job comes with a waste transfer note and a named point of contact from booking to completion.`
   : `Call 07498 363345 for an instant verbal quote, or complete the online form at wastewize.co.uk/contact. We typically confirm bookings within 2 hours during business hours and can arrange same-day collection on most jobs in ${town}.`;
 
 const otherServices = services
@@ -131,17 +131,6 @@ const nearbyTowns = area.towns
       ...BUSINESS_ENTITY
     })} />
 
-    <script type="application/ld+json" is:inline set:html={JSON.stringify({
-      "@context": "https://schema.org",
-      "@type": "HowTo",
-      "name": `How to book ${svc.title} in ${town}`,
-      "description": `Step-by-step process for arranging ${svc.title.toLowerCase()} with WasteWize in ${town}${postcode ? ` (${postcode})` : ''}.`,
-      "step": detail.process.map((step) => ({
-        "@type": "HowToStep",
-        "name": step.title,
-        "text": step.desc
-      }))
-    })} />
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
@@ -269,7 +258,7 @@ const nearbyTowns = area.towns
 
         <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm text-white/50">
           {[
-            'EA Licensed · CBDU335711',
+            'EA Registered · CBDU335711',
             'Duty of Care Docs Included',
             'Same-Day & Next-Day',
             postcode ? `${postcode} · ${area.name}` : `${town} · ${area.name}`,
@@ -548,7 +537,7 @@ const nearbyTowns = area.towns
     <div class="container mx-auto px-4 sm:px-6">
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
         {[
-          { label: 'EA Licence', value: 'CBDU335711 — legally authorised to collect all controlled waste' },
+          { label: 'EA Registration', value: 'CBDU335711 — legally authorised to collect all controlled waste' },
           { label: '99% Diversion', value: 'Near-zero landfill on every job through stream segregation' },
           { label: pageOverride?.responseTime ? 'Response' : 'Same-Day',
             value: pageOverride?.responseTime ?? `Same-day and next-day availability across ${postcode || town}` },

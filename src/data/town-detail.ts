@@ -13,18 +13,18 @@ export const townDetails: Record<string, TownDetail> = {
 
   'central-london/chelsea': {
     postcode: 'SW3 / SW10',
-    metaDesc: 'Strip-out, house clearance, and commercial waste collection in Chelsea SW3 and SW10. WasteWize UK — EA licensed, ULEZ compliant, same-week availability.',
+    metaDesc: 'Strip-out, house clearance, and commercial waste collection in Chelsea SW3 and SW10. WasteWize UK — EA registered, ULEZ compliant, same-week availability.',
     intro: "Chelsea combines Grade II listed stucco-fronted townhouses on Cheyne Walk and Carlyle Square with high-turnover lettings on the Fulham Road and a dense commercial strip on King's Road. WasteWize UK provides strip-outs, clearances, and licensed waste collection for Chelsea's demanding residential and commercial market.",
     localContext: `Chelsea is one of London's most intensively managed residential environments — a combination of Grade II listed stucco-fronted townhouses on Cheyne Walk and Carlyle Square, high-turnover lettings along the Fulham Road, and a dense commercial strip centred on King's Road and Sloane Square. Conservation area designations cover the majority of the borough, meaning that any structural work — however minor — requires a licensed refurbishment survey for asbestos before stripping commences. Interior strip-outs of Chelsea's Victorian and Edwardian mansion conversions are among our most common central London jobs, particularly during lease turnovers where landlords are upgrading period flats between tenancies.
 
-The Royal Borough imposes strict working-hour windows and vehicle-size restrictions on residential streets, particularly east of Beaufort Street and on the garden squares. WasteWize operates ULEZ-compliant vehicles and has established relationships with the managing agents and freeholders who control access to the area's larger residential blocks. All Chelsea collections come with EA-licensed documentation and segregated waste streams to meet the recycling requirements specified by many of the area's premium property management companies.`,
+The Royal Borough imposes strict working-hour windows and vehicle-size restrictions on residential streets, particularly east of Beaufort Street and on the garden squares. WasteWize operates ULEZ-compliant vehicles and has established relationships with the managing agents and freeholders who control access to the area's larger residential blocks. All Chelsea collections come with EA-registered documentation and segregated waste streams to meet the recycling requirements specified by many of the area's premium property management companies.`,
     keyAreas:    ["King's Road", 'Sloane Square', 'Cheyne Walk', 'Fulham Road', "World's End", 'Chelsea Embankment'],
     topServices: ['strip-out-demolition', 'residential-waste', 'confidential-waste'],
   },
 
   'central-london/westminster': {
     postcode: 'SW1',
-    metaDesc: 'Confidential waste, office clearance, and commercial waste collection in Westminster SW1. WasteWize UK — EA licensed, serving government, financial, and hospitality sectors.',
+    metaDesc: 'Confidential waste, office clearance, and commercial waste collection in Westminster SW1. WasteWize UK — EA registered, serving government, financial, and hospitality sectors.',
     intro: "Westminster encompasses London's most concentrated mix of government, financial, and luxury commercial real estate — from Whitehall to Victoria and Belgravia. WasteWize UK provides confidential shredding, commercial clearances, and specialist waste services for Westminster's diverse business community.",
     localContext: `Westminster encompasses London's most concentrated mix of government, financial, and luxury commercial real estate — from the Whitehall government quarter and Parliament Square through to the luxury retail of Victoria Street, the hotel and conference corridor of Belgravia, and the high-density mixed-use development of Victoria and Pimlico. This density of high-value occupiers creates specific and recurring waste requirements: confidential document shredding for legal chambers and government contractors, WEEE recycling for financial services firms and media organisations, and end-of-tenancy clearances for the constant churn of commercial tenants across Victoria's major office buildings.
 
@@ -70,7 +70,7 @@ The nature of Mayfair's occupiers creates specific waste requirements that diffe
 
   'north-london/camden': {
     postcode: 'NW1 / NW3 / NW5',
-    metaDesc: 'Commercial waste, office clearance, and house clearances in Camden NW1, NW3, and NW5. WasteWize UK serves Camden Market, King\'s Cross, and the residential boroughs — EA licensed.',
+    metaDesc: 'Commercial waste, office clearance, and house clearances in Camden NW1, NW3, and NW5. WasteWize UK serves Camden Market, King\'s Cross, and the residential boroughs — EA registered.',
     intro: "Camden's economy spans three distinct zones: the Camden Market and entertainment quarter, the King's Cross technology cluster, and the residential neighbourhoods of Primrose Hill and Belsize Park. WasteWize UK provides commercial collections, strip-outs, and house clearances across all three areas.",
     localContext: `Camden's economy spans three very different zones, each with distinct waste management requirements. The Camden Town and Camden Market area — centred on Chalk Farm Road, Camden Lock, and the Stables Market — generates high-volume commercial waste from its dense concentration of food and beverage, retail, and entertainment businesses. The King's Cross and Euston zone, one of London's fastest-growing office and technology clusters, creates sustained demand for commercial clearances, WEEE disposal, and confidential shredding from its media, technology, and professional services tenants. And the residential neighbourhoods of Primrose Hill, Belsize Park, and Hampstead generate steady house clearance and renovation waste from high-value property turnovers.
 
@@ -142,7 +142,7 @@ This development volume has generated one of the highest concentrations of const
 
   'west-london/hammersmith': {
     postcode: 'W6',
-    metaDesc: 'Office clearance, commercial waste, and WEEE recycling in Hammersmith W6. WasteWize UK serves the town centre office quarter and riverside developments — EA licensed, same-week service.',
+    metaDesc: 'Office clearance, commercial waste, and WEEE recycling in Hammersmith W6. WasteWize UK serves the town centre office quarter and riverside developments — EA registered, same-week service.',
     intro: "Hammersmith is west London's primary commercial hub, home to major corporate tenants including Coca-Cola, Disney, and L'Oréal, alongside ongoing riverside and town centre regeneration. WasteWize UK provides office clearances, WEEE recycling, and construction waste services for Hammersmith's commercial and development market.",
     localContext: `Hammersmith is west London's primary commercial hub, with a major office market centred on the King Street and Hammersmith Broadway area — home to significant corporate tenants including Coca-Cola, L'Oréal, Disney, and Apple's UK operations. The Hammersmith Flyover corridor and the riverfront between Chiswick Bridge and Hammersmith Bridge house a mix of tech, media, and professional services offices generating sustained demand for WEEE recycling, confidential shredding, and end-of-tenancy commercial clearances.
 
@@ -167,7 +167,7 @@ The residential market is among the most active in west London for high-value re
   'surrey/guildford': {
     postcode: 'GU1 / GU2',
     metaDesc: 'Commercial waste management and house clearances in Guildford GU1 and GU2. WasteWize UK serves Surrey\'s county town — office clearance, construction waste, and residential services.',
-    intro: "Guildford is Surrey's county town and principal commercial centre, with an active retail and office market, the University of Surrey campus, and ongoing North Street regeneration. WasteWize UK provides same-week EA-licensed collections across the GU1, GU2, and GU4 areas.",
+    intro: "Guildford is Surrey's county town and principal commercial centre, with an active retail and office market, the University of Surrey campus, and ongoing North Street regeneration. WasteWize UK provides same-week EA-registered collections across the GU1, GU2, and GU4 areas.",
     localContext: `Guildford is Surrey's county town and its most economically significant commercial centre, with a town-centre retail and office economy anchored by the High Street, the North Street regeneration zone, and the expanding commercial parks along the A3 corridor towards Godalming. The University of Surrey — with around 15,000 students and a significant research and development campus — creates recurring clearance requirements from the annual student turnover and from the university's ongoing estate development. Guildford's prosperity and its position as a commuter hub for London generates a high volume of executive residential property renovation, producing regular demand for strip-out services, garden refuse collection, and house clearances.
 
 The North Street regeneration scheme — one of the largest town-centre developments in the south east — has added significant construction waste volumes to the Guildford market. WasteWize serves Guildford businesses, contractors, and homeowners across the GU1, GU2, and GU4 postcode areas, providing same-week collections with full EA documentation and the same compliance standards we apply across our London operations.`,
@@ -190,22 +190,22 @@ Woking's residential market — spanning the affluent neighbourhoods of Hook Hea
 
   'berkshire/reading': {
     postcode: 'RG1 / RG2 / RG30',
-    metaDesc: 'Commercial waste, WEEE recycling, and office clearance in Reading RG1, RG2, and RG30. WasteWize UK serves Green Park, Station Hill, and the M4 technology corridor — EA licensed.',
+    metaDesc: 'Commercial waste, WEEE recycling, and office clearance in Reading RG1, RG2, and RG30. WasteWize UK serves Green Park, Station Hill, and the M4 technology corridor — EA registered.',
     intro: "Reading is Berkshire's largest commercial centre and one of the UK's most significant technology office markets, with major employers at Green Park and Winnersh Triangle. WasteWize UK provides enterprise-scale waste management across Reading — from scheduled trade collections and WEEE recycling to office strip-outs and confidential shredding.",
     localContext: `Reading is the largest commercial centre in Berkshire and one of the most significant office markets outside London, with major technology employers including Microsoft, Huawei, Prudential, and Thames Water headquartered or with large presences in the town. The Green Park Business Park on the southern edge of Reading is one of the UK's largest out-of-town office parks, generating sustained demand for commercial clearances, WEEE recycling from technology tenants, and confidential shredding. Reading's town centre is undergoing significant regeneration, with the Station Hill and Forbury Gardens schemes adding substantial commercial and residential floor space.
 
-Reading's position on the M4 corridor places it at the heart of the Thames Valley technology economy, and the regular churn of technology tenants — moving between Reading's multiple business parks — creates consistent strip-out and commercial clearance requirements. WasteWize serves Reading businesses across the RG1, RG2, and RG30 postcode areas, including the major business parks at Green Park and Winnersh Triangle, with EA-licensed collections and full waste documentation.`,
+Reading's position on the M4 corridor places it at the heart of the Thames Valley technology economy, and the regular churn of technology tenants — moving between Reading's multiple business parks — creates consistent strip-out and commercial clearance requirements. WasteWize serves Reading businesses across the RG1, RG2, and RG30 postcode areas, including the major business parks at Green Park and Winnersh Triangle, with EA-registered collections and full waste documentation.`,
     keyAreas:    ['Green Park', 'Station Hill', 'Oracle Shopping Centre', 'Winnersh Triangle', 'Forbury'],
     topServices: ['commercial-clearance', 'electrical-equipment', 'confidential-waste'],
   },
 
   'berkshire/windsor': {
     postcode: 'SL4',
-    metaDesc: 'Commercial waste and sensitive clearances in Windsor SL4. WasteWize UK serves the town centre, Castle environs, and corporate estates — conservation-compliant, EA licensed.',
+    metaDesc: 'Commercial waste and sensitive clearances in Windsor SL4. WasteWize UK serves the town centre, Castle environs, and corporate estates — conservation-compliant, EA registered.',
     intro: "Windsor's unique combination of royal heritage, high-value tourism, and a substantial corporate market along the Windsor and Maidenhead employment corridor creates year-round demand for professional, discreet waste management. WasteWize UK serves Windsor and Eton with sensitive clearances, commercial collections, and full EA documentation.",
     localContext: `Windsor's economy is shaped by two dominant forces: the Royal Estate — Windsor Castle, Windsor Great Park, and the associated visitor and hospitality economy — and a substantial commercial base of technology, finance, and professional services firms along the Windsor and Maidenhead employment corridor. The town's tourism economy generates significant commercial waste from hotels, restaurants, and retail, while the corporate market in the SL4 postcode area creates demand for office clearances, WEEE disposal, and confidential shredding.
 
-The presence of Legoland Windsor, the Royal Household operations, and a high concentration of retail on the Peascod Street and Windsor Royal shopping centre creates a year-round commercial waste collection requirement. Windsor's heritage buildings — many listed or in conservation areas — generate specific requirements around careful strip-out work and asbestos surveys before renovation commences. Eton College, immediately across Windsor Bridge, provides additional demand for institutional clearances and specialist disposal. WasteWize serves Windsor, Eton, and the surrounding SL4 area with same-week EA-licensed collections.`,
+The presence of Legoland Windsor, the Royal Household operations, and a high concentration of retail on the Peascod Street and Windsor Royal shopping centre creates a year-round commercial waste collection requirement. Windsor's heritage buildings — many listed or in conservation areas — generate specific requirements around careful strip-out work and asbestos surveys before renovation commences. Eton College, immediately across Windsor Bridge, provides additional demand for institutional clearances and specialist disposal. WasteWize serves Windsor, Eton, and the surrounding SL4 area with same-week EA-registered collections.`,
     keyAreas:    ['Windsor Castle', 'Peascod Street', 'Windsor Royal Shopping', 'Eton', 'Legoland vicinity'],
     topServices: ['commercial-clearance', 'residential-waste', 'strip-out-demolition'],
   },
@@ -214,7 +214,7 @@ The presence of Legoland Windsor, the Royal Household operations, and a high con
 
   'hertfordshire/watford': {
     postcode: 'WD17 / WD18 / WD24',
-    metaDesc: 'Commercial waste management and house clearances in Watford WD17, WD18, and WD24. WasteWize UK serves Atria Watford, Clarendon Road, and the business park corridor — EA licensed.',
+    metaDesc: 'Commercial waste management and house clearances in Watford WD17, WD18, and WD24. WasteWize UK serves Atria Watford, Clarendon Road, and the business park corridor — EA registered.',
     intro: "Watford is Hertfordshire's most commercially active town, anchored by Atria Watford shopping centre and major business park clusters along Clarendon Road. WasteWize UK provides commercial clearances, WEEE disposal, confidential shredding, and residential collections across the full WD postcode range.",
     localContext: `Watford is Hertfordshire's most commercially active town, anchored by the intu Watford (now Atria Watford) shopping centre — one of the largest in the UK — and a significant out-of-town business park cluster along Clarendon Road and the Watford Business Park off the A411. Major employers based in Watford include TK Maxx's European headquarters, Camelot, and HMRC's operations on the north side of the town, creating diverse commercial waste requirements spanning office clearances, WEEE disposal, and confidential shredding.
 
@@ -239,7 +239,7 @@ St Albans' commercial market is anchored by the Alban Park and Hatfield Road bus
   'essex/chelmsford': {
     postcode: 'CM1 / CM2',
     metaDesc: 'Commercial waste collection and house clearances in Chelmsford CM1 and CM2. WasteWize UK serves Essex\'s county city — office clearance, construction waste, and residential collections.',
-    intro: "Chelmsford is Essex's county city and principal commercial centre, with a city-centre economy spanning retail, professional services, and public sector employment alongside active residential development. WasteWize UK provides same-week EA-licensed collections across the CM1 and CM2 areas.",
+    intro: "Chelmsford is Essex's county city and principal commercial centre, with a city-centre economy spanning retail, professional services, and public sector employment alongside active residential development. WasteWize UK provides same-week EA-registered collections across the CM1 and CM2 areas.",
     localContext: `Chelmsford is Essex's county city and its principal commercial centre, with a city-centre economy built around retail, professional services, and public sector employment — the council, NHS, and Essex Police all have major presences in the CM1 and CM2 postcode areas. The Bond Street and High Chelmer retail centres generate commercial waste from a high-turnover retail environment, while the business parks at Chelmsford Business Park and Dukes Park Industrial Estate house manufacturing, logistics, and commercial operators generating industrial and commercial waste streams.
 
 Chelmsford's residential market — including the high-value areas of Springfield, Great Baddow, and the surrounding villages — creates steady demand for house clearances, garden waste, and renovation strip-outs, particularly from the active property market that benefits from direct rail access to Liverpool Street in 35 minutes. The city's ongoing development pipeline, including the Chelmsford garden community at Beaulieu, adds construction and earthworks waste streams to the market. WasteWize serves the full Chelmsford CM1 and CM2 postcode areas with same-week availability.`,
@@ -251,7 +251,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/acton': {
     postcode: 'W3',
-    metaDesc: 'Commercial waste collection, strip-out, and office clearance in Acton W3. WasteWize UK — EA licensed, same-week availability for Acton businesses and contractors.',
+    metaDesc: 'Commercial waste collection, strip-out, and office clearance in Acton W3. WasteWize UK — EA registered, same-week availability for Acton businesses and contractors.',
     intro: "Acton's mix of light industrial estates along the A40 corridor and expanding residential developments generates a diverse range of waste streams. From strip-outs of the area's converted Victorian factories to clearances of new-build commercial units, WasteWize UK handles every Acton job with full EA compliance documentation and same-week availability.",
     localContext: `Acton straddles two distinct economic zones: the light industrial and trade estates along the A40 Western Avenue corridor and the expanding residential neighbourhoods around Acton Main Line's Elizabeth line station. The Victoria Road and Napier Road industrial estates generate regular commercial clearances, construction waste, and skip hire requirements from manufacturing, storage, and trade businesses. Residential demand has grown substantially with Elizabeth line-driven refurbishment activity in the area's Victorian and Edwardian housing stock. WasteWize covers the full W3 postcode with same-week availability — strip-outs on active conversion sites, asbestos surveys on pre-1980 properties, and scheduled collections for Acton's commercial occupiers.`,
     keyAreas:    ['A40 Corridor', 'Victoria Road Industrial Estate', 'Acton Town Centre', 'Churchfield Road', 'East Acton'],
@@ -260,7 +260,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'west-london/alperton': {
     postcode: 'HA0',
-    metaDesc: 'Waste collection and clearance services in Alperton HA0. WasteWize UK provides commercial clearance, construction waste, and skip hire near Wembley — EA licensed.',
+    metaDesc: 'Waste collection and clearance services in Alperton HA0. WasteWize UK provides commercial clearance, construction waste, and skip hire near Wembley — EA registered.',
     intro: "Alperton's industrial estates and commercial parks off the North Circular generate steady demand for construction and commercial waste services. With Wembley's continued growth pushing development into surrounding areas, WasteWize UK supports Alperton businesses with flexible skip hire, segregated collections, and full duty-of-care documentation.",
     localContext: `Alperton's Mount Pleasant and Bridgewater Road industrial estates sit between the North Circular and the Grand Union Canal, generating substantial commercial and construction waste from manufacturing, distribution, and trade businesses. Proximity to Wembley's major development corridor has increased demand for skip hire and strip-out services from contractors working across the regeneration zone. WasteWize provides segregated waste collection, scrap metal removal, and bulk clearances across the HA0 area with full EA licensing and same-week availability.`,
     keyAreas:    ['Alperton High Street', 'North Circular Road', 'Mount Pleasant Industrial Estate', 'Bridgewater Road', 'Grand Union Canal'],
@@ -269,7 +269,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/ashford': {
     postcode: 'TW15',
-    metaDesc: 'Waste clearance and commercial waste collection in Ashford TW15. WasteWize UK serves Ashford contractors and businesses near the M25 — EA licensed, same-week service.',
+    metaDesc: 'Waste clearance and commercial waste collection in Ashford TW15. WasteWize UK serves Ashford contractors and businesses near the M25 — EA registered, same-week service.',
     intro: "Situated near the M25 and Surrey border, Ashford combines residential development with commercial activity along the Stanwell Road corridor. WasteWize UK regularly serves Ashford contractors, landlords, and businesses with quick access from our depot and same-week availability on most clearance and collection jobs.",
     localContext: `Ashford sits at the boundary of Middlesex and Surrey — a predominantly residential area with excellent M25 access that reduces travel times from WasteWize's London base. The Fordbridge Road corridor includes light commercial units generating trade waste, while residential streets around Ashford Common see steady demand for house clearances and garden refuse from the area's 1930s and post-war housing stock. WasteWize covers TW15 with fast mobilisation and handles both domestic clearances and commercial trade waste with full EA documentation.`,
     keyAreas:    ['Ashford Village Centre', 'Stanwell Road', 'Fordbridge Road', 'Ashford Common', 'M25 Junction 13'],
@@ -341,7 +341,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'north-london/edgware': {
     postcode: 'HA8',
-    metaDesc: 'Commercial waste collection, retail clearance, and skip hire in Edgware HA8. WasteWize UK covers all of Edgware — EA licensed with same-week availability.',
+    metaDesc: 'Commercial waste collection, retail clearance, and skip hire in Edgware HA8. WasteWize UK covers all of Edgware — EA registered with same-week availability.',
     intro: "Edgware's position at the northern end of the Northern line makes it a busy local commercial hub, with a high street, retail parks, and residential developments generating mixed waste streams. WasteWize UK collects commercial, construction, and specialist waste from Edgware businesses across the HA8 area, with full EA licensing and same-week availability.",
     localContext: `Edgware is the Northern line terminus — a busy local commercial hub with a high street, retail parks, and mixed residential development across HA8. Its end-of-line status has attracted retail and service businesses generating consistent commercial waste volumes from food outlets, retailers, and professional services. Residential demand from Edgware's post-war housing stock, including the Broadfields estate, adds domestic clearances to the commercial profile. WasteWize covers Edgware with scheduled commercial collections, retail clearances, and confidential shredding for the area's business community.`,
     keyAreas:    ['Edgware High Street', 'Edgware Way', 'Station Road', 'Broadfields Estate', 'Edgware Retail Park'],
@@ -359,7 +359,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'north-london/enfield': {
     postcode: 'EN1 / EN2 / EN3',
-    metaDesc: 'Commercial and industrial waste management across Enfield EN1, EN2, EN3. WasteWize UK covers Enfield town centre and Brimsdown industrial estates — EA licensed.',
+    metaDesc: 'Commercial and industrial waste management across Enfield EN1, EN2, EN3. WasteWize UK covers Enfield town centre and Brimsdown industrial estates — EA registered.',
     intro: "Enfield spans a wide area from its busy town centre retail district to the industrial estates of Brimsdown and Innova Park, each with distinct waste management requirements. WasteWize UK provides tailored collections across all Enfield postcode areas — from confidential shredding for high street offices to bulk clearances on major industrial sites.",
     localContext: `Enfield spans a wide geography from its established town centre — retail, cinema, and professional services — to the heavy industrial estates of Brimsdown and Innova Park in EN3, where manufacturers and logistics operators generate some of north London's highest commercial waste volumes. Town centre retail and hospitality requires scheduled collections, while Brimsdown's industrial tenants need bulk clearances, scrap metal recovery, and hazardous waste handling. Enfield's extensive residential hinterland across EN1, EN2, and EN3 adds substantial house clearance and renovation waste demand. WasteWize provides tailored services across all three postcodes.`,
     keyAreas:    ['Enfield Town Centre', 'Brimsdown Industrial Estate', 'Innova Park', 'Southbury Road', 'Chase Side'],
@@ -378,8 +378,8 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'north-london/finchley': {
     postcode: 'N3 / N12',
     metaDesc: 'Commercial waste collection and office clearance in Finchley N3 and N12. WasteWize UK provides retail waste, strip-outs, and scheduled collections for Finchley businesses.',
-    intro: "Finchley's established retail centres at North Finchley and Church End, combined with a dense residential hinterland, generate consistent demand for office clearance, retail waste, and domestic removals. WasteWize UK serves the full N3 and N12 postcode areas with reliable, EA-licensed waste collection tailored to Finchley's business community.",
-    localContext: `Finchley's commercial activity is concentrated at North Finchley high street and Church End around Finchley Central station — both generating retail waste, restaurant collections, and professional services waste requiring scheduled EA-licensed disposal. The residential hinterland spanning N3 and N12 — a mix of interwar and post-war housing — generates house clearances, renovation waste, and garden refuse demand throughout the year. WasteWize provides same-week commercial and residential services across both postcodes as a natural extension of its north-west London operations.`,
+    intro: "Finchley's established retail centres at North Finchley and Church End, combined with a dense residential hinterland, generate consistent demand for office clearance, retail waste, and domestic removals. WasteWize UK serves the full N3 and N12 postcode areas with reliable, EA-registered waste collection tailored to Finchley's business community.",
+    localContext: `Finchley's commercial activity is concentrated at North Finchley high street and Church End around Finchley Central station — both generating retail waste, restaurant collections, and professional services waste requiring scheduled EA-registered disposal. The residential hinterland spanning N3 and N12 — a mix of interwar and post-war housing — generates house clearances, renovation waste, and garden refuse demand throughout the year. WasteWize provides same-week commercial and residential services across both postcodes as a natural extension of its north-west London operations.`,
     keyAreas:    ['North Finchley High Street', 'Church End', 'Ballards Lane', 'Tally Ho Corner', 'Finchley Central'],
     topServices: ['commercial-clearance', 'residential-waste', 'confidential-waste'],
   },
@@ -431,7 +431,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/hanworth': {
     postcode: 'TW13',
-    metaDesc: 'Waste collection and clearance services in Hanworth TW13. WasteWize UK serves Hanworth businesses and homeowners — same-week availability, EA licensed.',
+    metaDesc: 'Waste collection and clearance services in Hanworth TW13. WasteWize UK serves Hanworth businesses and homeowners — same-week availability, EA registered.',
     intro: "Hanworth sits between Feltham and Hampton in a zone of mixed residential and light commercial activity, with trade estates generating regular waste alongside domestic clearance demand. WasteWize UK provides efficient collections across Hanworth for businesses and homeowners, with same-week availability and full duty-of-care documentation.",
     localContext: `Hanworth sits between Feltham and Hampton in a zone of predominantly residential streets with pockets of light commercial activity along the Feltham Road corridor. Post-war housing concentrated around Hanworth Park generates domestic clearances, renovation waste, and garden refuse demand from homeowners and landlords. Small commercial units create modest trade waste requirements alongside the primary residential profile. WasteWize provides efficient, licensed collections across Hanworth with same-week availability.`,
     keyAreas:    ['Hanworth Village', 'Uxbridge Road', 'Hanworth Park', 'Bedworth Road', 'Feltham Road'],
@@ -458,7 +458,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/harlington': {
     postcode: 'UB3',
-    metaDesc: 'Commercial waste and WEEE recycling in Harlington UB3. WasteWize UK serves the Heathrow logistics corridor — confidential shredding, construction clearance, EA licensed.',
+    metaDesc: 'Commercial waste and WEEE recycling in Harlington UB3. WasteWize UK serves the Heathrow logistics corridor — confidential shredding, construction clearance, EA registered.',
     intro: "Harlington sits within the Heathrow logistics corridor, surrounded by cargo handling, aviation services, and trade businesses that generate specialist and bulk waste. WasteWize UK supports Harlington's commercial sector with WEEE recycling, confidential waste destruction, and construction clearances backed by full EA compliance documentation.",
     localContext: `Harlington straddles the Bath Road — Heathrow's western approach artery — making it a hub for aviation logistics companies, cargo operators, and supply chain businesses generating WEEE from aviation electronics, confidential waste from secure document handlers, and bulk commercial clearances. Heathrow Business Park and Bath Road commercial corridor generate high-value specialist waste contracts, while Harlington village and Sipson Road provide a residential backdrop with conventional domestic clearance demand. WasteWize supports Harlington's commercial sector with EA documentation meeting Heathrow aviation supply chain compliance requirements.`,
     keyAreas:    ['Bath Road', 'Heathrow Business Park', 'Harlington Village', 'Sipson Road', 'Longford Village'],
@@ -513,7 +513,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'middlesex/heston': {
     postcode: 'TW5',
     metaDesc: "Industrial and commercial waste collection in Heston TW5. WasteWize UK covers Heston's Heathrow corridor estates — WEEE, bulk waste, and licensed commercial clearance.",
-    intro: "Heston's industrial estates and commercial premises occupy a prime Heathrow corridor location, generating regular demand for bulk waste disposal, WEEE recycling, and construction clearance. WasteWize UK serves Heston businesses with flexible, EA-licensed collections tailored to the operational requirements of logistics and trade companies.",
+    intro: "Heston's industrial estates and commercial premises occupy a prime Heathrow corridor location, generating regular demand for bulk waste disposal, WEEE recycling, and construction clearance. WasteWize UK serves Heston businesses with flexible, EA-registered collections tailored to the operational requirements of logistics and trade companies.",
     localContext: `Heston's industrial estates and commercial premises along Great West Road and Vicarage Farm Road occupy a prime Heathrow corridor location — logistics providers, specialist aviation services companies, and trade businesses generating WEEE, construction clearances, and bulk commercial waste. The Heston Industrial Estate produces particularly high trade waste volumes from its diverse commercial tenants. Residential pockets around Heston Park provide domestic clearance and garden refuse demand alongside the predominantly commercial profile. WasteWize covers TW5 with full Heathrow-corridor compliance documentation.`,
     keyAreas:    ['Heston Road', 'Heston Industrial Estate', 'Great West Road', 'Vicarage Farm Road', 'Heston Park'],
     topServices: ['commercial-clearance', 'electrical-equipment', 'builders-waste-removal'],
@@ -522,7 +522,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'middlesex/hillingdon': {
     postcode: 'UB10',
     metaDesc: 'Waste collection and clearance services in Hillingdon UB10. WasteWize UK provides commercial and residential waste removal, office clearances, and specialist disposal across the Hillingdon area.',
-    intro: "Hillingdon is a major west London district combining established residential neighbourhoods with a significant commercial and light industrial base close to Uxbridge and the A40 corridor. WasteWize UK provides reliable house clearances, commercial strip-outs, construction waste removal, and trade waste services throughout the UB10 area, with EA-licensed disposal and same-week availability.",
+    intro: "Hillingdon is a major west London district combining established residential neighbourhoods with a significant commercial and light industrial base close to Uxbridge and the A40 corridor. WasteWize UK provides reliable house clearances, commercial strip-outs, construction waste removal, and trade waste services throughout the UB10 area, with EA-registered disposal and same-week availability.",
     localContext: `Hillingdon is a major west London district combining established residential neighbourhoods with a significant commercial and light industrial base close to Uxbridge and the A40 corridor. Residential streets spanning interwar semis to post-war council estates generate house clearances, renovation waste, and garden refuse demand across UB10. Commercial operators along Uxbridge Road and in the Long Lane industrial zone create trade waste and construction clearance requirements. WasteWize provides comprehensive waste services across Hillingdon with same-week availability.`,
     keyAreas:    ['Hillingdon Village', 'Long Lane', 'Hillingdon Heath', 'Colham Avenue', 'Uxbridge Road'],
     topServices: ['commercial-clearance', 'residential-waste', 'builders-waste-removal'],
@@ -530,7 +530,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/hillingdon-heath': {
     postcode: 'UB8',
-    metaDesc: 'Waste collection and domestic clearance in Hillingdon Heath UB8. WasteWize UK provides commercial and residential waste services near Uxbridge — EA licensed.',
+    metaDesc: 'Waste collection and domestic clearance in Hillingdon Heath UB8. WasteWize UK provides commercial and residential waste services near Uxbridge — EA registered.',
     intro: "Hillingdon Heath's mix of residential streets and small commercial units close to Uxbridge requires a versatile waste collection service covering everything from domestic clearances to trade waste disposal. WasteWize UK covers the Hillingdon Heath area with prompt service, licensed operators, and full compliance paperwork on every job.",
     localContext: `Hillingdon Heath is a mixed residential and small commercial area on the boundary between Hillingdon and Uxbridge — post-war housing with pockets of light commercial activity along Hercies Road and Kingston Lane. The housing stock generates steady domestic clearances and renovation waste, while small trade units create regular collection requirements. Proximity to Uxbridge town centre makes Hillingdon Heath a natural extension of WasteWize's UB8 operations, with fast response times for both commercial and residential customers.`,
     keyAreas:    ['Hillingdon Heath', 'Hercies Road', 'Long Lane', 'Kingston Lane', 'Hillingdon Road'],
@@ -541,7 +541,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
     postcode: 'TW3 / TW4',
     metaDesc: 'Commercial waste collection and strip-out services in Hounslow TW3 and TW4. WasteWize UK provides scheduled trade waste, asbestos surveys, and specialist disposal for Hounslow businesses.',
     intro: "Hounslow town centre's busy high street, retail parks, and extensive commercial quarter make it one of west London's highest-volume waste generation areas. WasteWize UK provides comprehensive commercial waste services across Hounslow — including scheduled collection contracts, strip-outs, asbestos surveys, and specialist disposal for the area's diverse business community.",
-    localContext: `Hounslow town centre is one of west London's busiest commercial districts — a dense retail high street, active leisure quarter, and large-format retail at Treaty Shopping Centre collectively generating high commercial waste volumes. The Bell Road and Browells Lane industrial zones add manufacturing, trade, and logistics waste streams to the area's commercial profile. Hounslow's extensive residential hinterland spanning TW3 and TW4 — Victorian terraces and post-war housing — creates consistent house clearance and renovation waste demand. WasteWize provides comprehensive commercial and domestic services across Hounslow with flexible scheduling and EA-licensed compliance.`,
+    localContext: `Hounslow town centre is one of west London's busiest commercial districts — a dense retail high street, active leisure quarter, and large-format retail at Treaty Shopping Centre collectively generating high commercial waste volumes. The Bell Road and Browells Lane industrial zones add manufacturing, trade, and logistics waste streams to the area's commercial profile. Hounslow's extensive residential hinterland spanning TW3 and TW4 — Victorian terraces and post-war housing — creates consistent house clearance and renovation waste demand. WasteWize provides comprehensive commercial and domestic services across Hounslow with flexible scheduling and EA-registered compliance.`,
     keyAreas:    ['Hounslow High Street', 'Bell Road Industrial Estate', 'Lampton Road', 'Treaty Shopping Centre', 'Hounslow Heath'],
     topServices: ['commercial-clearance', 'strip-out-demolition', 'builders-waste-removal'],
   },
@@ -567,7 +567,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'middlesex/kenton': {
     postcode: 'HA3',
     metaDesc: 'Domestic clearances and commercial waste collection in Kenton HA3. WasteWize UK provides house clearances, renovation waste, and trade collections across Kenton.',
-    intro: "Kenton's suburban residential streets and local retail quarter along Kenton Road generate steady demand for domestic clearances, renovation waste, and small commercial collections. WasteWize UK covers Kenton and the HA3 area with reliable, EA-licensed waste services — from single-item collections to full house clearances.",
+    intro: "Kenton's suburban residential streets and local retail quarter along Kenton Road generate steady demand for domestic clearances, renovation waste, and small commercial collections. WasteWize UK covers Kenton and the HA3 area with reliable, EA-registered waste services — from single-item collections to full house clearances.",
     localContext: `Kenton is a typical interwar Metropolitan line suburb — predominantly residential 1920s-1940s semi-detached houses along the Kenton Road corridor, served by a compact local high street with independent shops, restaurants, and service businesses. The housing stock generates steady domestic clearances, asbestos-related renovation surveys, and garden refuse demand. Kenton's local commercial strip generates modest trade waste requirements that complement the primarily residential profile. WasteWize covers the HA3 area with professional domestic clearance services and reliable commercial trade waste collections.`,
     keyAreas:    ['Kenton High Street', 'Kenton Road', 'Woodgrange Avenue', 'Woodcock Hill', 'Kenton Lane'],
     topServices: ['residential-waste', 'garden-refuse', 'commercial-clearance'],
@@ -613,7 +613,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
     postcode: 'UB5',
     metaDesc: 'Commercial and industrial waste collection in Northolt UB5. WasteWize UK provides bulk clearance, skip hire, and domestic waste services for Northolt businesses and residents.',
     intro: "Northolt combines residential streets with a significant industrial estate and commercial zone, generating a wide range of waste types from domestic clearances to bulk industrial waste disposal. WasteWize UK provides flexible, licensed collections across Northolt — with same-week availability and compliant documentation for every job.",
-    localContext: `Northolt combines a significant residential base — post-war housing estates and newer development along the West End Road corridor — with a meaningful industrial zone around Northolt Industrial Estate and the Target Roundabout commercial area. The industrial estates generate trade waste, construction clearances, and bulk disposal requirements from manufacturing and distribution businesses, while Northolt's residential stock creates house clearances and renovation waste demand across UB5. WasteWize provides flexible, EA-licensed waste services covering both aspects of Northolt's waste profile.`,
+    localContext: `Northolt combines a significant residential base — post-war housing estates and newer development along the West End Road corridor — with a meaningful industrial zone around Northolt Industrial Estate and the Target Roundabout commercial area. The industrial estates generate trade waste, construction clearances, and bulk disposal requirements from manufacturing and distribution businesses, while Northolt's residential stock creates house clearances and renovation waste demand across UB5. WasteWize provides flexible, EA-registered waste services covering both aspects of Northolt's waste profile.`,
     keyAreas:    ['Northolt High Street', 'Mandeville Road', 'West End Road', 'Northolt Industrial Estate', 'Target Roundabout'],
     topServices: ['commercial-clearance', 'builders-waste-removal', 'residential-waste'],
   },
@@ -639,7 +639,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'north-london/palmers-green': {
     postcode: 'N13',
     metaDesc: 'Commercial waste collection and domestic clearance in Palmers Green N13. WasteWize UK provides retail waste, house clearances, and renovation disposal across Palmers Green.',
-    intro: "Palmers Green's busy shopping street and surrounding residential areas in the N13 postcode generate consistent demand for retail waste collection, domestic clearances, and renovation debris disposal. WasteWize UK covers Palmers Green and the wider N13 area with reliable, EA-licensed commercial and domestic waste services.",
+    intro: "Palmers Green's busy shopping street and surrounding residential areas in the N13 postcode generate consistent demand for retail waste collection, domestic clearances, and renovation debris disposal. WasteWize UK covers Palmers Green and the wider N13 area with reliable, EA-registered commercial and domestic waste services.",
     localContext: `Palmers Green's shopping street — focused on the Green Lanes and Hazelwood Lane junction — is one of north London's most commercially active outer suburban high streets, with restaurants, food retailers, and independent shops generating consistent daily commercial waste volumes. The surrounding residential streets in N13 — Edwardian terraces and interwar semis — generate house clearances, renovation debris, and garden refuse demand. WasteWize provides scheduled commercial collections for the high street and flexible domestic services for the residential catchment.`,
     keyAreas:    ['Palmers Green High Street', 'Green Lanes', 'Hazelwood Lane', 'Fox Lane', 'Winchmore Hill Boundary'],
     topServices: ['commercial-clearance', 'residential-waste', 'garden-refuse'],
@@ -675,7 +675,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'middlesex/ruislip': {
     postcode: 'HA4',
     metaDesc: 'House clearances and commercial waste services in Ruislip HA4. WasteWize UK provides garden waste, domestic clearances, and small business collections across all HA4 postcodes.',
-    intro: "Ruislip's residential character, complemented by its local commercial centre and Metropolitan line access, generates steady demand for house clearances, garden waste removal, and small business waste collections. WasteWize UK serves Ruislip across all HA4 postcodes with professional, EA-licensed waste services.",
+    intro: "Ruislip's residential character, complemented by its local commercial centre and Metropolitan line access, generates steady demand for house clearances, garden waste removal, and small business waste collections. WasteWize UK serves Ruislip across all HA4 postcodes with professional, EA-registered waste services.",
     localContext: `Ruislip has a distinctive character among outer London suburbs — the Manor Farm conservation area and the woodland setting of Ruislip Lido give it a semi-rural feel unusual for a Metropolitan line terminus. The area's residential stock spans Tudor-revival interwar houses to older period properties, with asbestos survey requirements common in renovation projects. Large private gardens generate substantial seasonal refuse volumes, while probate clearances from the area's older property stock create regular house clearance demand. WasteWize provides specialist domestic clearance services for Ruislip that respect the character and scale of the area's distinctive housing.`,
     keyAreas:    ['Ruislip High Street', 'Manor Farm', 'Ruislip Lido', 'Ruislip Common', 'Elmbridge Road'],
     topServices: ['residential-waste', 'garden-refuse', 'asbestos-removal'],
@@ -711,7 +711,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'north-london/southgate': {
     postcode: 'N14',
     metaDesc: 'Commercial waste collection and domestic clearance in Southgate N14. WasteWize UK provides retail waste, house clearances, and renovation disposal for Southgate businesses and residents.',
-    intro: "Southgate's busy high street and residential suburbs in the N14 area generate a consistent mix of retail waste, domestic clearances, and renovation debris. WasteWize UK serves Southgate businesses and residents with reliable, EA-licensed collections and full duty-of-care documentation on every job.",
+    intro: "Southgate's busy high street and residential suburbs in the N14 area generate a consistent mix of retail waste, domestic clearances, and renovation debris. WasteWize UK serves Southgate businesses and residents with reliable, EA-registered collections and full duty-of-care documentation on every job.",
     localContext: `Southgate is a prosperous Piccadilly line suburb anchored by the famous circular Charles Holden-designed station and a well-established local shopping street. The residential character — 1930s semi-detached houses and larger properties around Trent Park — generates house clearances, renovation waste, and seasonal garden refuse demand from a well-maintained owner-occupier base. The Chase Side retail strip and Arnos Grove commercial area create regular trade waste requirements from food businesses, retailers, and professional services. WasteWize covers Southgate and the N14 area with professional domestic clearances and reliable commercial collections.`,
     keyAreas:    ['Southgate High Street', 'Chase Side', 'Trent Park', 'Arnos Grove', 'Winchmore Hill Boundary'],
     topServices: ['commercial-clearance', 'residential-waste', 'garden-refuse'],
@@ -765,7 +765,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'surrey/sunbury-on-thames': {
     postcode: 'TW16',
     metaDesc: 'House clearances and commercial waste collection in Sunbury-on-Thames TW16. WasteWize UK provides domestic clearances, construction waste, and garden refuse services near the M3.',
-    intro: "Sunbury-on-Thames combines riverside residential streets with a local commercial centre and proximity to the M3 corridor, creating demand for both domestic clearances and commercial waste services. WasteWize UK serves Sunbury with efficient, EA-licensed collections — from house clearances to construction waste and garden refuse disposal.",
+    intro: "Sunbury-on-Thames combines riverside residential streets with a local commercial centre and proximity to the M3 corridor, creating demand for both domestic clearances and commercial waste services. WasteWize UK serves Sunbury with efficient, EA-registered collections — from house clearances to construction waste and garden refuse disposal.",
     localContext: `Sunbury-on-Thames is a Thames-side residential town with a strong commuter character — attractive waterfront streets, a busy local high street, and proximity to both the M3 and Walton-on-Thames creating a premium residential market. House clearances, renovation waste from the town's period and 1930s housing stock, and garden refuse from riverside properties make up the core of WasteWize's Sunbury workload. The local commercial quarter adds trade waste requirements, and light industrial activity along the Charlton Road generates commercial clearance demand. WasteWize provides efficient, licensed collections across TW16 with same-week availability.`,
     keyAreas:    ['Sunbury High Street', 'Thames Street', 'Sunbury Common', 'Upper Halliford', 'Riverside Drive'],
     topServices: ['residential-waste', 'garden-refuse', 'commercial-clearance'],
@@ -782,7 +782,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/twickenham': {
     postcode: 'TW1 / TW2',
-    metaDesc: 'Commercial waste management and office clearance in Twickenham TW1 and TW2. WasteWize UK covers Twickenham town centre and the RFU Stadium corridor — EA licensed.',
+    metaDesc: 'Commercial waste management and office clearance in Twickenham TW1 and TW2. WasteWize UK covers Twickenham town centre and the RFU Stadium corridor — EA registered.',
     intro: "Twickenham's combination of a busy town centre, major event venue at the RFU Stadium, and extensive residential development creates year-round demand for commercial waste management. WasteWize UK provides comprehensive services across Twickenham — including event waste, regular commercial collections, strip-outs, and residential clearances.",
     localContext: `Twickenham's combination of a major town centre — anchored by the covered market and King Street's busy retail strip — with England's national rugby stadium creates year-round commercial waste management requirements that vary significantly between event and non-event periods. The stadium precinct generates high-volume event waste on match days, while the town centre's restaurants, pubs, and retailers create consistent daily commercial waste. Twickenham's residential market — from compact Victorian terraces near the town centre to larger riverside properties along Church Street — creates house clearance and renovation waste demand. WasteWize provides comprehensive waste services across TW1 and TW2.`,
     keyAreas:    ['Twickenham Town Centre', 'RFU Stadium', 'King Street', 'Church Street', 'Twickenham Riverside'],
@@ -800,8 +800,8 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/wealdstone': {
     postcode: 'HA3',
-    metaDesc: "Commercial and light industrial waste collection in Wealdstone HA3. WasteWize UK serves Wealdstone's High Road businesses and trade estates — EA licensed, fast service.",
-    intro: "Wealdstone's commercial quarter and light industrial estates along the High Road generate regular volumes of trade waste, construction debris, and commercial clearance requirements. WasteWize UK serves Wealdstone businesses with reliable, EA-licensed waste collections and prompt service from our London depot.",
+    metaDesc: "Commercial and light industrial waste collection in Wealdstone HA3. WasteWize UK serves Wealdstone's High Road businesses and trade estates — EA registered, fast service.",
+    intro: "Wealdstone's commercial quarter and light industrial estates along the High Road generate regular volumes of trade waste, construction debris, and commercial clearance requirements. WasteWize UK serves Wealdstone businesses with reliable, EA-registered waste collections and prompt service from our London depot.",
     localContext: `Wealdstone's High Road commercial strip and the surrounding light industrial estates — including the Delta Estate and the Harrow View industrial zone — combine to create a substantial commercial waste generation area at the northern end of the Harrow borough. Trade businesses, small manufacturers, and retail tenants generate regular skip hire, commercial clearances, and scrap metal recovery requirements. Residential streets between Wealdstone and Kenton add house clearances and renovation waste to the overall mix. WasteWize provides responsive commercial and industrial waste services in Wealdstone with same-week availability.`,
     keyAreas:    ['Wealdstone High Road', 'Harrow View', 'Kenton Lane', 'Station Road', 'Delta Estate'],
     topServices: ['commercial-clearance', 'builders-waste-removal', 'scrap-metal-collection'],
@@ -846,7 +846,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'north-london/winchmore-hill': {
     postcode: 'N21',
     metaDesc: 'Retail waste and domestic clearances in Winchmore Hill N21. WasteWize UK provides house clearances, renovation waste disposal, and commercial collections across Winchmore Hill.',
-    intro: "Winchmore Hill's charming high street and leafy residential streets in the N21 area generate regular demand for retail waste collection, domestic clearances, and renovation waste disposal. WasteWize UK serves Winchmore Hill with reliable, EA-licensed waste services — same-week availability and full duty-of-care documentation on every job.",
+    intro: "Winchmore Hill's charming high street and leafy residential streets in the N21 area generate regular demand for retail waste collection, domestic clearances, and renovation waste disposal. WasteWize UK serves Winchmore Hill with reliable, EA-registered waste services — same-week availability and full duty-of-care documentation on every job.",
     localContext: `Winchmore Hill is one of north London's most charming suburban villages — centred on the historic Green and The Broadway's independent shopping street, surrounded by affluent streets of Victorian, Edwardian, and interwar detached and semi-detached properties. The area's high-value owner-occupier base generates premium house clearance demand for probate and estate sales, renovation waste from constant refurbishment activity, and seasonal garden refuse volumes from the neighbourhood's substantial private gardens. The Broadway's independent retailers and restaurants create regular commercial waste requirements.`,
     keyAreas:    ['Winchmore Hill Green', 'The Broadway', 'Green Dragon Lane', 'Vicars Moor Lane', 'Highfield Road'],
     topServices: ['residential-waste', 'commercial-clearance', 'garden-refuse'],
@@ -865,13 +865,13 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'west-london/acton': {
     postcode: 'W3',
-    metaDesc: 'Commercial waste collection and strip-out services in Acton W3. WasteWize UK — EA licensed same-week clearance for Acton businesses, contractors, and residential properties.',
+    metaDesc: 'Commercial waste collection and strip-out services in Acton W3. WasteWize UK — EA registered same-week clearance for Acton businesses, contractors, and residential properties.',
     intro: "Acton's expanding mix of light industrial estates along the A40 corridor, converted commercial units, and new residential developments generates a wide variety of waste streams. WasteWize UK provides fast, fully documented waste management across Acton W3 — from construction strip-outs and office clearances to scheduled trade waste collections.",
   },
 
   'west-london/chiswick': {
     postcode: 'W4',
-    metaDesc: 'Office clearance, commercial waste, and confidential shredding in Chiswick W4. WasteWize UK serves Chiswick High Road businesses and contractors — EA licensed, same-week availability.',
+    metaDesc: 'Office clearance, commercial waste, and confidential shredding in Chiswick W4. WasteWize UK serves Chiswick High Road businesses and contractors — EA registered, same-week availability.',
     intro: "Chiswick's premium retail and office quarter — centred on Chiswick High Road and Gunnersbury — demands a discreet, professional approach to waste removal. WasteWize UK provides scheduled collections, end-of-tenancy clearances, and confidential shredding for Chiswick W4 businesses and landlords, with full duty-of-care documentation on every job.",
   },
 
@@ -883,85 +883,85 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'central-london/fitzrovia': {
     postcode: 'W1T',
-    metaDesc: 'Commercial waste collection and office clearance in Fitzrovia W1T. WasteWize UK serves media companies, restaurants, and creative studios in Fitzrovia — EA licensed, discreet service.',
+    metaDesc: 'Commercial waste collection and office clearance in Fitzrovia W1T. WasteWize UK serves media companies, restaurants, and creative studios in Fitzrovia — EA registered, discreet service.',
     intro: "Fitzrovia's dense concentration of media agencies, restaurants, boutique offices, and creative studios produces diverse waste streams in a tightly constrained urban setting. WasteWize UK provides discreet, punctual collections and office clearances throughout Fitzrovia W1T, working within Westminster's strict street-access windows and compliance requirements.",
   },
 
   'central-london/great-portland-street': {
     postcode: 'W1W',
-    metaDesc: 'Office clearance and commercial waste removal on Great Portland Street W1W. WasteWize UK serves the media and professional services quarter with EA-licensed, same-week collections.',
+    metaDesc: 'Office clearance and commercial waste removal on Great Portland Street W1W. WasteWize UK serves the media and professional services quarter with EA-registered, same-week collections.',
     intro: "Great Portland Street sits at the heart of London's broadcast and media district, with television studios, post-production houses, and professional services firms lining the W1W postcode. WasteWize UK provides specialist office clearances, IT equipment recycling, and scheduled commercial waste collections for Great Portland Street businesses — with full EA compliance on every job.",
   },
 
   'west-london/hanwell': {
     postcode: 'W7',
     metaDesc: 'Residential and commercial waste clearance in Hanwell W7. WasteWize UK provides house clearances, garden waste, and trade collections for Hanwell businesses and homeowners.',
-    intro: "Hanwell's residential streets and local commercial centre generate consistent demand for house clearances, end-of-tenancy waste removal, and small business trade collections. WasteWize UK covers the W7 postcode with reliable, EA-licensed waste services — including bulky item removal, garden refuse, and renovation waste disposal.",
+    intro: "Hanwell's residential streets and local commercial centre generate consistent demand for house clearances, end-of-tenancy waste removal, and small business trade collections. WasteWize UK covers the W7 postcode with reliable, EA-registered waste services — including bulky item removal, garden refuse, and renovation waste disposal.",
   },
 
   'central-london/harley-street': {
     postcode: 'W1G',
     metaDesc: 'Clinical and office waste management on Harley Street W1G. WasteWize UK provides confidential document shredding, office clearance, and specialist disposal for Harley Street clinics and practices.',
-    intro: "Harley Street's world-renowned medical and dental practices, specialist clinics, and consulting rooms require discreet, compliant waste management handled with the utmost professionalism. WasteWize UK provides confidential shredding, sensitive office clearances, and WEEE disposal for Harley Street W1G practices — with full audit trails and EA-licensed documentation.",
+    intro: "Harley Street's world-renowned medical and dental practices, specialist clinics, and consulting rooms require discreet, compliant waste management handled with the utmost professionalism. WasteWize UK provides confidential shredding, sensitive office clearances, and WEEE disposal for Harley Street W1G practices — with full audit trails and EA-registered documentation.",
   },
 
   'west-london/kensington': {
     postcode: 'W8',
     metaDesc: 'Commercial and residential waste removal in Kensington W8. WasteWize UK provides high-value property clearances, office waste, and discreet collection services across the Royal Borough.',
-    intro: "Kensington's mix of embassies, luxury retail, cultural institutions, and high-value residential properties demands a premium, discreet waste management service. WasteWize UK covers W8 with confidential clearances, antique-safe removals, and scheduled commercial collections — all fully EA licensed and delivered with care for the area's prestige environment.",
+    intro: "Kensington's mix of embassies, luxury retail, cultural institutions, and high-value residential properties demands a premium, discreet waste management service. WasteWize UK covers W8 with confidential clearances, antique-safe removals, and scheduled commercial collections — all fully EA registered and delivered with care for the area's prestige environment.",
   },
 
   'west-london/maida-hill': {
     postcode: 'W9',
-    metaDesc: 'House clearances and commercial waste collection in Maida Hill W9. WasteWize UK serves residential properties and local businesses near the Grand Union Canal — EA licensed.',
+    metaDesc: 'House clearances and commercial waste collection in Maida Hill W9. WasteWize UK serves residential properties and local businesses near the Grand Union Canal — EA registered.',
     intro: "Maida Hill's diverse community of residential properties, independent businesses, and canal-side conversions generates a mix of domestic clearance and commercial waste needs. WasteWize UK provides house clearances, garden waste removal, and trade collections across the W9 postcode, with fast turnaround and full duty-of-care documentation.",
   },
 
   'central-london/marylebone': {
     postcode: 'W1U',
-    metaDesc: 'Office clearance and commercial waste collection in Marylebone W1U. WasteWize UK serves the boutique offices, retail, and hospitality sector in Marylebone — EA licensed, discreet.',
+    metaDesc: 'Office clearance and commercial waste collection in Marylebone W1U. WasteWize UK serves the boutique offices, retail, and hospitality sector in Marylebone — EA registered, discreet.',
     intro: "Marylebone's village-like high street, boutique hotels, and professional offices sit in one of London's most sought-after addresses. WasteWize UK provides scheduled waste collections, fit-out strip-outs, and end-of-tenancy clearances for Marylebone W1U businesses — managing everything from food waste segregation to confidential document destruction within Westminster's strict operating guidelines.",
   },
 
   'west-london/north-kensington': {
     postcode: 'W10',
-    metaDesc: 'Commercial and residential waste collection in North Kensington W10. WasteWize UK covers the regeneration corridor from Ladbroke Grove to Kensal Rise — EA licensed, same-week service.',
+    metaDesc: 'Commercial and residential waste collection in North Kensington W10. WasteWize UK covers the regeneration corridor from Ladbroke Grove to Kensal Rise — EA registered, same-week service.',
     intro: "North Kensington's ongoing regeneration — from the creative industries around Ladbroke Grove to the development activity near Kensal Rise — generates significant volumes of construction, commercial, and residential waste. WasteWize UK provides strip-outs, clearances, and scheduled collections across W10 with full EA documentation and flexible scheduling for active development sites.",
   },
 
   'central-london/oxford-street': {
     postcode: 'W1C',
-    metaDesc: "High-volume commercial waste collection on Oxford Street W1C. WasteWize UK serves retail flagships, restaurants, and office tenants along Europe's busiest shopping street — EA licensed.",
+    metaDesc: "High-volume commercial waste collection on Oxford Street W1C. WasteWize UK serves retail flagships, restaurants, and office tenants along Europe's busiest shopping street — EA registered.",
     intro: "Oxford Street's flagship retailers, department stores, restaurants, and office tenants above the retail units generate enormous volumes of commercial waste that require careful scheduling, segregation, and compliance. WasteWize UK provides high-capacity collections, cardboard compaction services, and fit-out strip-outs for Oxford Street W1C businesses — coordinated within Westminster's strict delivery and collection windows.",
   },
 
   'west-london/paddington': {
     postcode: 'W2',
-    metaDesc: 'Commercial waste collection and office clearance in Paddington W2. WasteWize UK serves the Paddington Basin office quarter, hotels, and mixed-use developments — EA licensed.',
+    metaDesc: 'Commercial waste collection and office clearance in Paddington W2. WasteWize UK serves the Paddington Basin office quarter, hotels, and mixed-use developments — EA registered.',
     intro: "Paddington Basin's modern office campus, international hotels, and the surrounding mixed-use development corridor generate substantial commercial waste requirements. WasteWize UK provides scheduled collections, office clearances, and construction waste management for Paddington W2 businesses — with easy access from our depot and full compliance documentation for the area's corporate tenants.",
   },
 
   'central-london/portland-place': {
     postcode: 'W1B',
-    metaDesc: 'Office clearance and commercial waste management on Portland Place W1B. WasteWize UK serves embassies, broadcasters, and professional offices near Regent Street — EA licensed.',
+    metaDesc: 'Office clearance and commercial waste management on Portland Place W1B. WasteWize UK serves embassies, broadcasters, and professional offices near Regent Street — EA registered.',
     intro: "Portland Place's grand Georgian townhouses now house embassies, broadcasting organisations, professional institutes, and prestige offices stretching south from Regent's Park. WasteWize UK provides discreet, compliant waste management for W1B occupants — from confidential office clearances and WEEE recycling to scheduled collections that respect the character and operational requirements of this distinguished address.",
   },
 
   'west-london/shepherd-s-bush': {
     postcode: 'W12',
-    metaDesc: "Commercial waste collection and clearance in Shepherd's Bush W12. WasteWize UK serves the Westfield retail quarter, media village, and surrounding businesses — EA licensed, same-week.",
+    metaDesc: "Commercial waste collection and clearance in Shepherd's Bush W12. WasteWize UK serves the Westfield retail quarter, media village, and surrounding businesses — EA registered, same-week.",
     intro: "Shepherd's Bush combines one of London's largest urban shopping centres at Westfield with the BBC's former Television Centre media campus and a growing residential neighbourhood. WasteWize UK provides high-volume retail waste collections, office clearances, and construction waste management across W12 — supporting the area's diverse mix of commercial, creative, and residential clients.",
   },
 
   'west-london/west-ealing': {
     postcode: 'W13',
     metaDesc: 'Commercial and residential waste collection in West Ealing W13. WasteWize UK provides trade waste, house clearances, and construction waste removal for West Ealing businesses and homeowners.',
-    intro: "West Ealing's busy local high street, residential neighbourhoods, and proximity to the Elizabeth line make it an increasingly active area for commercial development and property renovation. WasteWize UK covers W13 with reliable trade waste collections, end-of-tenancy clearances, and construction waste removal — all with full EA-licensed documentation and same-week availability.",
+    intro: "West Ealing's busy local high street, residential neighbourhoods, and proximity to the Elizabeth line make it an increasingly active area for commercial development and property renovation. WasteWize UK covers W13 with reliable trade waste collections, end-of-tenancy clearances, and construction waste removal — all with full EA-registered documentation and same-week availability.",
   },
 
   'west-london/west-kensington': {
     postcode: 'W14',
-    metaDesc: 'Commercial waste collection and clearance in West Kensington W14. WasteWize UK serves residential conversions, offices, and the Olympia exhibition quarter — EA licensed.',
+    metaDesc: 'Commercial waste collection and clearance in West Kensington W14. WasteWize UK serves residential conversions, offices, and the Olympia exhibition quarter — EA registered.',
     intro: "West Kensington's W14 postcode bridges the corporate activity around Olympia with a dense residential neighbourhood of period conversions and modern apartments. WasteWize UK provides commercial clearances, renovation waste disposal, and scheduled trade collections for West Kensington businesses and property managers — with quick access from our depot and full duty-of-care compliance on every job.",
   },
 
@@ -969,8 +969,8 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'west-london/kilburn': {
     postcode: 'NW6 / NW2',
-    metaDesc: 'End-of-tenancy clearance, commercial waste, and strip-outs in Kilburn NW6 and NW2. WasteWize UK covers Kilburn High Road and surrounding streets — EA licensed, same-week service.',
-    intro: "Kilburn's two-kilometre high street and dense Victorian and Edwardian housing stock — split across the London Boroughs of Brent and Camden — generate some of north-west London's busiest demand for end-of-tenancy clearances, renovation waste, and high-street commercial collections. WasteWize UK provides responsive, EA-licensed waste management across the NW6 and NW2 postcode areas.",
+    metaDesc: 'End-of-tenancy clearance, commercial waste, and strip-outs in Kilburn NW6 and NW2. WasteWize UK covers Kilburn High Road and surrounding streets — EA registered, same-week service.',
+    intro: "Kilburn's two-kilometre high street and dense Victorian and Edwardian housing stock — split across the London Boroughs of Brent and Camden — generate some of north-west London's busiest demand for end-of-tenancy clearances, renovation waste, and high-street commercial collections. WasteWize UK provides responsive, EA-registered waste management across the NW6 and NW2 postcode areas.",
     localContext: `Kilburn High Road is one of London's longest unbroken high streets — a two-kilometre stretch running from Brondesbury in the north to Maida Vale in the south — lined with independent food businesses, off-licences, charity shops, and convenience retail generating consistent commercial waste volumes. The residential hinterland on both sides of the High Road is dominated by large Victorian terraces and Edwardian mansion conversions, many subdivided into flats and HMOs, creating an exceptionally high frequency of end-of-tenancy clearances. Properties along Iverson Road, Loveridge Road, and the streets around Kilburn Park station contain pre-1980 construction materials and regularly require asbestos surveys before loft conversions and kitchen refurbishments can proceed. WasteWize collects across Brent and Camden without borough restrictions — a key advantage in an area that straddles local authority boundaries — and provides full EA documentation accepted by both councils' licensed waste requirements.`,
     keyAreas:    ['Kilburn High Road', 'Kilburn Park', 'Brondesbury', 'Iverson Road', 'Kiln Theatre'],
     topServices: ['end-of-tenancy-clearance', 'residential-waste', 'commercial-clearance'],
@@ -978,7 +978,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'west-london/maida-vale': {
     postcode: 'W9',
-    metaDesc: 'Discreet clearances and specialist waste management in Maida Vale W9. WasteWize UK serves the Edwardian mansion blocks, Little Venice, and conservation streets — EA licensed.',
+    metaDesc: 'Discreet clearances and specialist waste management in Maida Vale W9. WasteWize UK serves the Edwardian mansion blocks, Little Venice, and conservation streets — EA registered.',
     intro: "Maida Vale's wide tree-lined avenues of Edwardian mansion blocks and its Little Venice canalside quarter rank among Westminster's most prestigious residential addresses. WasteWize UK provides discreet, fully compliant waste management for Maida Vale W9 — covering mansion flat clearances, high-value renovation strip-outs, and WEEE recycling for the area's demanding residential and commercial clients.",
     localContext: `Maida Vale's residential character is defined by the grand Edwardian mansion blocks lining Elgin Avenue, Castellain Road, Randolph Avenue, and Clifton Gardens — among London's most desirable flats, occupied by long-term residents and high-value lettings alike. The constant turnover of mansion flat tenancies generates a sustained stream of end-of-tenancy clearances, probate removals, and renovation strip-outs from properties with pre-1980 construction that often contain asbestos-containing materials in floor tiles, ceiling tiles, and pipe lagging. Little Venice — where the Grand Union Canal meets Regent's Canal at Browning's Pool — draws a specific community of canal boat operators whose waste management requirements differ from the surrounding residential profile. Westminster City Council's conservation area designations across much of Maida Vale restrict working hours and vehicle access on residential streets. WasteWize's ULEZ-compliant fleet and out-of-hours availability are well suited to Maida Vale's requirements for discreet, scheduled collections that do not disrupt the character of the neighbourhood.`,
     keyAreas:    ['Elgin Avenue', 'Castellain Road', 'Little Venice', 'Randolph Avenue', 'Warwick Avenue'],
@@ -987,7 +987,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'west-london/queens-park': {
     postcode: 'NW6 / W10',
-    metaDesc: 'House clearances, renovation waste, and commercial collections in Queens Park NW6 and W10. WasteWize UK covers Salusbury Road and surrounding streets — EA licensed, same-week.',
+    metaDesc: 'House clearances, renovation waste, and commercial collections in Queens Park NW6 and W10. WasteWize UK covers Salusbury Road and surrounding streets — EA registered, same-week.',
     intro: "Queens Park's Victorian streets, centred on the 30-acre Royal park and Salusbury Road's independent high street, have seen significant residential renovation activity as the area has gentrified over the past decade. WasteWize UK serves Queens Park homeowners, landlords, and Salusbury Road businesses with house clearances, builders' waste, and trade collections — covering both the NW6 and W10 postcode areas.",
     localContext: `Queens Park's stock of solid Victorian terraces — predominantly four- and five-bedroom houses along Chevening Road, Harvist Road, and the streets surrounding the park — are being renovated at an unusually high rate for a London residential area, generating consistent demand for loft conversion waste, kitchen strip-out clearances, and garden refuse removal from the substantial rear gardens typical of this building period. The park itself — one of the City of London Corporation's open spaces — draws families and dog owners to the surrounding streets, reinforcing the neighbourhood's residential character and limiting commercial vehicle access during peak hours on the narrower residential streets. Salusbury Road's independent cafés, restaurants, and boutiques generate regular commercial waste from a relatively small number of high-turnover food businesses. The NW6/W10 boundary area around Chamberlayne Road connects Queens Park to the Kensal Rise and Kensal Green corridor — WasteWize covers the full zone without cross-boundary delays.`,
     keyAreas:    ["Queen's Park", 'Salusbury Road', 'Chamberlayne Road', 'Harvist Road', 'Chevening Road'],
@@ -996,7 +996,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'west-london/kensal-green': {
     postcode: 'NW10 / W10',
-    metaDesc: 'Construction waste, commercial clearance, and industrial collections in Kensal Green NW10 and W10. WasteWize UK covers the canal corridor and Ladbroke Grove — EA licensed.',
+    metaDesc: 'Construction waste, commercial clearance, and industrial collections in Kensal Green NW10 and W10. WasteWize UK covers the canal corridor and Ladbroke Grove — EA registered.',
     intro: "Kensal Green's canal corridor — running along the Grand Union Canal from Ladbroke Grove to Harrow Road — combines Victorian-era industrial units with one of London's fastest-growing residential regeneration zones. WasteWize UK provides construction waste management, commercial clearances, and strip-out services for Kensal Green's active development pipeline as well as domestic collections for the area's growing residential community.",
     localContext: `Kensal Green straddles the London Borough of Brent and the Royal Borough of Kensington & Chelsea — a post-industrial zone being transformed by residential development along the Grand Union Canal corridor. The Canalside Activity Zone between Ladbroke Grove and the North Circular contains light industrial units, builders' merchants, and small manufacturing businesses generating regular scrap metal, bulk commercial waste, and industrial clearances at scale. Kensal Green Cemetery — one of London's Magnificent Seven Victorian cemeteries and a Grade II listed landscape — dominates the northern half of the district, while residential development is concentrating south of Harrow Road in new mixed-use schemes. The streets around Chamberlayne Road and Kensal Road have a growing food and creative business community alongside Victorian terraces undergoing conversion and renovation. WasteWize's proximity to the Ladbroke Grove and Harrow Road corridors allows same-week clearances across the NW10 and W10 postcodes — spanning both Brent and RBKC — without cross-borough scheduling delays.`,
     keyAreas:    ['Kensal Green Cemetery', 'Ladbroke Grove', 'Grand Union Canal', 'Chamberlayne Road', 'Harrow Road'],
@@ -1007,25 +1007,25 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'berkshire/ascot': {
     postcode: 'SL5',
-    metaDesc: 'Commercial clearance and waste collection in Ascot SL5. WasteWize UK serves the Ascot racecourse corridor and affluent residential streets — discreet, professional, EA licensed.',
+    metaDesc: 'Commercial clearance and waste collection in Ascot SL5. WasteWize UK serves the Ascot racecourse corridor and affluent residential streets — discreet, professional, EA registered.',
     intro: "Ascot's reputation as one of Berkshire's most prestigious addresses — anchored by the famous racecourse and surrounded by high-value residential estates — demands a discreet and professional approach to waste management. WasteWize UK provides premium clearance services, renovation waste disposal, and event waste collection across the Ascot SL5 area.",
   },
 
   'berkshire/binfield': {
     postcode: 'RG42',
     metaDesc: 'Residential clearances and commercial waste services in Binfield RG42. WasteWize UK covers Binfield and the Bracknell fringe — skip hire, house clearances, and trade waste.',
-    intro: "Binfield's growing residential community on the northern fringe of Bracknell generates consistent demand for house clearances, renovation waste disposal, and garden refuse collection. WasteWize UK provides reliable, EA-licensed waste services across Binfield and the RG42 area with same-week availability.",
+    intro: "Binfield's growing residential community on the northern fringe of Bracknell generates consistent demand for house clearances, renovation waste disposal, and garden refuse collection. WasteWize UK provides reliable, EA-registered waste services across Binfield and the RG42 area with same-week availability.",
   },
 
   'berkshire/bracknell': {
     postcode: 'RG12',
-    metaDesc: 'Commercial and construction waste management in Bracknell RG12. WasteWize UK serves Bracknell town centre, business parks, and development sites — EA licensed, same-week service.',
+    metaDesc: 'Commercial and construction waste management in Bracknell RG12. WasteWize UK serves Bracknell town centre, business parks, and development sites — EA registered, same-week service.',
     intro: "Bracknell's continued regeneration — including the Lexicon retail quarter and surrounding business parks — generates significant volumes of commercial, construction, and office waste requiring professional management. WasteWize UK provides comprehensive waste services across Bracknell, from strip-out clearances on refurbishment sites to scheduled trade waste contracts for the town's commercial occupiers.",
   },
 
   'berkshire/burnham': {
     postcode: 'SL1',
-    metaDesc: 'Commercial waste collection and house clearances in Burnham SL1. WasteWize UK serves Burnham businesses and residents near Slough — EA licensed, prompt service.',
+    metaDesc: 'Commercial waste collection and house clearances in Burnham SL1. WasteWize UK serves Burnham businesses and residents near Slough — EA registered, prompt service.',
     intro: "Burnham's mix of residential streets and local commercial premises between Slough and Maidenhead generates steady demand for trade waste collection, domestic clearances, and renovation debris disposal. WasteWize UK covers Burnham and the SL1 area with flexible, licensed waste services and full duty-of-care documentation.",
   },
 
@@ -1038,7 +1038,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'berkshire/cippenham': {
     postcode: 'SL1',
     metaDesc: 'Industrial and commercial waste services in Cippenham SL1. WasteWize UK covers the Cippenham industrial corridor near Slough — bulk clearance, WEEE, and licensed disposal.',
-    intro: "Cippenham's light industrial estates and commercial premises on the western edge of Slough generate regular trade waste, construction debris, and specialist disposal requirements. WasteWize UK provides efficient, EA-licensed collections across Cippenham — including bulk waste removal, WEEE recycling, and same-week skip hire for local contractors.",
+    intro: "Cippenham's light industrial estates and commercial premises on the western edge of Slough generate regular trade waste, construction debris, and specialist disposal requirements. WasteWize UK provides efficient, EA-registered collections across Cippenham — including bulk waste removal, WEEE recycling, and same-week skip hire for local contractors.",
   },
 
   'berkshire/colnbrook': {
@@ -1080,7 +1080,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'berkshire/hungerford': {
     postcode: 'RG17',
     metaDesc: 'Commercial clearance and waste collection in Hungerford RG17. WasteWize UK serves this west Berkshire market town — trade waste, renovation clearance, and domestic services.',
-    intro: "Hungerford's antiques trade, busy high street, and surrounding rural businesses generate a distinctive mix of commercial waste streams — from retail strip-outs and antique clearances to agricultural and construction debris. WasteWize UK provides tailored, EA-licensed waste services across Hungerford and the wider RG17 area.",
+    intro: "Hungerford's antiques trade, busy high street, and surrounding rural businesses generate a distinctive mix of commercial waste streams — from retail strip-outs and antique clearances to agricultural and construction debris. WasteWize UK provides tailored, EA-registered waste services across Hungerford and the wider RG17 area.",
   },
 
   'berkshire/lambourn': {
@@ -1104,7 +1104,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'berkshire/newbury': {
     postcode: 'RG14',
     metaDesc: 'Commercial waste collection and office clearance in Newbury RG14. WasteWize UK serves west Berkshire — scheduled trade waste, strip-outs, and construction clearance for Newbury businesses.',
-    intro: "Newbury's role as west Berkshire's principal commercial and retail centre generates substantial trade waste volumes across its town centre, retail parks, and business estates. WasteWize UK provides fully documented, EA-licensed waste management services across Newbury — including scheduled commercial collections, confidential shredding, and large-scale clearances.",
+    intro: "Newbury's role as west Berkshire's principal commercial and retail centre generates substantial trade waste volumes across its town centre, retail parks, and business estates. WasteWize UK provides fully documented, EA-registered waste management services across Newbury — including scheduled commercial collections, confidential shredding, and large-scale clearances.",
   },
 
   'berkshire/pangbourne': {
@@ -1116,7 +1116,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'berkshire/sandhurst': {
     postcode: 'GU47',
     metaDesc: 'Commercial waste collection and domestic clearances in Sandhurst GU47. WasteWize UK serves the Royal Military Academy corridor — trade waste, house clearances, and renovation disposal.',
-    intro: "Sandhurst's unique combination of military academy, established residential community, and local commercial quarter creates varied waste management requirements across the GU47 area. WasteWize UK provides reliable, EA-licensed commercial and domestic waste services across Sandhurst with same-week availability and full compliance documentation.",
+    intro: "Sandhurst's unique combination of military academy, established residential community, and local commercial quarter creates varied waste management requirements across the GU47 area. WasteWize UK provides reliable, EA-registered commercial and domestic waste services across Sandhurst with same-week availability and full compliance documentation.",
   },
 
   'berkshire/shinfield': {
@@ -1128,7 +1128,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'berkshire/slough': {
     postcode: 'SL1 / SL2',
     metaDesc: 'Commercial and industrial waste management in Slough SL1 and SL2. WasteWize UK provides high-volume trade waste, strip-outs, and specialist disposal for Slough businesses and estates.',
-    intro: "Slough Trading Estate — one of Europe's largest industrial estates — and Slough's extensive commercial district generate some of the highest commercial and industrial waste volumes in the South East. WasteWize UK provides large-scale, EA-licensed waste management across Slough, handling everything from bulk industrial clearances and WEEE recycling to scheduled trade waste contracts.",
+    intro: "Slough Trading Estate — one of Europe's largest industrial estates — and Slough's extensive commercial district generate some of the highest commercial and industrial waste volumes in the South East. WasteWize UK provides large-scale, EA-registered waste management across Slough, handling everything from bulk industrial clearances and WEEE recycling to scheduled trade waste contracts.",
   },
 
   'berkshire/southcote': {
@@ -1145,8 +1145,8 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'berkshire/thatcham': {
     postcode: 'RG18 / RG19',
-    metaDesc: 'Commercial waste collection and domestic clearances in Thatcham RG18 and RG19. WasteWize UK serves Thatcham businesses and residents near Newbury — EA licensed, same-week service.',
-    intro: "Thatcham's growing town centre, Colthrop Industrial Estate, and rural lanes between Newbury and Reading generate consistent demand for commercial waste management, domestic clearances, and fly-tipping removal. WasteWize UK provides EA-licensed waste services across all RG18 and RG19 postcodes with same-day availability.",
+    metaDesc: 'Commercial waste collection and domestic clearances in Thatcham RG18 and RG19. WasteWize UK serves Thatcham businesses and residents near Newbury — EA registered, same-week service.',
+    intro: "Thatcham's growing town centre, Colthrop Industrial Estate, and rural lanes between Newbury and Reading generate consistent demand for commercial waste management, domestic clearances, and fly-tipping removal. WasteWize UK provides EA-registered waste services across all RG18 and RG19 postcodes with same-day availability.",
     localContext: `Thatcham is Berkshire's fastest-growing town, expanding rapidly to the east and south of Newbury along the A4 and Kennet Valley corridor. Its economic base spans two distinct zones: the Colthrop Industrial Estate — one of the largest employment sites in West Berkshire, housing manufacturing, distribution, and engineering businesses along Colthrop Way and Colthrop Lane — and the busy town centre, which services a rapidly expanding residential population whose new-build estates, renovated Victorian properties, and interwar housing stock generate a diverse range of waste management requirements.
 
 The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & Avon Canal corridor experiences regular fly-tipping incidents on private land — a pattern common to Berkshire's semi-rural zones where private access lanes and farm tracks are used as convenient dumping grounds. West Berkshire Council handles fly-tipping on public land; private landowners in the RG18 and RG19 areas are responsible for clearing their own land under the Environmental Protection Act 1990. WasteWize provides same-day fly-tipping removal with full documentation for Thatcham's rural and residential landowners, alongside scheduled commercial collections and construction waste removal from Colthrop's active industrial and trade estate.`,
@@ -1187,12 +1187,12 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
   'berkshire/whitley': {
     postcode: 'RG2',
     metaDesc: 'Domestic clearances and trade waste collection in Whitley RG2. WasteWize UK serves south Reading — house clearances, renovation waste, and commercial collections.',
-    intro: "Whitley's south Reading location, close to the Royal Berkshire Hospital and the developing south Reading corridor, generates mixed residential and commercial waste management requirements. WasteWize UK provides flexible, EA-licensed collections across Whitley and the RG2 area — from domestic clearances to trade waste for local businesses.",
+    intro: "Whitley's south Reading location, close to the Royal Berkshire Hospital and the developing south Reading corridor, generates mixed residential and commercial waste management requirements. WasteWize UK provides flexible, EA-registered collections across Whitley and the RG2 area — from domestic clearances to trade waste for local businesses.",
   },
 
   'berkshire/winnersh': {
     postcode: 'RG41',
-    metaDesc: 'Commercial waste services and house clearances in Winnersh RG41. WasteWize UK serves Winnersh Triangle business park and surrounding residential areas — EA licensed.',
+    metaDesc: 'Commercial waste services and house clearances in Winnersh RG41. WasteWize UK serves Winnersh Triangle business park and surrounding residential areas — EA registered.',
     intro: "Winnersh's Winnersh Triangle business park — one of the Thames Valley's most prominent commercial campuses — alongside its residential surroundings generates substantial office waste, IT equipment recycling, and domestic clearance requirements. WasteWize UK provides comprehensive waste services across Winnersh and the RG41 area.",
   },
 
@@ -1205,7 +1205,7 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
   'berkshire/woodley': {
     postcode: 'RG5',
     metaDesc: 'Domestic clearances and commercial waste collection in Woodley RG5. WasteWize UK serves east Reading and Woodley town centre — house clearances, renovation waste, and trade collections.',
-    intro: "Woodley's substantial residential suburb east of Reading, with its busy local town centre and proximity to the M4 corridor, generates consistent demand for house clearances, renovation waste disposal, and small business trade waste collections. WasteWize UK covers Woodley and the RG5 area with reliable, EA-licensed waste services.",
+    intro: "Woodley's substantial residential suburb east of Reading, with its busy local town centre and proximity to the M4 corridor, generates consistent demand for house clearances, renovation waste disposal, and small business trade waste collections. WasteWize UK covers Woodley and the RG5 area with reliable, EA-registered waste services.",
   },
 
   /* ── Buckinghamshire ────────────────────────────────────────────────── */
@@ -1213,7 +1213,7 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
   'buckinghamshire/amersham': {
     postcode: 'HP6',
     metaDesc: 'Commercial and residential waste collection in Amersham HP6. WasteWize UK provides office clearance, strip-outs, and specialist disposal for Amersham businesses and homeowners.',
-    intro: "Amersham's blend of historic Old Town and the busy commuter hub around the Metropolitan and Chiltern lines creates a wide mix of clearance and waste needs. WasteWize UK handles everything from end-of-tenancy office clearances in the town centre to house clearances in the surrounding Chiltern villages, with full EA-licensed compliance on every job.",
+    intro: "Amersham's blend of historic Old Town and the busy commuter hub around the Metropolitan and Chiltern lines creates a wide mix of clearance and waste needs. WasteWize UK handles everything from end-of-tenancy office clearances in the town centre to house clearances in the surrounding Chiltern villages, with full EA-registered compliance on every job.",
   },
 
   'buckinghamshire/aylesbury': {
@@ -1224,8 +1224,8 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
 
   'buckinghamshire/beaconsfield': {
     postcode: 'HP9',
-    metaDesc: 'Office clearance and waste collection in Beaconsfield HP9. WasteWize UK provides EA-licensed commercial and residential waste services along the M40 corridor.',
-    intro: "Beaconsfield's position on the M40 corridor makes it a popular base for professional services businesses and upmarket retail. WasteWize UK supports end-of-tenancy office clearances, confidential document destruction, and residential house clearances throughout the HP9 area, with fully insured and EA-licensed collection on every booking.",
+    metaDesc: 'Office clearance and waste collection in Beaconsfield HP9. WasteWize UK provides EA-registered commercial and residential waste services along the M40 corridor.',
+    intro: "Beaconsfield's position on the M40 corridor makes it a popular base for professional services businesses and upmarket retail. WasteWize UK supports end-of-tenancy office clearances, confidential document destruction, and residential house clearances throughout the HP9 area, with fully insured and EA-registered collection on every booking.",
   },
 
   'buckinghamshire/buckingham': {
@@ -1236,7 +1236,7 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
 
   'buckinghamshire/burnham': {
     postcode: 'SL1',
-    metaDesc: 'Waste collection and office clearance in Burnham SL1. WasteWize UK provides EA-licensed commercial and residential waste services in Burnham, close to the M4 and Slough Trading Estate.',
+    metaDesc: 'Waste collection and office clearance in Burnham SL1. WasteWize UK provides EA-registered commercial and residential waste services in Burnham, close to the M4 and Slough Trading Estate.',
     intro: "Burnham sits between Slough and Maidenhead, within easy reach of the M4 and M40, making it a practical base for commercial operators and logistics businesses. WasteWize UK covers the SL1 area with commercial clearances, construction waste removal, and domestic collections, all backed by full duty-of-care documentation.",
   },
 
@@ -1249,7 +1249,7 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
   'buckinghamshire/chalfont-st-peter': {
     postcode: 'SL9',
     metaDesc: "Commercial and residential waste services in Chalfont St Peter SL9. WasteWize UK covers strip-outs, office clearance, and domestic waste collection throughout the village and surrounding area.",
-    intro: "Chalfont St Peter is a large Chilterns village with a busy High Street, a range of local businesses, and extensive residential development. WasteWize UK provides office clearances, end-of-tenancy strip-outs, and house clearances across the SL9 area, with EA-licensed disposal and full duty-of-care records on every collection.",
+    intro: "Chalfont St Peter is a large Chilterns village with a busy High Street, a range of local businesses, and extensive residential development. WasteWize UK provides office clearances, end-of-tenancy strip-outs, and house clearances across the SL9 area, with EA-registered disposal and full duty-of-care records on every collection.",
   },
 
   'buckinghamshire/chesham': {
@@ -1266,7 +1266,7 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
 
   'buckinghamshire/gerrards-cross': {
     postcode: 'SL9',
-    metaDesc: 'Office clearance and waste collection in Gerrards Cross SL9. WasteWize UK provides EA-licensed commercial and residential services for one of the Chilterns most affluent commuter towns.',
+    metaDesc: 'Office clearance and waste collection in Gerrards Cross SL9. WasteWize UK provides EA-registered commercial and residential services for one of the Chilterns most affluent commuter towns.',
     intro: "Gerrards Cross is one of Buckinghamshire's most affluent commuter towns, with high-value residential properties, an active retail centre, and excellent rail links into London. WasteWize UK provides discreet house clearances, office strip-outs, confidential waste shredding, and WEEE recycling across the SL9 area.",
   },
 
@@ -1279,7 +1279,7 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
   'buckinghamshire/haddenham': {
     postcode: 'HP17',
     metaDesc: 'Residential and commercial waste collection in Haddenham HP17. WasteWize UK provides house clearances, garden refuse, and trade waste services for this large Buckinghamshire village.',
-    intro: "Haddenham is one of Buckinghamshire's largest villages, located between Aylesbury and Thame with a growing residential base. WasteWize UK covers the HP17 area with house clearances, garden waste removal, and commercial trade collections, all completed with full EA-licensed documentation.",
+    intro: "Haddenham is one of Buckinghamshire's largest villages, located between Aylesbury and Thame with a growing residential base. WasteWize UK covers the HP17 area with house clearances, garden waste removal, and commercial trade collections, all completed with full EA-registered documentation.",
   },
 
   'buckinghamshire/hazlemere': {
@@ -1303,7 +1303,7 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
   'buckinghamshire/iver-heath': {
     postcode: 'SL0',
     metaDesc: 'Waste collection and clearance in Iver Heath SL0. WasteWize UK covers this village near Pinewood Studios with residential clearances, commercial waste, and trade collections.',
-    intro: "Iver Heath is a residential village adjacent to the famous Pinewood Studios, within easy reach of the M25 and M40. WasteWize UK provides house clearances, garden waste removal, commercial strip-outs, and trade waste collections throughout the SL0 area, with EA-licensed disposal and full duty-of-care documentation on every job.",
+    intro: "Iver Heath is a residential village adjacent to the famous Pinewood Studios, within easy reach of the M25 and M40. WasteWize UK provides house clearances, garden waste removal, commercial strip-outs, and trade waste collections throughout the SL0 area, with EA-registered disposal and full duty-of-care documentation on every job.",
   },
 
   'buckinghamshire/marlow': {
@@ -1333,19 +1333,19 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
   'buckinghamshire/richings-park': {
     postcode: 'SL0',
     metaDesc: 'Waste collection and clearance services in Richings Park SL0. WasteWize UK covers this residential estate near Iver with domestic clearances, garden waste, and trade waste collections.',
-    intro: "Richings Park is a planned residential estate near Iver with well-maintained housing and good access to the M25 and the Elizabeth line at nearby Langley. WasteWize UK provides house clearances, garden refuse collections, and domestic waste removal throughout the SL0 area, with fully insured and EA-licensed service on every booking.",
+    intro: "Richings Park is a planned residential estate near Iver with well-maintained housing and good access to the M25 and the Elizabeth line at nearby Langley. WasteWize UK provides house clearances, garden refuse collections, and domestic waste removal throughout the SL0 area, with fully insured and EA-registered service on every booking.",
   },
 
   'buckinghamshire/stokenchurch': {
     postcode: 'HP14',
     metaDesc: 'Commercial and residential waste collection in Stokenchurch HP14. WasteWize UK covers this M40 corridor village with strip-outs, clearances, and construction waste services.',
-    intro: "Stokenchurch sits directly on the M40 at the crest of the Chilterns, giving it strong logistics links and a steady flow of commercial and construction activity. WasteWize UK provides commercial strip-outs, house clearances, and construction waste collections throughout the HP14 area, with EA-licensed disposal and same-week availability.",
+    intro: "Stokenchurch sits directly on the M40 at the crest of the Chilterns, giving it strong logistics links and a steady flow of commercial and construction activity. WasteWize UK provides commercial strip-outs, house clearances, and construction waste collections throughout the HP14 area, with EA-registered disposal and same-week availability.",
   },
 
   'buckinghamshire/totteridge': {
     postcode: 'HP13',
     metaDesc: 'House clearances and waste removal in Totteridge HP13. WasteWize UK covers this High Wycombe residential neighbourhood with domestic clearances, renovation waste, and garden refuse.',
-    intro: "Totteridge is a residential neighbourhood within High Wycombe offering a range of housing options close to local schools, parks, and the town centre. WasteWize UK provides house clearances, renovation debris removal, and garden waste collections across the HP13 postcode, with EA-licensed disposal and straightforward transparent pricing.",
+    intro: "Totteridge is a residential neighbourhood within High Wycombe offering a range of housing options close to local schools, parks, and the town centre. WasteWize UK provides house clearances, renovation debris removal, and garden waste collections across the HP13 postcode, with EA-registered disposal and straightforward transparent pricing.",
   },
 
   'buckinghamshire/tylers-green': {
@@ -1363,7 +1363,7 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
   'buckinghamshire/winslow': {
     postcode: 'MK18',
     metaDesc: 'Waste collection and clearance services in Winslow MK18. WasteWize UK serves this north Buckinghamshire market town with commercial and residential waste, clearances, and trade collections.',
-    intro: "Winslow is a small market town in north Buckinghamshire, with a tight-knit commercial centre and a growing residential base driven by its proximity to the HS2 corridor. WasteWize UK provides commercial clearances, house clearances, and trade waste collections throughout Winslow and the MK18 area, with full EA-licensed compliance documentation.",
+    intro: "Winslow is a small market town in north Buckinghamshire, with a tight-knit commercial centre and a growing residential base driven by its proximity to the HS2 corridor. WasteWize UK provides commercial clearances, house clearances, and trade waste collections throughout Winslow and the MK18 area, with full EA-registered compliance documentation.",
   },
 
   'buckinghamshire/wooburn-green': {

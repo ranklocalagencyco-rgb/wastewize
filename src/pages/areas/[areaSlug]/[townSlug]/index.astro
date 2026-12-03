@@ -76,7 +76,7 @@ const linkedSvcs = services
 const detail      = townDetails[townKey] ?? null;
 const pageTitle   = `${town} Waste Collection & Clearance | WasteWize UK`;
 const pageDescription = detail?.metaDesc
-  ?? `WasteWize UK provides commercial and residential waste collection, office clearance, and specialist disposal in ${town}, ${area.name}. EA licensed, same-week availability.`;
+  ?? `WasteWize UK provides commercial and residential waste collection, office clearance, and specialist disposal in ${town}, ${area.name}. EA registered, same-week availability.`;
 const heroIntro   = detail?.intro ?? area.desc;
 const postcode    = detail?.postcode ?? null;
 ---
@@ -156,10 +156,10 @@ const postcode    = detail?.postcode ?? null;
         },
         {
           "@type": "Question",
-          "name": `Are you EA-licensed to collect waste in ${town}?`,
+          "name": `Are you EA-registered to collect waste in ${town}?`,
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": `Yes. WasteWize UK holds an Environment Agency Waste Carrier Licence (CBDU335711), which covers all collections in ${town} and across London and the Home Counties. You will receive a Duty of Care Waste Transfer Note on every collection.`
+            "text": `Yes. WasteWize UK holds an Environment Agency Waste Carrier Registration (CBDU335711), which covers all collections in ${town} and across London and the Home Counties. You will receive a Duty of Care Waste Transfer Note on every collection.`
           }
         }
       ]
@@ -245,7 +245,7 @@ const postcode    = detail?.postcode ?? null;
       <!-- Trust stats -->
       <div class="mt-10 grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-5 max-w-lg sm:max-w-none">
         {[
-          { value: 'EA Licensed',  label: 'Fully Compliant'    },
+          { value: 'EA Registered',  label: 'Fully Compliant'    },
           { value: '99%',          label: 'Landfill Diversion' },
           { value: 'Same Week',    label: 'Availability'       },
           { value: 'Duty of Care', label: 'Docs on Every Job'  },
@@ -275,7 +275,7 @@ const postcode    = detail?.postcode ?? null;
           </h2>
           <p class="text-sm sm:text-base text-white/60 leading-relaxed">
             Every job in {town}{postcode ? ` (${postcode})` : ''} comes with full duty-of-care documentation,
-            EA-licensed disposal, and a named contact from booking to completion.
+            EA-registered disposal, and a named contact from booking to completion.
           </p>
         </div>
         <div
@@ -612,8 +612,8 @@ const postcode    = detail?.postcode ?? null;
               a: `We offer same-week availability across ${town} and the surrounding ${area.name} area. In many cases we can arrange next-day collection — call 07498 363345 for availability.`,
             },
             {
-              q: `Are you EA-licensed to collect waste in ${town}?`,
-              a: `Yes. WasteWize UK holds an Environment Agency Waste Carrier Licence (CBDU335711), covering all collections in ${town} and across London and the Home Counties. You will receive a Duty of Care Waste Transfer Note on every collection.`,
+              q: `Are you EA-registered to collect waste in ${town}?`,
+              a: `Yes. WasteWize UK holds an Environment Agency Waste Carrier Registration (CBDU335711), covering all collections in ${town} and across London and the Home Counties. You will receive a Duty of Care Waste Transfer Note on every collection.`,
             },
           ].map(({ q, a }) => (
             <div class="bg-brand-dark-card border border-white/10 rounded-[12px] p-6">

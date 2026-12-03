@@ -22,7 +22,7 @@ const faqs = [
   },
   {
     q: 'Are you licensed to carry out house clearances?',
-    a: 'Yes. WasteWize UK holds an Upper-Tier Environment Agency Waste Carrier Licence (CBDU335711) and £5m public liability insurance. You receive a Duty of Care Waste Transfer Note on every clearance — your legal protection under the Environmental Protection Act 1990.',
+    a: 'Yes. WasteWize UK holds an Upper-Tier Environment Agency Waste Carrier Registration (CBDU335711) and £5m public liability insurance. You receive a Duty of Care Waste Transfer Note on every clearance — your legal protection under the Environmental Protection Act 1990.',
   },
   {
     q: 'Do you clear everything — including items in bad condition?',
@@ -41,8 +41,8 @@ const pricingRows = [
 ---
 
 <Layout
-  title="House Clearance London & Home Counties | EA Licensed | WasteWize UK"
-  description="House clearance across London & Home Counties. EA-licensed, fully insured, 99% landfill diversion. From £150. Free quote — same-week availability."
+  title="House Clearance London & Home Counties | EA Registered | WasteWize UK"
+  description="House clearance across London & Home Counties. EA-registered, fully insured, 99% landfill diversion. From £150. Free quote — same-week availability."
 >
 
   <Fragment slot="head">
@@ -59,27 +59,22 @@ const pricingRows = [
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
       "@context": "https://schema.org",
       "@type": "Service",
-      "name": "House Clearance London",
+      "@id": `${BASE}/services/house-clearance#service`,
+      "name": "House Clearance",
+      "serviceType": "House clearance",
       "url": `${BASE}/services/house-clearance`,
-      "description": "Professional full-property house clearance for homeowners, landlords, and estate executors across London and the Home Counties. EA-licensed, 99% landfill diversion, same-week availability.",
-      "serviceType": "House Clearance",
+      "description": "Full-property house clearance for homeowners, landlords and estate executors across London and the Home Counties. Carried out by an Environment Agency registered waste carrier, with a Duty of Care waste transfer note issued for every collection.",
+      "provider": { "@id": `${BASE}/#business` },
       "areaServed": [
-        { "@type": "AdministrativeArea", "name": "London" },
+        { "@type": "AdministrativeArea", "name": "Greater London" },
         { "@type": "AdministrativeArea", "name": "Surrey" },
-        { "@type": "AdministrativeArea", "name": "Middlesex" },
-        { "@type": "AdministrativeArea", "name": "Hertfordshire" },
         { "@type": "AdministrativeArea", "name": "Essex" },
+        { "@type": "AdministrativeArea", "name": "Hertfordshire" },
         { "@type": "AdministrativeArea", "name": "Berkshire" },
         { "@type": "AdministrativeArea", "name": "Kent" },
-      ],
-      "provider": {"@type":"LocalBusiness","@id":"https://wastewize.co.uk/#business"},
-      "offers": {
-        "@type": "AggregateOffer",
-        "priceCurrency": "GBP",
-        "lowPrice": "150",
-        "highPrice": "950",
-        "offerCount": "6"
-      }
+        { "@type": "AdministrativeArea", "name": "Middlesex" },
+        { "@type": "AdministrativeArea", "name": "Buckinghamshire" }
+      ]
     })} />
 
     <script type="application/ld+json" is:inline set:html={JSON.stringify({
@@ -118,7 +113,7 @@ const pricingRows = [
           <span class="text-brand-lime">London &amp; Home Counties</span>
         </h1>
         <p class="text-lg sm:text-xl text-white/60 leading-relaxed max-w-2xl mb-8">
-          Full-property clearances for homeowners, landlords, letting agents, and estate executors. We remove everything — furniture, white goods, garden rubbish, and accumulated clutter — from £150. EA-licensed, same-week availability.
+          Full-property clearances for homeowners, landlords, letting agents, and estate executors. We remove everything — furniture, white goods, garden rubbish, and accumulated clutter — from £150. EA-registered, same-week availability.
         </p>
         <div class="flex flex-col sm:flex-row gap-3">
           <a href="tel:+447498363345"
@@ -140,7 +135,7 @@ const pricingRows = [
         <!-- Trust strip -->
         <div class="mt-10 flex flex-wrap gap-5">
           {[
-            { v: 'EA Licensed',      l: 'CBDU335711'         },
+            { v: 'EA Registered',      l: 'CBDU335711'         },
             { v: '£5m',              l: 'Public Liability'   },
             { v: '99%',              l: 'Landfill Diversion' },
             { v: 'Same Week',        l: 'Availability'       },
@@ -239,7 +234,7 @@ const pricingRows = [
   <section class="py-14 sm:py-18 bg-brand-dark border-b border-white/8" id="prices">
     <div class="container mx-auto px-4 sm:px-6">
       <h2 class="text-2xl sm:text-3xl font-bold text-white mb-3">House Clearance Prices London</h2>
-      <p class="text-white/60 mb-10 max-w-2xl">Guide prices — final quote depends on volume and access. All prices include labour, transport, and EA-licensed disposal. No hidden fees.</p>
+      <p class="text-white/60 mb-10 max-w-2xl">Guide prices — final quote depends on volume and access. All prices include labour, transport, and EA-registered disposal. No hidden fees.</p>
       <div class="overflow-x-auto rounded-[12px] border border-white/10">
         <table class="w-full text-sm">
           <thead>

@@ -62,7 +62,7 @@ const js = `(function () {
         description: 'List all waste removal and clearance services offered by WasteWize UK, with starting prices and links to each service page.',
         inputSchema: { type: 'object', properties: {} },
         async execute() {
-          return text('WasteWize UK services (EA-licensed, 99% landfill diversion):\\n' +
+          return text('WasteWize UK services (EA-registered, 99% landfill diversion):\\n' +
             SERVICES.map(function (s) {
               return '- ' + s.title + ' (' + s.category + '): ' + s.description + ' More: ' + s.url;
             }).join('\\n'));

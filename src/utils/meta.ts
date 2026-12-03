@@ -1,3 +1,5 @@
+import { BUSINESS_RATING } from '../data/business';
+
 /**
  * Builds a meta title/description for area service pages, rotating through a
  * handful of variants so 1,038 near-identical leaf pages don't all read as
@@ -6,7 +8,7 @@
  * always gets the same title/description across builds.
  *
  * Max-length proof for the default description tail (worst case with postcode):
- *   tail = "EA-licensed end of tenancy clearance in Princes Risborough. HP27. Same-day. Free quote."
+ *   tail = "EA-registered end of tenancy clearance in Princes Risborough. HP27. Same-day. Free quote."
  *        = 87 chars
  *   budget = 155 - 87 - 2 = 66 chars
  *   total  = 66 + 2 + 87 = 155 ✓
@@ -25,7 +27,7 @@ const TITLE_VARIANTS: Array<(service: string, town: string, postcode: string | n
     postcode ? `${service} in ${town} (${postcode}) | WasteWize` : `${service} in ${town} | WasteWize`,
   (service, town) => `${service} in ${town} — Same-Day | WasteWize`,
   (service, town) => `${service} in ${town} — Free Quote | WasteWize`,
-  (service, town) => `${service} in ${town} — EA Licensed | WasteWize`,
+  (service, town) => `${service} in ${town} — EA Registered | WasteWize`,
   (service, town) => `${service} in ${town} — 5★ Rated | WasteWize`,
 ];
 
@@ -43,20 +45,20 @@ export function buildAreaTitle(
 const DESC_TAIL_VARIANTS: Array<(service: string, town: string, postcode: string | null) => string> = [
   (service, town, postcode) =>
     postcode
-      ? `EA-licensed ${service} in ${town}. ${postcode}. Same-day. Free quote.`
-      : `EA-licensed ${service} in ${town}. Same-day. Free quote.`,
+      ? `EA-registered ${service} in ${town}. ${postcode}. Same-day. Free quote.`
+      : `EA-registered ${service} in ${town}. Same-day. Free quote.`,
   (service, town, postcode) =>
     postcode
-      ? `EA-licensed ${service} in ${town}. ${postcode}. Rated 5★, 23 reviews.`
-      : `EA-licensed ${service} in ${town}. Rated 5★, 23 reviews.`,
+      ? `EA-registered ${service} in ${town}. ${postcode}. Rated 5★, ${BUSINESS_RATING.reviewCount} reviews.`
+      : `EA-registered ${service} in ${town}. Rated 5★, ${BUSINESS_RATING.reviewCount} reviews.`,
   (service, town, postcode) =>
     postcode
-      ? `EA-licensed ${service} in ${town}. ${postcode}. Fixed price, same-day.`
-      : `EA-licensed ${service} in ${town}. Fixed price, same-day.`,
+      ? `EA-registered ${service} in ${town}. ${postcode}. Fixed price, same-day.`
+      : `EA-registered ${service} in ${town}. Fixed price, same-day.`,
   (service, town, postcode) =>
     postcode
-      ? `EA-licensed ${service} in ${town}. ${postcode}. Free quote in 2 hours.`
-      : `EA-licensed ${service} in ${town}. Free quote in 2 hours.`,
+      ? `EA-registered ${service} in ${town}. ${postcode}. Free quote in 2 hours.`
+      : `EA-registered ${service} in ${town}. Free quote in 2 hours.`,
 ];
 
 export function buildAreaMeta(

@@ -35,8 +35,8 @@ const servicePages     = townCount * servicesPerTown;
 const BASE    = 'https://wastewize.co.uk';
 const pageUrl = `${BASE}/areas/${area.slug}`;
 
-const pageTitle = `Waste Collection & Removal in ${area.name} | EA Licensed | WasteWize UK`;
-const pageDesc  = `EA-licensed waste collection, clearance, and specialist disposal across ${townCount} ${area.name} towns. Same-week availability, 99% landfill diversion, full duty-of-care documentation. Call 07498 363345.`;
+const pageTitle = `Waste Collection & Removal in ${area.name} | EA Registered | WasteWize UK`;
+const pageDesc  = `EA-registered waste collection, clearance, and specialist disposal across ${townCount} ${area.name} towns. Same-week availability, 99% landfill diversion, full duty-of-care documentation. Call 07498 363345.`;
 ---
 
 <Layout title={pageTitle} description={pageDesc} townName={area.name}>
@@ -83,7 +83,7 @@ const pageDesc  = `EA-licensed waste collection, clearance, and specialist dispo
           Waste Collection &amp; Removal in {area.name}
         </h1>
         <p class="text-base sm:text-[17px] leading-relaxed text-white/60 max-w-xl">
-          {area.desc} WasteWize UK serves {townCount} towns across {area.name} with EA-licensed
+          {area.desc} WasteWize UK serves {townCount} towns across {area.name} with EA-registered
           collection, clearance, and specialist disposal — every job backed by duty-of-care
           documentation and same-week availability.
         </p>
@@ -144,7 +144,7 @@ const pageDesc  = `EA-licensed waste collection, clearance, and specialist dispo
           {area.name} Towns &amp; Boroughs
         </h2>
         <p class="text-sm sm:text-base text-white/60 leading-relaxed">
-          Choose your town to see every waste service we offer locally — each with EA-licensed
+          Choose your town to see every waste service we offer locally — each with EA-registered
           disposal and full duty-of-care documentation.
         </p>
       </div>
@@ -187,7 +187,7 @@ const pageDesc  = `EA-licensed waste collection, clearance, and specialist dispo
           Waste Services Across {area.name}
         </h2>
         <p class="text-sm sm:text-base text-white/60 leading-relaxed">
-          Every service below is available in all {townCount} {area.name} towns — fully EA-licensed,
+          Every service below is available in all {townCount} {area.name} towns — fully EA-registered,
           with a 99% landfill diversion rate.
         </p>
       </div>
@@ -246,7 +246,7 @@ const pageDesc  = `EA-licensed waste collection, clearance, and specialist dispo
           </a>
         </div>
         <p class="mt-6 text-xs text-white/60">
-          {servicePages.toLocaleString()} local service pages · EA Licence CBDU335711 · SafeContractor approved
+          {servicePages.toLocaleString()} local service pages · EA Registration CBDU335711 · SafeContractor approved
         </p>
       </div>
     </div>
