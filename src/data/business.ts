@@ -5,7 +5,7 @@
 export const BUSINESS_RATING = {
   '@type': 'AggregateRating',
   ratingValue: '5.0',
-  reviewCount: '31',
+  reviewCount: '37',
   bestRating: '5',
   worstRating: '1',
 };
