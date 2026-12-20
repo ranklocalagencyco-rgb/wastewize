@@ -9,7 +9,7 @@ import { BUSINESS_ENTITY, CONTACT_EMAIL } from '../data/business';
 // clicked. The hero form (components/Hero.astro) posts to the same address.
 // After sending, FormSubmit redirects to `_next` (/thank-you).
 const FORM_ACTION   = `https://formsubmit.co/${CONTACT_EMAIL}`;
-const THANK_YOU_URL = new URL('/thank-you?form=contact&from=%2Fcontact', Astro.site).href;
+const THANK_YOU_URL = new URL('/thank-you', Astro.site).href;
 ---
 
 <Layout

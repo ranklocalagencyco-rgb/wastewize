@@ -2,9 +2,7 @@
 // src/pages/thank-you.astro
 // Post-submit landing page for both enquiry forms (FormSubmit `_next` redirect).
 // noindex + excluded from the sitemap (astro.config.mjs) — it's a utility page.
-// FormSubmit lands here with ?form=<hero|contact>&from=<page the form was on>;
-// public/wastewize-tracking.js reads those to fire the GA4 generate_lead event
-// and then strips them from the URL.
+// The consent-controlled module requires a recent same-tab submission before counting a lead.
 import Layout from '../layouts/Layout.astro';
 ---
 

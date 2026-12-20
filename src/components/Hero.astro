@@ -11,12 +11,12 @@
 // that inbox that must be clicked. The full form on /contact posts to the same
 // address; `_subject` differs so the team can tell which form an enquiry came
 // from. After sending, FormSubmit redirects the visitor to `_next` (/thank-you),
-// carrying which form and which page it was on for GA4 lead attribution.
+// with an opt-in confirmation marker only when the visitor permits statistics.
 import { CONTACT_EMAIL } from '../data/business';
 
 const FORM_ACTION   = `https://formsubmit.co/${CONTACT_EMAIL}`;
 const pagePath      = Astro.url.pathname.replace(/\/+$/, '') || '/';
-const THANK_YOU_URL = new URL(`/thank-you?form=hero&from=${encodeURIComponent(pagePath)}`, Astro.site).href;
+const THANK_YOU_URL = new URL('/thank-you', Astro.site).href;
 ---
 
 <section class="relative overflow-hidden bg-brand-dark pt-8 pb-16 lg:pt-16 lg:pb-24">
