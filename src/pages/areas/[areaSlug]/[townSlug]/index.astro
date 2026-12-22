@@ -56,23 +56,18 @@ const rescuedOverrides = Object.entries(pageOverrides)
     return { serviceTitle: svc?.title ?? serviceSlug, ...data };
   });
 
-const svcForJs    = services.map((s) => {
+// Use the same published routes for the interactive panel and the static links.
+const svcForJs = services.map((s) => {
   const slug = svcSlug(s.href);
+  const key = `${townKey}/${slug}`;
   return {
     ...s,
-    areaHref: serviceDetails[slug] !== undefined
-      ? `/areas/${areaSlug}/${townSlugStr}/${slug}`
-      : s.href,
+    areaHref: serviceDetails[slug] && LEAF_KEEP_SET.has(key) ? `/areas/${key}` : s.href,
   };
 });
-// Static list of services that have dedicated area subpages — used for crawlable HTML links.
-const linkedSvcs = services
+const linkedSvcs = svcForJs
   .filter((s) => serviceDetails[svcSlug(s.href)] !== undefined)
-  .map((s) => ({
-    title: s.title,
-    icon:  s.icon,
-    href:  `/areas/${areaSlug}/${townSlugStr}/${svcSlug(s.href)}`,
-  }));
+  .map(({ title, icon, areaHref }) => ({ title, icon, href: areaHref }));
 const detail      = townDetails[townKey] ?? null;
 const pageTitle   = `${town} Waste Collection & Clearance | WasteWize UK`;
 const pageDescription = detail?.metaDesc

@@ -105,10 +105,14 @@ const _localFaqA = townDetail?.keyAreas?.length
 
 const otherServices = services
   .filter((s) => s.id !== svc.id && serviceDetails[svcSlug(s.href)] !== undefined)
-  .slice(0, 4);
+  .slice(0, 4)
+  .map((s) => {
+    const key = `${areaSlug}/${townSlug}/${svcSlug(s.href)}`;
+    return { ...s, localHref: LEAF_KEEP_SET.has(key) ? `/areas/${key}` : s.href };
+  });
 
 const nearbyTowns = area.towns
-  .filter((t) => slugify(t) !== townSlug);
+  .filter((t) => slugify(t) !== townSlug && LEAF_KEEP_SET.has(`${areaSlug}/${slugify(t)}/${slug}`));
 ---
 
 <Layout title={metaTitle} description={metaDesc} townName={town} serviceName={svc.title}>
@@ -624,7 +628,7 @@ const nearbyTowns = area.towns
       </div>
       <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-6">
         {otherServices.map((r) => (
-          <a href={`/areas/${areaSlug}/${townSlug}/${svcSlug(r.href)}`}
+          <a href={r.localHref}
              class="group bg-brand-dark border border-white/10 rounded-[12px] p-5
                     flex flex-col gap-3 hover:border-brand-lime/50 hover:-translate-y-1
                     hover:shadow-card transition-all duration-300">

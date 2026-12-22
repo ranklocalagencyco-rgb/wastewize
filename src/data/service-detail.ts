@@ -461,7 +461,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
       },
       {
         title: 'Collection Schedule',
-        desc:  'We agree a regular collection slot or an on-call arrangement. Many clients call us as the skip fills; we arrive within hours to empty and return.',
+        desc:  'Choose a regular collection slot or arrange a visit when the waste is ready. Our crew loads the vehicle and takes the material away.',
       },
       {
         title: 'Segregated Collections',
@@ -488,8 +488,8 @@ export const serviceDetails: Record<string, ServiceDetail> = {
         a: 'Since 2009, EA regulations require plasterboard (gypsum-based waste) to be segregated from biodegradable waste. When gypsum mixes with biodegradable material in landfill, it generates hydrogen sulphide gas — a toxic hazard. We provide a separate plasterboard stream at no additional charge on segregated loads.',
       },
       {
-        q: 'Do you supply skips?',
-        a: 'We do not supply traditional static skips, but our on-call collection model works similarly — when your storage area is full, you call us and we arrive to collect within hours. This is typically more flexible and cost-effective than a static skip for active build sites, where material volumes fluctuate day by day.',
+        q: 'Do you supply skips or collect the waste?',
+        a: 'We offer wait and load as an alternative to skip hire. Our crew loads the vehicle and removes the waste during the same visit. Tell us where we can stop and what needs clearing when you ask for a quote.',
       },
       {
         q: 'What compliance documentation do you provide for site inspections?',
@@ -1398,23 +1398,23 @@ export const serviceDetails: Record<string, ServiceDetail> = {
   'skip-hire-alternative': {
     slug:        'skip-hire-alternative',
     serviceType: 'Wait and Load Skip Hire Alternative',
-    metaTitle:   'Skip Hire Alternative London | Wait & Load Same-Day Service | WasteWize UK',
-    metaDesc:    'No skip permit needed. WasteWize\'s Wait & Load service collects your waste same-day across London — faster and simpler than traditional skip hire. EA Registered.',
-    heroDesc:    'WasteWize UK\'s Wait & Load service is the flexible skip hire alternative for London — our crew arrives, waits on-site while you load, and removes waste immediately. No council permit required, no street obstruction, no 7-day hire window. Same-day availability at skip-equivalent pricing.',
-    leadTemplate: 'WasteWize UK\'s Wait & Load service is the flexible skip alternative for residents and businesses in [Town]. Our crew waits on-site while you load, removing waste immediately — no permit needed, no street obstruction, no 7-day hire window. Available same-day across [County] at skip-equivalent pricing.',
+    metaTitle:   'Wait and Load London | Skip Hire Alternative | WasteWize',
+    metaDesc:    'Arrange a wait and load collection across London. Our crew loads your waste and takes it away on the same visit. Get a quote from WasteWize.',
+    heroDesc:    'Wait and load is our alternative to skip hire in London. Agree a time with us and our crew will load the vehicle and remove the waste on that visit.',
+    leadTemplate: 'Need waste collected in [Town] without leaving a skip outside? Our crew loads the vehicle and takes the waste away on the same visit.',
     highlights: [
-      'No skip permit required — no council application',
+      'No skip left outside your property',
       'Same-day availability across [County]',
       'Pay only for the space you use — no minimum fill',
-      'Crew waits while you load — faster than skip hire',
-      'Legal on all roads — no parking restrictions',
+      'Our crew handles the loading',
+      'Collection point and access agreed before the visit',
       'EA Registered carrier — CBDU335711',
       'Duty of Care documentation included',
     ],
     bodySections: [
       {
         heading: 'Wait and Load Skip Alternative',
-        body:    'WasteWize UK\'s Wait & Load service provides the flexibility of a skip without the council permit, road obstruction, or hire period. Our crew arrives, waits while you load, and removes waste immediately — same-day availability across London.',
+        body:    'Tell us what needs removing and where the vehicle can stop. We agree a collection time, load the waste and take it away. This works well for a refit or a clear-out where there is no space to keep a skip.',
       },
     ],
     included: [
@@ -1429,8 +1429,8 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     ],
     process: [
       { title: 'Book Online or Call', desc: 'Tell us your waste types and estimated volume — we confirm a same-day or next-day slot within the hour.' },
-      { title: 'Crew Arrives',        desc: 'Our van and crew arrive at the agreed time — no skip delivery window or permit paperwork.' },
-      { title: 'You Load, We Wait',   desc: 'Load at your own pace. Our crew can assist with larger items — just let us know when booking.' },
+      { title: 'Crew Arrives',        desc: 'Meet the crew at the agreed time and confirm what needs to go.' },
+      { title: 'We load the vehicle', desc: 'Our crew carries the waste out and loads it into the vehicle.' },
       { title: 'We Remove',           desc: 'Once loaded, we depart immediately — no collection booking, no waiting for a skip company.' },
       { title: 'Documentation',       desc: 'Duty of Care Waste Transfer Note issued within 24 hours — confirming legal disposal.' },
     ],
@@ -1460,7 +1460,7 @@ export const serviceDetails: Record<string, ServiceDetail> = {
     faqs: [
       {
         q: 'What is a Wait and Load service?',
-        a: 'A Wait & Load service is a skip alternative where our crew brings a vehicle, waits on-site while you load your waste, then removes it immediately. Unlike skip hire, you don\'t need a council permit, the vehicle doesn\'t obstruct the road for days, and you\'re only charged for the space you use — not a fixed bin hire period.',
+        a: 'We arrange a collection time and bring a vehicle to your property. Our crew loads the waste and takes it away during the same visit, leaving no skip behind.',
       },
       {
         q: 'Is a Wait and Load service cheaper than hiring a skip?',
@@ -1471,18 +1471,18 @@ export const serviceDetails: Record<string, ServiceDetail> = {
         a: 'No. A skip placed on a public highway requires a council skip permit under the Highways Act 1980. Our Wait & Load vehicles arrive, load, and depart — they\'re not left unattended on the road, so no permit is required. This is a significant advantage over traditional skip hire in permit-restricted streets.',
       },
       {
-        q: 'Can your crew help with loading?',
-        a: 'An assisted load option is available — our crew handles the loading, which is useful for heavy items, elderly or mobility-limited clients, or where there is no additional help on-site. Assisted load is priced slightly higher than self-load. Ask when booking.',
+        q: 'Who loads the waste?',
+        a: 'The WasteWize crew does the loading. Tell us about stairs, restricted access or heavy items when you request your quote.',
       },
     ],
     townFaqs: [
       {
         q: 'Is a Wait and Load service available in [Town] today?',
-        a: 'Same-day Wait & Load slots are available across [Town] and [County]. Call 07498 363345 before noon — we confirm within the hour.',
+        a: 'Contact us with your [Town] postcode and what you need collected. We will confirm the next available collection slot for [County].',
       },
       {
         q: 'Why choose Wait and Load over a skip in [Town]?',
-        a: 'In [Town] ([Postcode]), many streets require a council skip permit for on-street placement — which adds cost and time. Our Wait & Load service needs no permit, arrives same-day, and removes waste immediately. For most jobs in [County], it\'s faster and simpler than traditional skip hire.',
+        a: 'Our crew loads the waste and takes it away on the same visit in [Town] ([Postcode]). This can suit homes and businesses with limited space for a skip.',
       },
       {
         q: 'What sizes of Wait and Load are available in [Town]?',

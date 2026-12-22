@@ -253,16 +253,16 @@ Chelmsford's residential market — including the high-value areas of Springfiel
     postcode: 'W3',
     metaDesc: 'Commercial waste collection, strip-out, and office clearance in Acton W3. WasteWize UK — EA registered, same-week availability for Acton businesses and contractors.',
     intro: "Acton's mix of light industrial estates along the A40 corridor and expanding residential developments generates a diverse range of waste streams. From strip-outs of the area's converted Victorian factories to clearances of new-build commercial units, WasteWize UK handles every Acton job with full EA compliance documentation and same-week availability.",
-    localContext: `Acton straddles two distinct economic zones: the light industrial and trade estates along the A40 Western Avenue corridor and the expanding residential neighbourhoods around Acton Main Line's Elizabeth line station. The Victoria Road and Napier Road industrial estates generate regular commercial clearances, construction waste, and skip hire requirements from manufacturing, storage, and trade businesses. Residential demand has grown substantially with Elizabeth line-driven refurbishment activity in the area's Victorian and Edwardian housing stock. WasteWize covers the full W3 postcode with same-week availability — strip-outs on active conversion sites, asbestos surveys on pre-1980 properties, and scheduled collections for Acton's commercial occupiers.`,
+    localContext: `Acton straddles two distinct economic zones: the light industrial and trade estates along the A40 Western Avenue corridor and the expanding residential neighbourhoods around Acton Main Line's Elizabeth line station. The Victoria Road and Napier Road industrial estates are home to manufacturing, storage and trade businesses that need commercial clearances and construction waste collections. Residential demand has grown substantially with Elizabeth line-driven refurbishment activity in the area's Victorian and Edwardian housing stock. WasteWize covers the full W3 postcode with same-week availability — strip-outs on active conversion sites, asbestos surveys on pre-1980 properties, and scheduled collections for Acton's commercial occupiers.`,
     keyAreas:    ['A40 Corridor', 'Victoria Road Industrial Estate', 'Acton Town Centre', 'Churchfield Road', 'East Acton'],
     topServices: ['commercial-clearance', 'builders-waste-removal', 'residential-waste'],
   },
 
   'west-london/alperton': {
     postcode: 'HA0',
-    metaDesc: 'Waste collection and clearance services in Alperton HA0. WasteWize UK provides commercial clearance, construction waste, and skip hire near Wembley — EA registered.',
-    intro: "Alperton's industrial estates and commercial parks off the North Circular generate steady demand for construction and commercial waste services. With Wembley's continued growth pushing development into surrounding areas, WasteWize UK supports Alperton businesses with flexible skip hire, segregated collections, and full duty-of-care documentation.",
-    localContext: `Alperton's Mount Pleasant and Bridgewater Road industrial estates sit between the North Circular and the Grand Union Canal, generating substantial commercial and construction waste from manufacturing, distribution, and trade businesses. Proximity to Wembley's major development corridor has increased demand for skip hire and strip-out services from contractors working across the regeneration zone. WasteWize provides segregated waste collection, scrap metal removal, and bulk clearances across the HA0 area with EA waste carrier registration and same-week availability.`,
+    metaDesc: 'Waste collection and clearance services in Alperton HA0. WasteWize UK provides commercial clearance, construction waste, and wait and load collections near Wembley — EA registered.',
+    intro: "Alperton's industrial estates and commercial parks off the North Circular generate steady demand for construction and commercial waste services. With Wembley's continued growth pushing development into surrounding areas, WasteWize UK supports Alperton businesses with flexible wait and load collections, segregated collections, and full duty-of-care documentation.",
+    localContext: `Alperton's Mount Pleasant and Bridgewater Road industrial estates sit between the North Circular and the Grand Union Canal, generating substantial commercial and construction waste from manufacturing, distribution, and trade businesses. Proximity to Wembley's major development corridor has increased demand for wait and load collections and strip-out services from contractors working across the regeneration zone. WasteWize provides segregated waste collection, scrap metal removal, and bulk clearances across the HA0 area with EA waste carrier registration and same-week availability.`,
     keyAreas:    ['Alperton High Street', 'North Circular Road', 'Mount Pleasant Industrial Estate', 'Bridgewater Road', 'Grand Union Canal'],
     topServices: ['commercial-clearance', 'builders-waste-removal', 'scrap-metal-collection'],
   },
@@ -305,9 +305,9 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/cowley': {
     postcode: 'UB8',
-    metaDesc: 'Commercial clearance and construction waste removal in Cowley UB8, near Uxbridge. WasteWize UK — fast skip hire and EA-registered waste collection for Cowley businesses.',
-    intro: "Cowley sits between Uxbridge town centre and the Grand Union Canal, combining light industrial units with growing residential streets. WasteWize UK provides commercial clearance, construction waste removal, and skip hire for Cowley businesses and contractors with fast turnaround from our London depot.",
-    localContext: `Cowley's light industrial estates along Cowley Mill Road and the Brunel Road corridor generate regular commercial clearances, construction debris, and trade waste from manufacturers, trade counters, and storage operators. WasteWize handles these with segregated collection and full EA documentation. The residential streets of Cowley Peachey generate house clearances and garden refuse demand. Fast skip hire and EA-registered waste collection across Cowley with same-week availability from our London depot.`,
+    metaDesc: 'Commercial clearance and construction waste removal in Cowley UB8, near Uxbridge. WasteWize UK — fast wait and load collections and EA-registered waste collection for Cowley businesses.',
+    intro: "Cowley sits between Uxbridge town centre and the Grand Union Canal, combining light industrial units with growing residential streets. WasteWize UK provides commercial clearance, construction waste removal, and wait and load collections for Cowley businesses and contractors with fast turnaround from our London depot.",
+    localContext: `Cowley's light industrial estates along Cowley Mill Road and the Brunel Road corridor generate regular commercial clearances, construction debris, and trade waste from manufacturers, trade counters, and storage operators. WasteWize handles these with segregated collection and full EA documentation. The residential streets of Cowley Peachey generate house clearances and garden refuse demand. Fast wait and load collections and EA-registered waste collection across Cowley with same-week availability from our London depot.`,
     keyAreas:    ['Cowley High Street', 'Cowley Mill Industrial Estate', 'Grand Union Canal', 'Brunel Road', 'Cowley Peachey'],
     topServices: ['commercial-clearance', 'builders-waste-removal', 'rubble-wood-removal'],
   },
@@ -332,8 +332,8 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/eastcote': {
     postcode: 'HA4 / HA5',
-    metaDesc: "House clearances, garden waste, and builder's skip hire in Eastcote HA4/HA5. WasteWize UK provides domestic and commercial waste services across Eastcote.",
-    intro: "Eastcote's quiet residential character belies a steady stream of home renovation and smaller commercial clearance jobs across its interwar housing stock. WasteWize UK provides house clearances, garden waste removal, and builders' skip collections throughout Eastcote and the surrounding HA4 and HA5 postcode areas.",
+    metaDesc: "House clearances, garden waste, and builders’ waste collections in Eastcote HA4/HA5. WasteWize UK provides domestic and commercial waste services across Eastcote.",
+    intro: "Eastcote's quiet residential character belies a steady stream of home renovation and smaller commercial clearance jobs across its interwar housing stock. WasteWize UK provides house clearances, garden waste removal, and builders’ waste collections throughout Eastcote and the surrounding HA4 and HA5 postcode areas.",
     localContext: `Eastcote is a quiet Metropolitan line suburb of predominantly interwar semi-detached houses in the HA4 and HA5 postcodes. The housing stock — built largely between the 1920s and 1950s — is a consistent source of asbestos survey requirements during renovation works, particularly in loft conversions and kitchen refurbishments. Garden clearances, house contents removals for estate sales, and renovation waste disposal are the dominant waste needs. WasteWize provides specialist domestic clearance services that understand the sensitivities of working in established residential neighbourhoods.`,
     keyAreas:    ['Eastcote High Road', 'Field End Road', 'Eastcote Village', 'Morford Close', 'Eastcote Lane'],
     topServices: ['residential-waste', 'garden-refuse', 'asbestos-removal'],
@@ -341,7 +341,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'north-london/edgware': {
     postcode: 'HA8',
-    metaDesc: 'Commercial waste collection, retail clearance, and skip hire in Edgware HA8. WasteWize UK covers all of Edgware — EA registered with same-week availability.',
+    metaDesc: 'Commercial waste collection, retail clearance, and wait and load collections in Edgware HA8. WasteWize UK covers all of Edgware — EA registered with same-week availability.',
     intro: "Edgware's position at the northern end of the Northern line makes it a busy local commercial hub, with a high street, retail parks, and residential developments generating mixed waste streams. WasteWize UK collects commercial, construction, and specialist waste from Edgware businesses across the HA8 area, with EA waste carrier registration and same-week availability.",
     localContext: `Edgware is the Northern line terminus — a busy local commercial hub with a high street, retail parks, and mixed residential development across HA8. Its end-of-line status has attracted retail and service businesses generating consistent commercial waste volumes from food outlets, retailers, and professional services. Residential demand from Edgware's post-war housing stock, including the Broadfields estate, adds domestic clearances to the commercial profile. WasteWize covers Edgware with scheduled commercial collections, retail clearances, and confidential shredding for the area's business community.`,
     keyAreas:    ['Edgware High Street', 'Edgware Way', 'Station Road', 'Broadfields Estate', 'Edgware Retail Park'],
@@ -368,9 +368,9 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/feltham': {
     postcode: 'TW13',
-    metaDesc: "Commercial and industrial waste collection in Feltham TW13. WasteWize UK covers Feltham's logistics depots and trade estates — WEEE, skip hire, and licensed disposal.",
-    intro: "Feltham's proximity to Heathrow and its concentration of logistics depots, trade counters, and light industrial units create high demand for commercial waste services. WasteWize UK provides flexible, EA-registered waste collection across Feltham — including WEEE recycling, hazardous waste, and same-week skip delivery for construction sites.",
-    localContext: `Feltham's Heathrow corridor position and concentration of logistics depots, warehousing, and trade units make it one of Middlesex's most commercially active waste zones. The Feltham Trading Estate and Abelgrove Business Park house distribution, manufacturing, and aviation support businesses generating regular WEEE, bulk commercial, and construction waste. Feltham town centre's retail strip and residential surroundings add domestic clearance and trade waste. WasteWize covers TW13 with flexible, high-capacity collections and same-week skip delivery for the area's busy contractor community.`,
+    metaDesc: "Commercial and industrial waste collection in Feltham TW13. WasteWize UK covers Feltham's logistics depots and trade estates — WEEE, wait and load collections, and licensed disposal.",
+    intro: "Feltham's proximity to Heathrow and its concentration of logistics depots, trade counters, and light industrial units create high demand for commercial waste services. WasteWize UK provides flexible, EA-registered waste collection across Feltham — including WEEE recycling, hazardous waste, and same-week wait and load collections for construction sites.",
+    localContext: `Feltham's Heathrow corridor position and concentration of logistics depots, warehousing, and trade units make it one of Middlesex's most commercially active waste zones. The Feltham Trading Estate and Abelgrove Business Park house distribution, manufacturing, and aviation support businesses generating regular WEEE, bulk commercial, and construction waste. Feltham town centre's retail strip and residential surroundings add domestic clearance and trade waste. WasteWize covers TW13 with flexible, high-capacity collections and same-week wait and load collections for the area's busy contractor community.`,
     keyAreas:    ['Feltham Town Centre', 'Feltham Trading Estate', 'Hanworth Road', 'Longford Road', 'Abelgrove Business Park'],
     topServices: ['commercial-clearance', 'electrical-equipment', 'builders-waste-removal'],
   },
@@ -397,7 +397,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
     postcode: 'UB6',
     metaDesc: "Industrial and commercial waste collection in Greenford UB6. WasteWize UK serves Greenford's A40 corridor estates — scrap metal, bulk clearance, and licensed disposal.",
     intro: "Greenford's industrial estates along the A40 and Western Avenue house a wide range of manufacturing, distribution, and trade businesses with substantial waste disposal needs. WasteWize UK provides segregated waste collection, scrap metal removal, and bulk clearance services across Greenford's commercial sector with full EA compliance.",
-    localContext: `Greenford's industrial estates along Western Avenue — including the Westway Cross Retail Park and the trade estates of Windmill Lane and Oldfield Lane — are among west London's most productive commercial waste generation zones. Manufacturing, distribution, and trade businesses generate regular skip hire, scrap metal collection, and bulk clearance requirements. Greenford's residential streets — predominantly interwar and post-war housing — add house clearances and renovation waste to the area's commercial profile. WasteWize provides segregated commercial collection and licensed disposal across UB6 with full EA documentation.`,
+    localContext: `Greenford's industrial estates along Western Avenue — including the Westway Cross Retail Park and the trade estates of Windmill Lane and Oldfield Lane — are among west London's most productive commercial waste generation zones. Manufacturing, distribution, and trade businesses need regular waste collections, scrap metal removal and bulk clearances. Greenford's residential streets — predominantly interwar and post-war housing — add house clearances and renovation waste to the area's commercial profile. WasteWize provides segregated commercial collection and licensed disposal across UB6 with full EA documentation.`,
     keyAreas:    ['Greenford Road', 'A40 Western Avenue', 'Greenford Industrial Estate', 'Windmill Lane', 'Oldfield Lane'],
     topServices: ['commercial-clearance', 'scrap-metal-collection', 'builders-waste-removal'],
   },
@@ -440,8 +440,8 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/harefield': {
     postcode: 'UB9',
-    metaDesc: "Industrial and domestic waste clearance in Harefield UB9. WasteWize UK provides documented waste disposal, skip hire, and clearance for Harefield's industrial and residential areas.",
-    intro: "Harefield occupies a unique position on the western fringe of Greater London, combining semi-rural residential streets with an active industrial estate that produces specialist waste streams. WasteWize UK serves Harefield's industrial businesses and residential clients with licensed disposal, skip hire, and on-site clearance services.",
+    metaDesc: "Industrial and domestic waste clearance in Harefield UB9. WasteWize UK provides documented waste disposal, wait and load collections, and clearance for Harefield's industrial and residential areas.",
+    intro: "Harefield occupies a unique position on the western fringe of Greater London, combining semi-rural residential streets with an active industrial estate that produces specialist waste streams. WasteWize UK serves Harefield's industrial businesses and residential clients with licensed disposal, wait and load collections, and on-site clearance services.",
     localContext: `Harefield is a semi-rural village at the western edge of Greater London, combining period cottages and suburban houses with a significant industrial estate near the Grand Union Canal. Metal fabricators, builders' merchants, and construction materials suppliers along the Harvil Road corridor generate regular scrap metal, bulk waste, and industrial clearance requirements. WasteWize provides EA-registered waste services to both Harefield's industrial businesses and residential clients, with full EA compliance documentation and same-week availability.`,
     keyAreas:    ['Harefield Village', 'Harvil Road', 'Harefield Industrial Estate', 'Grand Union Canal', 'Moorhall Road'],
     topServices: ['commercial-clearance', 'scrap-metal-collection', 'residential-waste'],
@@ -494,8 +494,8 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/hayes': {
     postcode: 'UB3 / UB4',
-    metaDesc: 'Industrial and commercial waste management in Hayes UB3 and UB4. WasteWize UK provides high-capacity skip hire, WEEE recycling, and bulk clearance for Hayes industrial estates.',
-    intro: "Hayes is one of west London's most significant industrial areas, home to major distribution centres, manufacturing plants, and aviation supply businesses that produce substantial waste volumes. WasteWize UK provides high-capacity commercial and industrial waste solutions across Hayes — from segregated skips and muck-away to WEEE recycling and hazardous waste disposal.",
+    metaDesc: 'Industrial and commercial waste management in Hayes UB3 and UB4. WasteWize UK provides high-capacity wait and load collections, WEEE recycling, and bulk clearance for Hayes industrial estates.',
+    intro: "Hayes is one of west London's most significant industrial areas, home to major distribution centres, manufacturing plants, and aviation supply businesses that produce substantial waste volumes. WasteWize UK provides high-capacity commercial and industrial waste solutions across Hayes — from separate waste collections and muck-away to WEEE recycling and hazardous waste disposal.",
     localContext: `Hayes is one of west London's most significant industrial areas — major distribution centres, large-scale warehousing, and aviation supply businesses along the Pump Lane and Silverdale Road corridors produce some of the highest commercial waste volumes in Middlesex. Former major manufacturers and current logistics operators generate bulk clearances, scrap metal recovery, and WEEE recycling requirements at enterprise scale. Hayes town centre adds residential and retail waste to the industrial base. WasteWize provides enterprise-scale waste management for Hayes — high-capacity vehicles, segregated waste streams, and full EA compliance.`,
     keyAreas:    ['Hayes Town Centre', 'Hayes Bridge Retail Park', 'Hayes Industrial Estate', 'Pump Lane', 'Silverdale Road'],
     topServices: ['commercial-clearance', 'scrap-metal-collection', 'builders-waste-removal'],
@@ -594,8 +594,8 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'north-london/neasden': {
     postcode: 'NW10',
     metaDesc: 'Industrial and commercial waste collection in Neasden NW10. WasteWize UK covers the North Circular industrial corridor — scrap metal, bulk clearance, and licensed disposal.',
-    intro: "Neasden's North Circular industrial corridor is one of north-west London's most active commercial waste generation zones, with trade estates and warehousing alongside major retail. WasteWize UK provides high-capacity industrial waste collection, scrap metal removal, and commercial clearances throughout the Neasden area.",
-    localContext: `Neasden's North Circular Road corridor is one of north-west London's most significant industrial and commercial waste generation zones — home to the IKEA Brent Park retail complex, Staples Corner trade estates, and a wide range of manufacturing and logistics businesses along Neasden Lane. The area's commercial character generates high-volume trade waste, scrap metal from light manufacturing, and construction clearances from constant commercial refurbishment. WasteWize provides high-capacity commercial waste services across Neasden — including large-format skip hire, segregated waste streams, and bulk clearances for major commercial occupiers.`,
+    intro: "WasteWize collects commercial and construction waste from Neasden businesses, workshops and building sites. We cover Neasden Lane and the trade estates along the North Circular.",
+    localContext: `For a shop refit near Neasden Lane or a building site by the North Circular, tell us what needs clearing and where our vehicle can stop. We offer wait and load as an alternative to skip hire. Our crew loads the waste and takes it away in one visit, so you don’t have to leave a skip outside the premises.`,
     keyAreas:    ['North Circular Road', 'Neasden Lane', 'IKEA Brent Park', 'Staples Corner', 'Swaminarayan Temple'],
     topServices: ['commercial-clearance', 'scrap-metal-collection', 'builders-waste-removal'],
   },
@@ -611,7 +611,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/northolt': {
     postcode: 'UB5',
-    metaDesc: 'Commercial and industrial waste collection in Northolt UB5. WasteWize UK provides bulk clearance, skip hire, and domestic waste services for Northolt businesses and residents.',
+    metaDesc: 'Commercial and industrial waste collection in Northolt UB5. WasteWize UK provides bulk clearance, wait and load collections, and domestic waste services for Northolt businesses and residents.',
     intro: "Northolt combines residential streets with a significant industrial estate and commercial zone, generating a wide range of waste types from domestic clearances to bulk industrial waste disposal. WasteWize UK provides flexible, documented collections across Northolt — with same-week availability and compliant documentation for every job.",
     localContext: `Northolt combines a significant residential base — post-war housing estates and newer development along the West End Road corridor — with a meaningful industrial zone around Northolt Industrial Estate and the Target Roundabout commercial area. The industrial estates generate trade waste, construction clearances, and bulk disposal requirements from manufacturing and distribution businesses, while Northolt's residential stock creates house clearances and renovation waste demand across UB5. WasteWize provides flexible, EA-registered waste services covering both aspects of Northolt's waste profile.`,
     keyAreas:    ['Northolt High Street', 'Mandeville Road', 'West End Road', 'Northolt Industrial Estate', 'Target Roundabout'],
@@ -791,8 +791,8 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/uxbridge': {
     postcode: 'UB8 / UB9 / UB10',
-    metaDesc: 'Enterprise-scale waste management in Uxbridge UB8, UB9, and UB10. WasteWize UK provides commercial contracts, large skips, and specialist disposal for Uxbridge businesses.',
-    intro: "Uxbridge is the commercial capital of west London's outer boroughs, with a major town centre, business park, and extensive industrial estates generating some of the highest commercial waste volumes in Middlesex. WasteWize UK provides enterprise-scale waste management across Uxbridge — including scheduled contracts, large-format skips, and full specialist disposal capabilities.",
+    metaDesc: 'Enterprise-scale waste management in Uxbridge UB8, UB9, and UB10. WasteWize UK provides commercial contracts, wait and load collections, and specialist disposal for Uxbridge businesses.',
+    intro: "Uxbridge is the commercial capital of west London's outer boroughs, with a major town centre, business park, and extensive industrial estates generating some of the highest commercial waste volumes in Middlesex. WasteWize UK provides enterprise-scale waste management across Uxbridge — including scheduled contracts, wait and load collections, and full specialist disposal capabilities.",
     localContext: `Uxbridge is the commercial capital of west London's outer boroughs — a major town centre with The Chimes shopping centre, an extensive office quarter, and some of the UK's most prominent business parks at Stockley Park and Uxbridge Business Park. Corporate headquarters, technology companies, and professional services businesses at Stockley Park generate significant WEEE recycling, confidential shredding, and commercial clearance requirements. The town centre's retail and hospitality sector creates high commercial waste volumes. Uxbridge's residential catchment spanning UB8, UB9, and UB10 adds house clearance and renovation waste demand.`,
     keyAreas:    ['Uxbridge Town Centre', 'Stockley Park', 'Uxbridge Business Park', 'The Chimes Shopping Centre', 'Cowley Mill Road'],
     topServices: ['commercial-clearance', 'confidential-waste', 'builders-waste-removal'],
@@ -802,7 +802,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
     postcode: 'HA3',
     metaDesc: "Commercial and light industrial waste collection in Wealdstone HA3. WasteWize UK serves Wealdstone's High Road businesses and trade estates — EA registered, fast service.",
     intro: "Wealdstone's commercial quarter and light industrial estates along the High Road generate regular volumes of trade waste, construction debris, and commercial clearance requirements. WasteWize UK serves Wealdstone businesses with reliable, EA-registered waste collections and prompt service from our London depot.",
-    localContext: `Wealdstone's High Road commercial strip and the surrounding light industrial estates — including the Delta Estate and the Harrow View industrial zone — combine to create a substantial commercial waste generation area at the northern end of the Harrow borough. Trade businesses, small manufacturers, and retail tenants generate regular skip hire, commercial clearances, and scrap metal recovery requirements. Residential streets between Wealdstone and Kenton add house clearances and renovation waste to the overall mix. WasteWize provides responsive commercial and industrial waste services in Wealdstone with same-week availability.`,
+    localContext: `Wealdstone's High Road commercial strip and the surrounding light industrial estates — including the Delta Estate and the Harrow View industrial zone — combine to create a substantial commercial waste generation area at the northern end of the Harrow borough. Trade businesses, small manufacturers, and retail tenants need regular waste collections, commercial clearances and scrap metal recovery. Residential streets between Wealdstone and Kenton add house clearances and renovation waste to the overall mix. WasteWize provides responsive commercial and industrial waste services in Wealdstone with same-week availability.`,
     keyAreas:    ['Wealdstone High Road', 'Harrow View', 'Kenton Lane', 'Station Road', 'Delta Estate'],
     topServices: ['commercial-clearance', 'builders-waste-removal', 'scrap-metal-collection'],
   },
@@ -854,7 +854,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'middlesex/yiewsley': {
     postcode: 'UB7',
-    metaDesc: 'Industrial and commercial waste management in Yiewsley UB7. WasteWize UK provides skip hire, trade waste collection, and construction clearance along the Grand Union Canal corridor.',
+    metaDesc: 'Industrial and commercial waste management in Yiewsley UB7. WasteWize UK provides wait and load collections, trade waste collection, and construction clearance along the Grand Union Canal corridor.',
     intro: "Yiewsley's industrial estates and commercial premises alongside the Grand Union Canal generate diverse waste streams including construction debris, trade waste, and specialist materials. WasteWize UK provides efficient, EA-registered waste management services across Yiewsley — with prompt collections and full compliance paperwork for every job.",
     localContext: `Yiewsley's industrial estates and commercial premises alongside the Grand Union Canal — particularly along the Trout Road and Horton Road corridors — generate diverse waste streams from construction, light manufacturing, and logistics businesses. The area's canal-side industrial heritage continues with metal fabricators, builders' merchants, and trade businesses creating regular scrap metal, construction debris, and bulk commercial waste. Yiewsley's High Street and residential streets add domestic clearances and modest retail waste to the industrial profile. WasteWize provides efficient, EA-registered waste management services across Yiewsley and UB7 with full compliance documentation.`,
     keyAreas:    ['Yiewsley High Street', 'Horton Road', 'Grand Union Canal', 'Trout Road Industrial Estate', 'Church Road'],
@@ -1013,7 +1013,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'berkshire/binfield': {
     postcode: 'RG42',
-    metaDesc: 'Residential clearances and commercial waste services in Binfield RG42. WasteWize UK covers Binfield and the Bracknell fringe — skip hire, house clearances, and trade waste.',
+    metaDesc: 'Residential clearances and commercial waste services in Binfield RG42. WasteWize UK covers Binfield and the Bracknell fringe — wait and load collections, house clearances, and trade waste.',
     intro: "Binfield's growing residential community on the northern fringe of Bracknell generates consistent demand for house clearances, renovation waste disposal, and garden refuse collection. WasteWize UK provides reliable, EA-registered waste services across Binfield and the RG42 area with same-week availability.",
   },
 
@@ -1038,7 +1038,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
   'berkshire/cippenham': {
     postcode: 'SL1',
     metaDesc: 'Industrial and commercial waste services in Cippenham SL1. WasteWize UK covers the Cippenham industrial corridor near Slough — bulk clearance, WEEE, and licensed disposal.',
-    intro: "Cippenham's light industrial estates and commercial premises on the western edge of Slough generate regular trade waste, construction debris, and specialist disposal requirements. WasteWize UK provides efficient, EA-registered collections across Cippenham — including bulk waste removal, WEEE recycling, and same-week skip hire for local contractors.",
+    intro: "Cippenham's light industrial estates and commercial premises on the western edge of Slough generate regular trade waste, construction debris, and specialist disposal requirements. WasteWize UK provides efficient, EA-registered collections across Cippenham — including bulk waste removal, WEEE recycling, and same-week wait and load collections for local contractors.",
   },
 
   'berkshire/colnbrook': {
@@ -1121,7 +1121,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'berkshire/shinfield': {
     postcode: 'RG2',
-    metaDesc: 'Residential clearances and commercial waste services in Shinfield RG2. WasteWize UK serves south Reading and the M4 corridor — house clearances, skip hire, and trade waste.',
+    metaDesc: 'Residential clearances and commercial waste services in Shinfield RG2. WasteWize UK serves south Reading and the M4 corridor — house clearances, wait and load collections, and trade waste.',
     intro: "Shinfield's rapidly expanding residential development south of Reading, alongside its proximity to the M4 corridor, generates growing demand for house clearances, builders' waste disposal, and domestic collections. WasteWize UK provides flexible, EA-registered waste services across Shinfield and the RG2 area with fast response times.",
   },
 
@@ -1180,8 +1180,8 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
 
   'berkshire/warfield': {
     postcode: 'RG42',
-    metaDesc: 'Residential clearances and construction waste services in Warfield RG42. WasteWize UK serves this growing Bracknell-fringe village — skip hire, house clearances, and renovation waste.',
-    intro: "Warfield's ongoing residential expansion on the northern fringes of Bracknell — with extensive new-build development across its former agricultural land — creates significant demand for construction waste disposal, builders' skip hire, and domestic clearances. WasteWize UK provides EA-registered, responsive waste services across Warfield and RG42.",
+    metaDesc: 'Residential clearances and construction waste services in Warfield RG42. WasteWize UK serves this growing Bracknell-fringe village — wait and load collections, house clearances, and renovation waste.',
+    intro: "Warfield's ongoing residential expansion on the northern fringes of Bracknell — with extensive new-build development across its former agricultural land — creates significant demand for construction waste collections and domestic clearances. WasteWize UK provides EA-registered, responsive waste services across Warfield and RG42.",
   },
 
   'berkshire/whitley': {
@@ -1219,7 +1219,7 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
   'buckinghamshire/aylesbury': {
     postcode: 'HP20',
     metaDesc: 'Commercial waste management and clearance in Aylesbury HP20. WasteWize UK serves the county town with office clearance, construction waste, WEEE recycling, and confidential shredding.',
-    intro: "As Buckinghamshire's county town, Aylesbury supports a substantial commercial and public sector economy spanning retail, logistics, healthcare, and light industry. WasteWize UK provides end-to-end waste management across all sectors — from construction site skips on the town's active development sites to confidential shredding for council and business tenants.",
+    intro: "As Buckinghamshire's county town, Aylesbury supports a substantial commercial and public sector economy spanning retail, logistics, healthcare, and light industry. WasteWize UK provides end-to-end waste management across all sectors — from builders’ waste collections on the town's active development sites to confidential shredding for council and business tenants.",
   },
 
   'buckinghamshire/beaconsfield': {
@@ -1291,7 +1291,7 @@ The rural hinterland around Cold Ash, Ashmore Green, Headley, and the Kennet & A
   'buckinghamshire/high-wycombe': {
     postcode: 'HP11',
     metaDesc: "Commercial waste management and clearance in High Wycombe HP11–HP13. WasteWize UK covers Bucks' largest town with office clearance, strip-outs, WEEE recycling, and construction waste.",
-    intro: "High Wycombe is Buckinghamshire's largest commercial centre, with a major retail core, extensive light industrial estates, and one of the region's most active construction pipelines. WasteWize UK provides the full range of commercial waste services across HP11, HP12, and HP13 — from on-site segregated skips and muck-away to office strip-outs, WEEE collections, and confidential shredding.",
+    intro: "High Wycombe is Buckinghamshire's largest commercial centre, with a major retail core, extensive light industrial estates, and one of the region's most active construction pipelines. WasteWize UK provides the full range of commercial waste services across HP11, HP12, and HP13 — from separate waste collections and muck-away to office strip-outs, WEEE collections, and confidential shredding.",
   },
 
   'buckinghamshire/iver': {

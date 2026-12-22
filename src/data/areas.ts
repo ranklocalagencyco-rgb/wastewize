@@ -95,7 +95,7 @@ export const areas: Area[] = [
     name:   'Hertfordshire',
     region: 'Home Counties',
     slug:   'hertfordshire',
-    desc:   'Serving Hertfordshire businesses and construction sites with skip hire, clearance, and fully compliant specialist disposal.',
+    desc:   'Serving Hertfordshire businesses and construction sites with wait and load collections, clearance, and fully compliant specialist disposal.',
     towns:  ['Cheshunt', 'Hatfield', 'Hemel Hempstead', 'St Albans', 'Stevenage', 'Watford', 'Welwyn'],
   },
   {
@@ -144,7 +144,7 @@ export const areas: Area[] = [
     name:   'Middlesex',
     region: 'Home Counties',
     slug:   'middlesex',
-    desc:   'Quick-response waste collection for Middlesex businesses including office clearance, WEEE recycling, and on-site skips.',
+    desc:   'Quick-response waste collection for Middlesex businesses including office clearance, WEEE recycling, and wait and load collections.',
     towns:  [
       'Ashford',
       'Bedfont',
