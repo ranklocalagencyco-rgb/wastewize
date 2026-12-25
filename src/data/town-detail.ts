@@ -2,6 +2,7 @@ export interface TownDetail {
   postcode:      string;
   metaDesc:      string;
   intro:         string;
+  serviceMetaIntro?: string;
   localContext?: string;
   keyAreas?:     string[];
   topServices?:  string[];
@@ -593,6 +594,7 @@ Chelmsford's residential market — including the high-value areas of Springfiel
 
   'north-london/neasden': {
     postcode: 'NW10',
+    serviceMetaIntro: 'We cover Neasden Lane and the North Circular',
     metaDesc: 'Industrial and commercial waste collection in Neasden NW10. WasteWize UK covers the North Circular industrial corridor — scrap metal, bulk clearance, and licensed disposal.',
     intro: "WasteWize collects commercial and construction waste from Neasden businesses, workshops and building sites. We cover Neasden Lane and the trade estates along the North Circular.",
     localContext: `For a shop refit near Neasden Lane or a building site by the North Circular, tell us what needs clearing and where our vehicle can stop. We offer wait and load as an alternative to skip hire. Our crew loads the waste and takes it away in one visit, so you don’t have to leave a skip outside the premises.`,

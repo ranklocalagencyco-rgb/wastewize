@@ -84,7 +84,9 @@ const _seedKey = `${areaSlug}/${townSlug}/${slug}`;
 const _defaultTitle = buildAreaTitle(svc.title, town, postcode, _seedKey);
 const metaTitle = pageOverride?.metaTitle ?? _defaultTitle;
 
-const _introBase = townDetail?.intro?.split('WasteWize')[0]?.trim()?.replace(/[.,\s]+$/, '') ?? null;
+// A brand-first introduction leaves no text before the split.
+const _introBase = townDetail?.serviceMetaIntro
+  ?? townDetail?.intro?.split('WasteWize')[0]?.trim()?.replace(/[.,\s]+$/, '') ?? null;
 const _defaultDesc = buildAreaMeta(svc.title.toLowerCase(), town, postcode, _introBase, _seedKey);
 const metaDesc = pageOverride?.metaDesc ?? _defaultDesc;
 
